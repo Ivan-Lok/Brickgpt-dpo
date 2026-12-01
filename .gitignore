@@ -18,3 +18,6 @@ tokenizer.json
 .env.*
 __pycache__/
 .pytest_cache/
+
+# poster kit figures (TEAM_UPDATE.md)
+!docs/img/*.jpg
