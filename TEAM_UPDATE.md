@@ -25,6 +25,8 @@ Prefix-DPO (DPO on BrickGPT's own rollback prefixes) is our working method: Stab
 - **Headline:** 3–4.5× single-pass stability over BrickGPT SFT, rollback off, same CLIP.
 - **Main analysis finding:** stability-only preference labels are confounded with density; DPO learns "same number of bricks, ~30% bigger, legs merge".
 - **Caveat:** ep4 vs ep2 is n.s. once dense builds are excluded (p=.27). On a second new dev set (dev2, 130 captions) ep2 = .354.
+- **New (Dec 1 evening), generalization:** on dev2 (130 new captions, never used for any choice), FVB fill-balanced reaches Stable@1 **.623 / .662 vs ep2 .354 / .369** (p = 2e-5). It is the strongest Stable@1 arm and it holds on unseen captions; the trade-off is density (dense 52% vs 22%), so S&ND is n.s. (.315 vs .292). See §2 and D9.
+- **Two shortcuts:** DPO arms densify but keep shape diversity; RFT-nd keeps density normal but memorizes one chair (17 distinct chair shapes vs 30–40 for DPO arms). See §3 item 7.
 - **Must cite** F25 10-423 "BrickDPO" (near-identical rollback→DPO on cars).
 
 **Presenting?** Start with [§8](#8-talk-track-discoveries-qa-context): glossary, 8 key discoveries with suggested wording, a 9-minute talk split, Q&A answers, rubric checklist.
@@ -127,7 +129,16 @@ Use the compact negative-results table in §2 plus Fig. 6 (mode collapse) and on
 
 ep4 vs ep2 Stable@1 p=.0008; CLIP −.003 and DINO −.004 (n.s.). Epochs were picked on dev131.
 
-**dev2 (130 new captions):** ep2 Stable@1 .354 / .369, S&ND .292, dense 21.5%. Lower than dev131, so dev131 numbers are optimistic.
+**dev2 generalization check (130 new captions, never used for any choice; single seed).**
+
+| Model | Stable@1 tol0 / 1e-6 | S&ND tol0 | fill (GT .340) | dense |
+| --- | --- | --- | --- | --- |
+| Prefix-DPO ep2 | .354 / .369 | .292 | – | 22% |
+| **FVB fill-balanced** | **.623 / .662** (p = 2e-5 vs ep2) | .315 (n.s.) | .436 | 52% |
+| RFT-nd v3_hi | running | | | |
+| ep4 | deferred | | | |
+
+Reading: the dev131 pattern repeats on unseen captions. Fill-balanced is our strongest Stable@1 arm and the gain is not a dev131 artifact; the price is densification (dense rate 2.4× ep2), so the stable-and-not-dense rate does not improve. Present it as the "max stability" reference point next to ep2, not as the main model. ep2 itself is lower on dev2 (.354 vs .443), so dev131 numbers are optimistic in absolute terms.
 
 **Per-category (dev131, Stable@1 tol0):** ep2 chairs .490 / tables .412. RFT-nd v3_hi chairs 43/51 = .843 (32 of them one template) / tables ≈ .44.
 
@@ -157,6 +168,23 @@ ep4 vs ep2 Stable@1 p=.0008; CLIP −.003 and DINO −.004 (n.s.). Epochs were p
 4. **Failure modes:** 51% of ep2 builds have floating parts; 199/232 floating components are single stray bricks; ~4.6% real collapse. ep2 places hanging bricks at the GT rate (11.3% vs 10.5%) but ties back only 81% of them.
 5. **RFT-nd avoids density but collapses diversity:** 32/51 chairs one template, 26/51 chair outputs exact text duplicates (ep2: 8); repeated-layer rate .56 vs .27.
 6. **Metric caveats:** tol artifact (21/36 idx-0 "unstable" builds are stable at 1e-6 → report both tols); CLIP hides densification; DSG noisy (test-retest SD .172) and not human-validated; held-out pair accuracy is a weak proxy (~60% ceiling).
+7. **Two shortcuts, one lesson: DPO densifies, RFT memorizes.** Diversity on dev131 (voxel sets normalized in x/y, greedy clusters at IoU ≥ 0.8):
+
+| Arm | chairs (51): clusters / largest / distinct texts | tables (80): clusters / largest |
+| --- | --- | --- |
+| GT | 50 / 2 / 51 | 78 / 2 |
+| SFT | 41 / 4 / 49 | 64 / 6 |
+| ep2 | 37 / 5 / 43 | 63 / 6 |
+| ep4 | 30 / 9 / 37 | 64 / 6 |
+| FVB | 35 / 6 / 44 | 64 / 8 |
+| fill-bal | 36 / 5 / 42 | 67 / 4 |
+| stab-h2 | 40 / 6 / 42 | 62 / 6 |
+| **RFT-nd v3_hi** | **17 / 32 / 24** | 51 / 11 |
+
+All DPO arms keep 30–40 distinct chair shapes (largest cluster 5–9). RFT-nd v3_hi has 17, and one cluster holds 32 of 51 chairs; 9/80 tables are four 2×2 legs stacked to the ceiling with no tabletop. Both training signals reward "stable", and each model finds the cheapest stable output it can: DPO (a contrastive, per-token signal) learns "bigger bricks"; RFT (imitating its own stable samples) learns "copy the one build that always stands". Excluding the collapsed outputs, RFT chairs are 15/23 stable vs ep2 10/23, tables 25/70 vs 28/70.
+
+![Diversity](docs/img/P6_diversity.jpg)
+*Fig. 7. Distinct chair shapes and largest near-copy cluster per arm (dev131).*
 
 ---
 
@@ -272,7 +300,7 @@ Everything in this section is a suggestion. Change the wording freely, but keep 
 
 ### 8.2 Key discoveries and how to say them
 
-Each item: **claim** → evidence → suggested sentence. D1–D3 are the "it works" story; D4–D6 are the "what it learns" story; D7 is the "how to measure it" lesson.
+Each item: **claim** → evidence → suggested sentence. D1–D3 are the "it works" story; D4–D6 and D10 are the "what it learns" story; D9 is the generalization check; D7 is the "how to measure it" lesson.
 
 **D1. The model's own rollbacks are free preference data, and DPO on them makes the policy itself stable.**
 Evidence: Stable@1 .137 → .443 (ep2) → .618 (ep4), rollback off. Paired against SFT on the same captions, ep2 fixes 47 and breaks 7 (p = 2.3e-8). Shuffled-label control (same pairs, chosen/rejected randomized) = .191 (p = .30 vs SFT), so the gain comes from the labels, not from extra fine-tuning.
@@ -308,6 +336,14 @@ Point at: Fig. 6.
 - dev131 was used for every choice; on dev2, ep2 = .354. → Final numbers only from the fresh test.
 Say: *"Half of our learning was about measurement. CLIP alone would have told us the densified models are great."*
 
+**D9. The stability gain generalizes to unseen captions (dev2).**
+Evidence: on 130 new captions never used for any decision, FVB fill-balanced Stable@1 .623 / .662 vs ep2 .354 / .369 (p = 2e-5). Dense 52% vs 22% (fill .436 vs GT .340); S&ND .315 vs .292, n.s.
+Say: *"We re-checked on 130 captions we had never looked at. Our strongest arm still almost doubles ep2's single-pass stability, so it's not overfitting to our dev set. But the pattern also repeats: the extra stability comes with denser builds."*
+
+**D10. Two shortcuts: DPO densifies, RFT memorizes.**
+Evidence: DPO arms keep 30–40 distinct chair shapes (GT 50, SFT 41); RFT-nd has 17, with 32/51 chairs in one cluster. See §3 item 7 and Fig. 7.
+Say: *"Any 'be stable' signal gets gamed by the cheapest stable output. DPO's cheapest move is bigger bricks; self-distillation's cheapest move is copying one chair that always stands. Next step is a signal that rewards stability and penalizes both."*
+
 **D8. "Blocking is not repairing."**
 Evidence: a support guard at decode time (block obviously unsupported bricks): SFT .137 → .183, ep2 .443 → .466; guard-SFT (teach self-repair with synthetic targets) failed because ~90% of synthetic targets were wrong and got memorized.
 Say (only if asked or in Panel 8): *"Stopping bad bricks at decode time helps a little; teaching the model to repair needs real repair data, which we don't have."*
@@ -326,7 +362,7 @@ Rubric points for "length" and "everyone contributed" are 2 points each: everyon
 | 3:45–5:00 | Elwin | 5 Main result | D1 + D2: .137 → .443 → .618, paired 47 vs 7, shuffled control .191, CLIP flat, IoU up. Then the honest line: ep4 vs ep2 is n.s. once dense builds are removed. |
 | 5:00–6:00 | Elwin | 6 Examples | Showcase sheets: same caption, SFT falls, ep2 and ep4 stand and keep the shape. Then one failure (stray brick, D3). Say "curated" out loud. |
 | 6:00–7:15 | Ivan | 7 Analysis | D4 + D5: big-brick shortcut, Fig. 3 and Fig. 4. One sentence on the RLHF length-exploitation analogy. |
-| 7:15–8:00 | Ivan | 8 What didn't work | Negative table in one breath; spend the time on D6 (RFT template collapse, Fig. 6). |
+| 7:15–8:00 | Ivan | 8 What didn't work / two shortcuts | Negative table in one breath; spend the time on D9 (dev2: strongest arm generalizes, densifies) and D10 (DPO densifies, RFT memorizes; Fig. 7). |
 | 8:00–9:00 | Ivan | 9 Limitations + AI use | Single seed, dev used for choices, fresh test once; future work: support-state tags, density-aware reward. AI-use: 2 sentences (what AI did, what we did, how we verified). |
 
 Transition lines that help the flow:
@@ -345,6 +381,8 @@ Transition lines that help the flow:
 | Isn't it just building solid blocks? | Partly, and we measure it. That's why we report S&ND: ep2 S&ND .359 vs SFT .099, still 3.6×. ep4's extra gain over ep2 is mostly densification (n.s. after excluding dense, p = .27). |
 | Why does CLIP not drop if builds get denser? | CLIP on renders mostly checks "is this a chair"; a slightly thicker chair is still a chair. That's a metric limitation, which is why we add fill and DSG. |
 | You picked epochs on the same set you report? | Yes, so ep2 → ep4 is presented as a dose curve, not a tuned result. On a second dev set ep2 = .354, and the final numbers come from a fresh test run once (Thu). |
+| Does it generalize beyond your dev set? | Yes for stability: on 130 unseen captions fill-balanced is .623 vs ep2 .354 (p = 2e-5). The density trade-off also repeats (52% vs 22% dense), so S&ND does not improve. A fresh test (run once) gives the final numbers. |
+| Why not just self-distill on stable outputs (RFT)? | We did. It avoids density but memorizes: 32 of 51 chairs became one build. Every 'be stable' signal we tried found a shortcut (D10). |
 | Only one seed? | Yes, compute-limited. Paired tests on the same captions; seed 2 is planned if time allows. |
 | Why only chairs and tables? | They have legs, seats and overhangs, where instability actually happens, and one harvest covers both. Other categories are future work. |
 | How do you know the stability labels are correct? | They come from the same Gurobi physics check BrickGPT uses. We report two solver tolerances because tol 0 flags some stable builds from numerical noise. |
