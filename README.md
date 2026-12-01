@@ -2,6 +2,8 @@
 
 Scaffold created 2026-11-20 for the midway report. Owner: Ivan (sampling, solver labels, pairs, RFT/DPO; RQ2–3).
 
+**Progress update & storyline:** [BrickGPT DPO — Team Progress Update & Storyline](https://claude.ai/artifact/UtY7QAeysSfzeH2PqDyqez)
+
 ## Layout
 ```
 SETUP.md                  env setup: uv, HF token, Gurobi WLS, AWS g5
