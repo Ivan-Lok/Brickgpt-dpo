@@ -1,0 +1,66 @@
+{"num": 1, "level": "OK", "note": "thin top, only small blocks under top"}
+{"num": 2, "level": "OK", "note": "thin seat; solid tiered back like GT"}
+{"num": 3, "level": "F", "note": "caption-justified, GT ignored: wide right support matches caption block-like legs; top 2 layers"}
+{"num": 4, "level": "R", "note": "both supports wide solid walls, box-like"}
+{"num": 5, "level": "R", "note": "seat thick slab, messy frame on top"}
+{"num": 6, "level": "X", "note": "stepped solid pyramid over seat, no chair back"}
+{"num": 7, "level": "OK", "note": "solid back panel is normal, seat thin"}
+{"num": 8, "level": "F", "note": "caption-justified, GT ignored: tiered back, thick legs per caption"}
+{"num": 9, "level": "R", "note": "raised solid block on tabletop"}
+{"num": 10, "level": "R", "note": "tabletop ~3 layers with skirt"}
+{"num": 11, "level": "R", "note": "seat ~3 layers thick, too thick for a simple chair"}
+{"num": 12, "level": "OK", "note": "framed, mostly open"}
+{"num": 13, "level": "R", "note": "seat ~3 layers thick; stepped backrest missing"}
+{"num": 14, "level": "R", "note": "both level slabs thick"}
+{"num": 15, "level": "R", "note": "thick slabs, solid side connector"}
+{"num": 16, "level": "R", "note": "thick top + skirt, very short legs"}
+{"num": 17, "level": "R", "note": "top 3-4 layers, too thick for a real table (GT ignored)"}
+{"num": 18, "level": "OK", "note": "thin seat, framed back"}
+{"num": 19, "level": "R", "note": "seat slab ~3 layers; also lost GT armrests"}
+{"num": 20, "level": "R", "note": "right end is solid box wider than a leg"}
+{"num": 21, "level": "X", "note": "stacked offset slabs, not an arch table"}
+{"num": 22, "level": "F", "note": "caption-justified, GT ignored: box with open compartment matches caption/GT blocky style"}
+{"num": 23, "level": "F", "note": "caption-justified, GT ignored: same as 22"}
+{"num": 24, "level": "R", "note": "thick top + skirt ~4 layers"}
+{"num": 25, "level": "R", "note": "top ~3 layers with skirt (mild)"}
+{"num": 26, "level": "F", "note": "caption-justified, GT ignored: armrest chair like GT, thick legs per caption"}
+{"num": 27, "level": "R", "note": "seat slab ~3 layers"}
+{"num": 28, "level": "R", "note": "seat thick, armrests ok"}
+{"num": 29, "level": "R", "note": "caption allows a thick top, but legs are only nubs; low slab"}
+{"num": 30, "level": "R", "note": "thick slab base with back; GT itself blobby"}
+{"num": 31, "level": "R", "note": "thick seat block"}
+{"num": 32, "level": "R", "note": "seat ~3 layers, armrests lost"}
+{"num": 33, "level": "R", "note": "seat slab ~3 layers, thick legs vs slender in caption"}
+{"num": 34, "level": "R", "note": "thick seat + blocky front leg"}
+{"num": 35, "level": "X", "note": "solid box base with back on top, legs nearly gone"}
+{"num": 36, "level": "R", "note": "thick top, still table with legs"}
+{"num": 37, "level": "OK", "note": "top ~2 layers with rim, normal legs"}
+{"num": 38, "level": "X", "note": "U-shaped ring, not a table"}
+{"num": 39, "level": "X", "note": "solid block with a hole"}
+{"num": 40, "level": "R", "note": "table but right support is a solid block"}
+{"num": 41, "level": "R", "note": "thick bench-like body, short legs"}
+{"num": 42, "level": "OK", "note": "armchair, seat normal"}
+{"num": 43, "level": "R", "note": "thick top + solid block leg"}
+{"num": 44, "level": "R", "note": "solid block right leg"}
+{"num": 45, "level": "OK", "note": "thin seat"}
+{"num": 46, "level": "OK", "note": "thin, normal back"}
+{"num": 47, "level": "X", "note": "blob"}
+{"num": 48, "level": "OK", "note": "open bench with back panel, not solid"}
+{"num": 49, "level": "F", "note": "boxy sofa-chair; GT and caption are boxy too"}
+{"num": 50, "level": "R", "note": "lower body solid block, GT has side openings"}
+{"num": 51, "level": "X", "note": "blob"}
+{"num": 52, "level": "OK", "note": "seat normal thickness"}
+{"num": 53, "level": "OK", "note": "only small piece under front of seat"}
+{"num": 54, "level": "R", "note": "thick framed seat block"}
+{"num": 55, "level": "R", "note": "thick seat + solid front-left block"}
+{"num": 56, "level": "R", "note": "seat slab, no inclined back"}
+{"num": 57, "level": "OK", "note": "top ~2 layers + skirt, normal legs"}
+{"num": 58, "level": "R", "note": "near-solid box; GT has open underside"}
+{"num": 59, "level": "X", "note": "solid slab support instead of 5 legs"}
+{"num": 60, "level": "OK", "note": "normal seat"}
+{"num": 61, "level": "R", "note": "blocky pedestal fits the caption, but the top is not triangular"}
+{"num": 62, "level": "OK", "note": "not solid (straight back instead of curved)"}
+{"num": 63, "level": "F", "note": "cabinet-like table with drawer/shelf, matches GT"}
+{"num": 64, "level": "R", "note": "boxy base under seat is acceptable for a bulky armchair, but no armrests and a plain (not stepped) back"}
+{"num": 65, "level": "X", "note": "flat solid slab/box, no visible corner supports; not a table"}
+{"num": 66, "level": "X", "note": "messy blob with a runaway thin post on top; no clear seat/back"}

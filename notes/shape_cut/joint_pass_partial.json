@@ -1,0 +1,66 @@
+{
+ "all": {
+  "samples": 194,
+  "stable_tol0_eos": 87,
+  "+prop_p25_75": 59,
+  "+prop_p10_90": 73
+ },
+ "04379243": {
+  "samples": 123,
+  "stable_tol0_eos": 48,
+  "+prop_p25_75": 20,
+  "+prop_p10_90": 34
+ },
+ "03001627": {
+  "samples": 71,
+  "stable_tol0_eos": 39,
+  "+prop_p25_75": 39,
+  "+prop_p10_90": 39
+ },
+ "note": "pass = stable tol0 + EOS (not truncated) + table proportion band (chairs exempt); DSG>=.8 & Q1 term NOT yet applied (no per-sample DSG in dsg/results/h2/); dsg_files=151",
+ "JOINT_p25_75_all": {
+  "eos_with_dsg": 151,
+  "pass": 48,
+  "rate": 0.318,
+  "captions_with_pass": 38,
+  "captions": 87
+ },
+ "JOINT_p25_75_04379243": {
+  "eos_with_dsg": 84,
+  "pass": 15,
+  "rate": 0.179,
+  "captions_with_pass": 13,
+  "captions": 52
+ },
+ "JOINT_p25_75_03001627": {
+  "eos_with_dsg": 67,
+  "pass": 33,
+  "rate": 0.493,
+  "captions_with_pass": 25,
+  "captions": 35
+ },
+ "JOINT_p10_90_all": {
+  "eos_with_dsg": 151,
+  "pass": 55,
+  "rate": 0.364,
+  "captions_with_pass": 43,
+  "captions": 87
+ },
+ "JOINT_p10_90_04379243": {
+  "eos_with_dsg": 84,
+  "pass": 22,
+  "rate": 0.262,
+  "captions_with_pass": 18,
+  "captions": 52
+ },
+ "JOINT_p10_90_03001627": {
+  "eos_with_dsg": 67,
+  "pass": 33,
+  "rate": 0.493,
+  "captions_with_pass": 25,
+  "captions": 35
+ },
+ "captions_with_>=1_pass_p25_75": 46,
+ "captions_with_>=1_pass_p10_90": 56,
+ "captions_total": 99
+}

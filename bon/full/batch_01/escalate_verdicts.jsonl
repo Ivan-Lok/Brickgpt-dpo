@@ -1,0 +1,5 @@
+{"num": 1, "pick": "A", "note": "low confidence; both weak. A clean top but kinked non-uniform legs; B has spikes/clutter on top"}
+{"num": 2, "pick": "A", "note": "same as batch_00 #1 (already judged)"}
+{"num": 3, "pick": "B", "note": "same as batch_00 #3 (already judged)"}
+{"num": 4, "pick": "A", "note": "A thin open-frame tall back, clean seat, four legs; B clutter blocks on seat"}
+{"num": 5, "pick": "B", "note": "same as batch_00 #2 (already judged); offset layer matches caption"}

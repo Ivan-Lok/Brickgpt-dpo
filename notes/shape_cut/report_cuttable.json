@@ -1,0 +1,48 @@
+{
+ "p10_90": {
+  "stable": {
+   "viol_samples_with_cut": 10,
+   "distinct_captions": 10,
+   "distinct_with_midleg_ok(top_z>=2)": 8
+  },
+  "unstable": {
+   "viol_samples_with_cut": 9,
+   "distinct_captions": 8,
+   "distinct_with_midleg_ok(top_z>=2)": 6
+  },
+  "early_stop": {
+   "viol_samples_with_cut": 11,
+   "distinct_captions": 11,
+   "distinct_with_midleg_ok(top_z>=2)": 7
+  },
+  "ALL": {
+   "viol_samples_with_cut": 30,
+   "distinct_captions": 26,
+   "distinct_with_midleg_ok(top_z>=2)": 19
+  },
+  "no_top_samples": 36
+ },
+ "p25_75": {
+  "stable": {
+   "viol_samples_with_cut": 24,
+   "distinct_captions": 20,
+   "distinct_with_midleg_ok(top_z>=2)": 19
+  },
+  "unstable": {
+   "viol_samples_with_cut": 18,
+   "distinct_captions": 15,
+   "distinct_with_midleg_ok(top_z>=2)": 13
+  },
+  "early_stop": {
+   "viol_samples_with_cut": 20,
+   "distinct_captions": 17,
+   "distinct_with_midleg_ok(top_z>=2)": 15
+  },
+  "ALL": {
+   "viol_samples_with_cut": 62,
+   "distinct_captions": 42,
+   "distinct_with_midleg_ok(top_z>=2)": 39
+  },
+  "no_top_samples": 36
+ }
+}

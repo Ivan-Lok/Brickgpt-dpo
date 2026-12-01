@@ -1,0 +1,14 @@
+{
+ "train_dpo_sha256": "d67763653350fef0438b00b94322ca16d3d608c7c48306600244aba08c58c755",
+ "pairs": "runs/fvb_train_inputs/it1_1418/fvb_train.jsonl",
+ "pairs_sha256": "aeff591b08711157f039a6bea215093099cde38c9480f72b21a015ce0db98d98",
+ "n_pairs": 190,
+ "heldout": "runs/fvb_train_inputs/it1_1418/fvb_heldout.jsonl",
+ "heldout_sha256": "cd004ef26e4be5a0603b2b2f0b00590166df6770850787b07526892b9a6aaa9c",
+ "n_heldout": 50,
+ "init_and_ref": "runs/final/models/prefix",
+ "seed": 0,
+ "host": "ip-172-31-37-51",
+ "start": "2026-12-01T14:20:33.242077Z",
+ "args": "--lr 2e-4 --epochs 6 --bs 4 --grad_accum 4 --beta 0.1 --max_length 6144 --rpo_alpha 1.0 --precompute_ref_log_probs --no_merge --seed 0"
+}

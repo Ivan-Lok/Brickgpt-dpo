@@ -1,0 +1,12 @@
+{"tag": "gemini-2.5-flash-lite both gt seed0", "in": 0, "out": 0, "think": 0, "calls": 0, "usd": 0.0}
+{"tag": "gemini-2.5-flash both gt seed0", "in": 0, "out": 0, "think": 0, "calls": 0, "usd": 0.0}
+{"tag": "gemini-3.1-flash-lite both gt seed0", "in": 2376, "out": 31, "think": 0, "calls": 1, "usd": 0.0006405}
+{"tag": "gemini-3.1-flash-lite res=medium both gt seed0", "in": 1256, "out": 57, "think": 0, "calls": 1, "usd": 0.0003995}
+{"tag": "gemini-3.1-flash-lite res=low both gt seed0", "in": 710, "out": 57, "think": 0, "calls": 1, "usd": 0.000263}
+{"tag": "gemini-3.1-flash-lite res=medium both gt,sft,prefix_ep4 seed0", "in": 113262, "out": 4981, "think": 0, "calls": 90, "usd": 0.03578700000000001}
+{"tag": "gemini-3.1-flash-lite res=medium both gt,sft,prefix_ep4 seed1", "in": 113262, "out": 5017, "think": 0, "calls": 90, "usd": 0.03584099999999999}
+{"tag": "gemini-3.1-flash-lite res=default both gt,sft,prefix_ep4 seed0", "in": 214062, "out": 4329, "think": 0, "calls": 90, "usd": 0.06000900000000001}
+{"tag": "gemini-3.1-flash-lite res=default both gt,sft,prefix_ep4 seed1", "in": 214062, "out": 4239, "think": 0, "calls": 90, "usd": 0.059874000000000004}
+{"tag": "gemini-3.1-flash-lite res=medium both armA,gt,gtsft_prefix_ep4,gtsft_sftsup_prefix_ep4,prefix,prefix_ep4,rft_prefix_ep2,sft,sft_support,sftsup_prefix_ep4,shape_prefix_ep8 seed0", "in": 1807256, "out": 74569, "think": 0, "calls": 1441, "usd": 0.5636674999999992}
+{"tag": "gemini-3.1-flash-lite res=medium both fvb_it1_e2 seed0", "in": 164296, "out": 6791, "think": 0, "calls": 131, "usd": 0.05126050000000001}
+{"tag": "gemini-3.1-flash-lite res=medium both stab_h2_it1_e2 seed0", "in": 164296, "out": 6845, "think": 0, "calls": 131, "usd": 0.05134150000000001}

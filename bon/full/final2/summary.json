@@ -1,0 +1,22 @@
+{
+ "prefixes": 244,
+ "no_chosen": 125,
+ "pairs_G": 50,
+ "pairs_S": 143,
+ "pairs_L": 4,
+ "pairs_pre_balance": 197,
+ "drop_len": 4,
+ "pairs": 193,
+ "heldout": 46,
+ "small_gap_before": -0.0079,
+ "small_gap_after": -0.0084,
+ "len_ratio_before": 1.14,
+ "len_ratio_after": 1.099,
+ "level_pairs": {
+  "F>R": 38,
+  "F>unstable": 77,
+  "R>unstable": 68,
+  "F>X": 5,
+  "R>X": 5
+ }
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "num": 1,
+  "sample_id": "f3dc8f0ba238_0",
+  "caption": "The table boasts a rectangular and flat top surface, supported by four substantial, unevenly spaced legs. Each leg has a layered appearance, with additional pieces creating a thick, blocky base. The table\u2019s design reveals a studied distribution of elements, creating a sturdy foundation.",
+  "deepseek": "N: missing the four distinct supported legs; it is a solid box-like block rather than an open table frame."
+ },
+ {
+  "num": 2,
+  "sample_id": "e59dc6e903ae_0",
+  "caption": "Rectangular table with a hollow center.",
+  "deepseek": "N: missing continuous rectangular tabletop; open U-shaped frame instead of a table."
+ },
+ {
+  "num": 3,
+  "sample_id": "aaa8b9e0a6d6_1",
+  "caption": "A rectangular table with a flat, grid-patterned top surface. Four thick, rectangular legs support the table at each corner, positioned perpendicularly to the top, maintaining an even distribution.",
+  "deepseek": "N: thin, cross-braced legs instead of four thick, rectangular corner legs"
+ },
+ {
+  "num": 4,
+  "sample_id": "7a4b5639635b_5",
+  "caption": "An asymmetrical tabletop resting on five vertical supports with varying widths.",
+  "deepseek": "N: five vertical supports are missing, replaced by a single solid block/base."
+ },
+ {
+  "num": 5,
+  "sample_id": "61e07090fd0d_3",
+  "caption": "Small rectangular table with a detailed surface, supported by uniform legs.",
+  "deepseek": "N: legs are not uniform/solid and appear broken/segmented rather than four straight supporting legs."
+ },
+ {
+  "num": 6,
+  "sample_id": "d21eecf60948_2",
+  "caption": "A contemporary chair with a tall backrest consisting of horizontal segments that gradually angle back. The seat is slightly inclined forward, resting on four evenly spaced, vertical legs.",
+  "deepseek": "N: tall backrest"
+ },
+ {
+  "num": 7,
+  "sample_id": "bc5f08274a1a_2",
+  "caption": "Tall backrest formed by stacked layers, connected to a coordinating seat, and supported by sturdy, angular legs.",
+  "deepseek": "N: coordinating seat is missing; the middle is an open frame rather than a seat connected to the backrest"
+ },
+ {
+  "num": 8,
+  "sample_id": "434420e4e6f6_1",
+  "caption": "Chair with a high backrest, wide seat, and robust, evenly spaced legs connected by a horizontal base.",
+  "deepseek": "N: Missing horizontal base connecting the legs."
+ },
+ {
+  "num": 9,
+  "sample_id": "5ed8e408b87e_1",
+  "caption": "Rectangular table with a smooth top surface. Supported by four solid legs connected by horizontal crossbars. The legs are placed near each corner, providing balanced support and stability.",
+  "deepseek": "N: missing four distinct table legs connected by crossbars; it appears as a solid boxy base with an offset top."
+ },
+ {
+  "num": 10,
+  "sample_id": "169e28b8e4b1_0",
+  "caption": "Elegant chair with an arched backrest escalating in height, meeting a flat seat. The construction includes angular legs that create a sturdy foundation.",
+  "deepseek": "N: broken open frame / missing flat seat"
+ },
+ {
+  "num": 11,
+  "sample_id": "d21eecf60948_1",
+  "caption": "A contemporary chair with a tall backrest consisting of horizontal segments that gradually angle back. The seat is slightly inclined forward, resting on four evenly spaced, vertical legs.",
+  "deepseek": "N: missing the angled, horizontal segmented backrest; it just has a straight, solid back."
+ },
+ {
+  "num": 12,
+  "sample_id": "3bd60aa8bcb6_3",
+  "caption": "Chair featuring four straight legs and a rectangular backrest.",
+  "deepseek": "N: the rectangular backrest is an open frame instead of a solid rectangular shape."
+ },
+ {
+  "num": 13,
+  "sample_id": "0e2696e8909e_1",
+  "caption": "Chair with high backrest and connected base.",
+  "deepseek": "N: missing high backrest and broken/disconnected structure"
+ },
+ {
+  "num": 14,
+  "sample_id": "bf9e4e40dc9c_3",
+  "caption": "A minimalist chair featuring a vertical backrest and flat seat. The four straight legs extend downward from the corners of the seat.",
+  "deepseek": "N: runaway tower backrest"
+ },
+ {
+  "num": 15,
+  "sample_id": "434420e4e6f6_0",
+  "caption": "Chair with a high backrest, wide seat, and robust, evenly spaced legs connected by a horizontal base.",
+  "deepseek": "N: missing horizontal base connecting the legs"
+ },
+ {
+  "num": 16,
+  "sample_id": "11002f572dc3_2",
+  "caption": "Chair includes a flat seat, vertical backrest, and extended cantilever shape.",
+  "deepseek": "N: missing the extended cantilever chair shape with flat seat and vertical backrest; it is a solid box-like blob."
+ }
+]

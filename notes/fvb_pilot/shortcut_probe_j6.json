@@ -1,0 +1,78 @@
+{
+ "capped2_ratio": {
+  "n_pairs": 12,
+  "n_cuts": 7,
+  "d_tokens(suffix, proxy)": {
+   "cv_acc": 0.2,
+   "frac_chosen_larger": 0.25,
+   "frac_equal": 0.167,
+   "mean_delta": 0.92
+  },
+  "d_bricks(full)": {
+   "cv_acc": 0.2,
+   "frac_chosen_larger": 0.25,
+   "frac_equal": 0.167,
+   "mean_delta": 0.08
+  },
+  "d_height": {
+   "cv_acc": 0.5,
+   "frac_chosen_larger": 0.0,
+   "frac_equal": 0.917,
+   "mean_delta": -0.83
+  },
+  "by_type": {
+   "phys/chair": 12
+  }
+ },
+ "uncapped_ratio": {
+  "n_pairs": 47,
+  "n_cuts": 7,
+  "d_tokens(suffix, proxy)": {
+   "cv_acc": 0.618,
+   "frac_chosen_larger": 0.362,
+   "frac_equal": 0.043,
+   "mean_delta": -7.96
+  },
+  "d_bricks(full)": {
+   "cv_acc": 0.618,
+   "frac_chosen_larger": 0.362,
+   "frac_equal": 0.043,
+   "mean_delta": -0.72
+  },
+  "d_height": {
+   "cv_acc": 0.5,
+   "frac_chosen_larger": 0.021,
+   "frac_equal": 0.936,
+   "mean_delta": -0.23
+  },
+  "by_type": {
+   "phys/chair": 47
+  }
+ },
+ "capped2_NO_ratio_filter": {
+  "n_pairs": 14,
+  "n_cuts": 8,
+  "d_tokens(suffix, proxy)": {
+   "cv_acc": 0.475,
+   "frac_chosen_larger": 0.214,
+   "frac_equal": 0.143,
+   "mean_delta": -37.71
+  },
+  "d_bricks(full)": {
+   "cv_acc": 0.475,
+   "frac_chosen_larger": 0.214,
+   "frac_equal": 0.143,
+   "mean_delta": -3.43
+  },
+  "d_height": {
+   "cv_acc": 0.567,
+   "frac_chosen_larger": 0.0,
+   "frac_equal": 0.857,
+   "mean_delta": -0.86
+  },
+  "by_type": {
+   "shape/table": 1,
+   "phys/chair": 13
+  }
+ }
+}

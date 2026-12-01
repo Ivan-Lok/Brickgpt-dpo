@@ -1,0 +1,1 @@
+{"train": 200, "dpo_ep": 3, "steps": 39, "note": "mix_bonL2 + 50 same-level E pairs (DeepSeek both orders agree)"}

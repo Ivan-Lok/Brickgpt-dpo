@@ -1,0 +1,22 @@
+{
+ "n": 12,
+ "decision": {
+  "keep": 9,
+  "escalate": 3
+ },
+ "reason": {
+  "abs_Y_and_both_orders": 9,
+  "order_disagree": 2,
+  "judge_prefers_rejected": 1
+ },
+ "by_kind": {
+  "S:keep": 3,
+  "L:keep": 1,
+  "C:keep": 3,
+  "S:escalate": 2,
+  "F:keep": 2,
+  "F:escalate": 1
+ },
+ "prompts": 20,
+ "prompts_escalated": 6
+}

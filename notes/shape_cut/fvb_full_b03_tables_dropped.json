@@ -1,0 +1,13 @@
+{
+ "n_rows": 24,
+ "n_kept": 19,
+ "dropped": [
+  "n04b391224e1__0phys",
+  "n09f817224ef__0phys",
+  "n7063bd146d9__0phys",
+  "n7b871c115ec__0phys",
+  "nb8f57ef873e__0phys"
+ ],
+ "floating": [],
+ "missing_check": []
+}

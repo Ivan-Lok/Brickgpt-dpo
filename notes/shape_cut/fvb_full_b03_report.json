@@ -1,0 +1,163 @@
+{
+ "batch": "b03",
+ "files": {
+  "chairs": "/mnt/project-files/brickgpt-project/notes/shape_cut/fvb_full_b03_chairs.jsonl",
+  "tables": "/mnt/project-files/brickgpt-project/notes/shape_cut/fvb_full_b03_tables.jsonl"
+ },
+ "cumulative_distinct_captions_all_batches": 155,
+ "cuts_per_eos_build": 0.069,
+ "funnel_non_pilot": {
+  "chair": {
+   "1_all_samples": {
+    "samples": 347,
+    "captions": 298
+   },
+   "2_eos": {
+    "samples": 301,
+    "captions": 262
+   },
+   "3_not_leak": {
+    "samples": 298,
+    "captions": 260
+   },
+   "4_unstable_strict_with_first_flagged": {
+    "samples": 125,
+    "captions": 120
+   },
+   "5_first_flagged_idx>=1": {
+    "samples": 98,
+    "captions": 94
+   },
+   "6_walkback_found_grounded_prefix": {
+    "samples": 98,
+    "captions": 94
+   },
+   "7_prefix_not_near_scratch(>=5 bricks & >=10%)": {
+    "samples": 78,
+    "captions": 76
+   },
+   "8_not_in_earlier_batch": {
+    "samples": 28,
+    "captions": 28
+   },
+   "9_final_phys_cuts": {
+    "samples": 35,
+    "captions": 35
+   },
+   "walked_back_samples": 53,
+   "walked_back_to_near_scratch": 10,
+   "walked_back_to_nothing": 0,
+   "note": "step 7 excludes near-scratch for funnel only; the pool keeps near-scratch cuts tagged (final cuts = step 8 + near-scratch ones)"
+  },
+  "table": {
+   "1_all_samples": {
+    "samples": 526,
+    "captions": 439
+   },
+   "2_eos": {
+    "samples": 362,
+    "captions": 316
+   },
+   "3_not_leak": {
+    "samples": 360,
+    "captions": 314
+   },
+   "4_unstable_strict_with_first_flagged": {
+    "samples": 112,
+    "captions": 111
+   },
+   "5_first_flagged_idx>=1": {
+    "samples": 61,
+    "captions": 61
+   },
+   "6_walkback_found_grounded_prefix": {
+    "samples": 61,
+    "captions": 61
+   },
+   "7_prefix_not_near_scratch(>=5 bricks & >=10%)": {
+    "samples": 56,
+    "captions": 56
+   },
+   "8_not_in_earlier_batch": {
+    "samples": 22,
+    "captions": 22
+   },
+   "9_final_phys_cuts": {
+    "samples": 24,
+    "captions": 24
+   },
+   "walked_back_samples": 33,
+   "walked_back_to_near_scratch": 3,
+   "walked_back_to_nothing": 0,
+   "note": "step 7 excludes near-scratch for funnel only; the pool keeps near-scratch cuts tagged (final cuts = step 8 + near-scratch ones)"
+  }
+ },
+ "scan_candidates": {
+  "batch": "b03",
+  "new_rows": 11,
+  "counts": {
+   "chair_idx0_stable_at_1e-6(excluded)": 13,
+   "table_idx0_stable_at_1e-6(excluded)": 32,
+   "chair_idx0_unstable_both_tols": 14,
+   "already_in_earlier_scan_file": 22,
+   "table_idx0_unstable_both_tols": 19
+  }
+ },
+ "samples_read": 1091,
+ "drops": {
+  "samples": 1091,
+  "phys_flag_idx0_empty_prefix": 78,
+  "not_eos": 242,
+  "shape_notop_or_lowtop": 44,
+  "phys_walked_back": 86,
+  "earlier_batch_dup_phys": 100,
+  "pilot_caption": 186,
+  "shape_dropped_phys_only": 77,
+  "leak": 5
+ },
+ "total_cuts": 59,
+ "distinct_captions": 59,
+ "by_type_category": {
+  "phys|03001627": {
+   "cuts": 35,
+   "distinct_captions": 35
+  },
+  "phys|04379243": {
+   "cuts": 24,
+   "distinct_captions": 24
+  }
+ },
+ "by_kind": {
+  "first_unstable": {
+   "cuts": 59,
+   "distinct_captions": 59
+  }
+ },
+ "cut_frac": {
+  "first_unstable": {
+   "10": 0.065,
+   "25": 0.249,
+   "50": 0.4,
+   "75": 0.568,
+   "90": 0.776
+  },
+  "ALL": {
+   "10": 0.065,
+   "25": 0.249,
+   "50": 0.4,
+   "75": 0.568,
+   "90": 0.776
+  }
+ },
+ "near_scratch": {
+  "first_unstable": {
+   "n": 9,
+   "share": 0.153
+  },
+  "ALL": {
+   "n": 9,
+   "share": 0.153
+  }
+ },
+ "phys_walked_back_share": 0.576
+}

@@ -1,0 +1,42 @@
+{
+ "1": {
+  "pair_id": "bon_C_61e07090fd0d",
+  "A": "chosen"
+ },
+ "2": {
+  "pair_id": "bon_F_0e2696e8909e",
+  "A": "chosen"
+ },
+ "3": {
+  "pair_id": "bon_S_aaa8b9e0a6d6",
+  "A": "rejected"
+ },
+ "4": {
+  "pair_id": "bon_C_aaa8b9e0a6d6",
+  "A": "rejected"
+ },
+ "5": {
+  "pair_id": "bon_S_a32911310469",
+  "A": "chosen"
+ },
+ "6": {
+  "pair_id": "bon_C_eb5fad7a64ea",
+  "A": "rejected"
+ },
+ "7": {
+  "pair_id": "bon_S_fdee973aaa66",
+  "A": "chosen"
+ },
+ "8": {
+  "pair_id": "bon_S_25edc28d2c4f",
+  "A": "rejected"
+ },
+ "9": {
+  "pair_id": "bon_L_25edc28d2c4f",
+  "A": "rejected"
+ },
+ "10": {
+  "pair_id": "bon_L_f9fc3236f214",
+  "A": "chosen"
+ }
+}

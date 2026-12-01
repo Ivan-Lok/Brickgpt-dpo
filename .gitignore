@@ -1,0 +1,20 @@
+data/
+runs/
+logs/
+*.lic
+.env
+__pycache__/
+.venv/
+# public-repo policy: large data / images / checkpoints live on S3
+*.png
+*.jpg
+*.pt
+*.safetensors
+*.bin
+*.ckpt
+*.zip
+tokenizer.json
+.env
+.env.*
+__pycache__/
+.pytest_cache/

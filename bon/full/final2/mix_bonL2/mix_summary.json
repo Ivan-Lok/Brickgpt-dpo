@@ -1,0 +1,22 @@
+{
+ "train": 150,
+ "heldout": 45,
+ "dpo_ep": 4,
+ "steps": 40,
+ "kinds": {
+  "G": 40,
+  "S": 106,
+  "L": 4
+ },
+ "levels": {
+  "F>R": 26,
+  "F>unstable": 53,
+  "R>unstable": 57,
+  "F>X": 10,
+  "R>X": 4
+ },
+ "notes": {
+  "FX_duplicated": 5,
+  "G_dropped_by_review": 3
+ }
+}

@@ -1,0 +1,4 @@
+batch_02 pairs 25 keep 17 esc 8 prompts 60 prompts_esc 19
+batch_03 pairs 32 keep 20 esc 10 prompts 96 prompts_esc 29
+batch_04 pairs 32 keep 9 esc 20 prompts 132 prompts_esc 81
+batch_05 pairs 41 keep 8 esc 28 prompts 158 prompts_esc 111

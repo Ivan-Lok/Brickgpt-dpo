@@ -1,0 +1,1 @@
+{"train": 336, "heldout": 98, "dpo_ep": 2, "steps": 42, "kinds": {"G": 58, "S": 213, "L": 15, "E": 50}, "levels": {"F>R": 40, "F>unstable": 114, "R>unstable": 114, "F>X": 12, "R>X": 6, "R=R": 20, "F=F": 30}, "G_dropped": 7}

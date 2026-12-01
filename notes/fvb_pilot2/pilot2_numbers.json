@@ -1,0 +1,203 @@
+{
+ "n_cuts": {
+  "('chairs', 'phys', 'first_unstable', 'clean')": 32,
+  "('chairs', 'phys', 'first_unstable', 'near-scratch')": 10,
+  "('tables', 'phys', 'first_unstable', 'clean')": 17,
+  "('tables', 'shape', 'tall', 'clean')": 2,
+  "('tables', 'shape', 'leg_top', 'clean')": 3,
+  "('tables', 'shape', 'mid_leg', 'near-scratch')": 1,
+  "('tables', 'shape', 'mid_leg', 'clean')": 3
+ },
+ "v2_as_run": {
+  "label": "v2_as_run",
+  "pairs": 39,
+  "pairs_per_boxh": 43.2,
+  "chair_pairs": 30,
+  "table_pairs": 9,
+  "rej_trunc_share": 0.0,
+  "distinct_captions_with_pair": 24,
+  "mean_d_chosen": 0.05,
+  "mean_d_rejected": 0.052,
+  "phys/chair": "20/32 cuts with pair (30 pairs)",
+  "phys/table": "6/17 cuts with pair (8 pairs)",
+  "shape/table": "1/8 cuts with pair (1 pairs)",
+  "phys_cuts_with_pair_frac": 0.531,
+  "shape_captions_with_pair": "1/6",
+  "probe_cv_acc": {
+   "tok": 0.61,
+   "bricks": 0.61,
+   "height": 0.54
+  }
+ },
+ "v2_as_run_clean_only": {
+  "label": "v2_as_run clean-prefix only",
+  "pairs": 39,
+  "pairs_per_boxh": 43.2,
+  "chair_pairs": 30,
+  "table_pairs": 9,
+  "rej_trunc_share": 0.0,
+  "distinct_captions_with_pair": 24,
+  "mean_d_chosen": 0.05,
+  "mean_d_rejected": 0.052,
+  "phys/chair": "20/32 cuts with pair (30 pairs)",
+  "phys/table": "6/17 cuts with pair (8 pairs)",
+  "shape/table": "1/8 cuts with pair (1 pairs)",
+  "phys_cuts_with_pair_frac": 0.531,
+  "shape_captions_with_pair": "1/6",
+  "probe_cv_acc": {
+   "tok": 0.61,
+   "bricks": 0.61,
+   "height": 0.54
+  }
+ },
+ "v2_cap18": {
+  "label": "v2_cap18",
+  "pairs": 39,
+  "pairs_per_boxh": 43.2,
+  "chair_pairs": 30,
+  "table_pairs": 9,
+  "rej_trunc_share": 0.0,
+  "distinct_captions_with_pair": 24,
+  "mean_d_chosen": 0.05,
+  "mean_d_rejected": 0.052,
+  "phys/chair": "20/32 cuts with pair (30 pairs)",
+  "phys/table": "6/17 cuts with pair (8 pairs)",
+  "shape/table": "1/8 cuts with pair (1 pairs)",
+  "phys_cuts_with_pair_frac": 0.531,
+  "shape_captions_with_pair": "1/6",
+  "probe_cv_acc": {
+   "tok": 0.61,
+   "bricks": 0.61,
+   "height": 0.54
+  }
+ },
+ "trunc_rate_chairs_as_run": 0.008,
+ "trunc_rate_tables_as_run": 0.04,
+ "trunc_rate_chairs_cap18": 0.008,
+ "trunc_rate_tables_cap18": 0.05,
+ "stab_h2": {
+  "label": "stab-h2 (phys only; no DSG floor)",
+  "pairs": 54,
+  "pairs_per_boxh": 59.9,
+  "chair_pairs": 42,
+  "table_pairs": 12,
+  "rej_trunc_share": 0.02,
+  "distinct_captions_with_pair": 33,
+  "mean_d_chosen": 0.067,
+  "mean_d_rejected": 0.078,
+  "phys/chair": "27/32 cuts with pair (42 pairs)",
+  "phys/table": "9/17 cuts with pair (11 pairs)",
+  "shape/table": "1/8 cuts with pair (1 pairs)",
+  "phys_cuts_with_pair_frac": 0.735,
+  "shape_captions_with_pair": "1/6",
+  "probe_cv_acc": {
+   "tok": 0.55,
+   "bricks": 0.55,
+   "height": 0.49
+  },
+  "phys_pairs_only": 53,
+  "v2_phys_pairs": 38,
+  "removed_by_dsg_floor": 15
+ },
+ "stab_h2_cap18": {
+  "label": "stab-h2 cap18",
+  "pairs": 54,
+  "pairs_per_boxh": 59.9,
+  "chair_pairs": 42,
+  "table_pairs": 12,
+  "rej_trunc_share": 0.02,
+  "distinct_captions_with_pair": 33,
+  "mean_d_chosen": 0.067,
+  "mean_d_rejected": 0.078,
+  "phys/chair": "27/32 cuts with pair (42 pairs)",
+  "phys/table": "9/17 cuts with pair (11 pairs)",
+  "shape/table": "1/8 cuts with pair (1 pairs)",
+  "phys_cuts_with_pair_frac": 0.735,
+  "shape_captions_with_pair": "1/6",
+  "probe_cv_acc": {
+   "tok": 0.55,
+   "bricks": 0.55,
+   "height": 0.49
+  }
+ },
+ "removal_phys_table": {
+  "candidate_pairs": 34,
+  "pass_d": 29,
+  "pass_ratio": 23,
+  "pass_both": 21,
+  "removed_by_d_only": 2,
+  "removed_by_ratio_only": 8,
+  "removed_by_either": 13
+ },
+ "removal_phys_chair": {
+  "candidate_pairs": 102,
+  "pass_d": 102,
+  "pass_ratio": 69,
+  "pass_both": 69,
+  "removed_by_d_only": 0,
+  "removed_by_ratio_only": 33,
+  "removed_by_either": 33
+ },
+ "removal_shape_table": {
+  "candidate_pairs": 11,
+  "pass_d": 5,
+  "pass_ratio": 8,
+  "pass_both": 2,
+  "removed_by_d_only": 6,
+  "removed_by_ratio_only": 3,
+  "removed_by_either": 9
+ },
+ "table_chosen_cands": {
+  "n": 26,
+  "H_quantiles_P10_25_50_75_90": [
+   7.0,
+   9.0,
+   12.0,
+   14.0,
+   17.5
+  ],
+  "bricks_quantiles": [
+   52.5,
+   55.5,
+   97.5,
+   117.5,
+   134.5
+  ],
+  "GT_H_prior_P10_25_50_75_90": [
+   6.0,
+   7.0,
+   9.0,
+   12.0,
+   17.0
+  ],
+  "share_in_P25_75_band": 0.31,
+  "share_in_P10_90_band": 0.58,
+  "share_no_top": 0.08,
+  "d_quantiles": [
+   0.0,
+   0.0,
+   0.160812150789338,
+   0.4143594366395301,
+   0.7796627644515337
+  ],
+  "H_gt18": 0
+ },
+ "table_all_sib_H_quantiles": [
+  7.0,
+  8.0,
+  11.5,
+  16.0,
+  18.0
+ ],
+ "table_all_sib_H_gt18_share": 0.01,
+ "table_unstable_prefix_by_cut": {
+  "unstable": 15,
+  "total": 41,
+  "by_kind": {
+   "phys": 7,
+   "legtop": 2,
+   "midleg": 1,
+   "tall": 5
+  }
+ }
+}

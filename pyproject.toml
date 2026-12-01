@@ -1,0 +1,34 @@
+[project]
+name = "brickrl"
+version = "0.0.1"
+requires-python = ">=3.11,<3.12"   # bpy (pulled in by brickgpt) only ships wheels for specific Pythons
+dependencies = [
+    "brickgpt @ git+https://github.com/AvaLovelace1/BrickGPT.git@9c53c7cb65f9de0df89562cc74b2d2e270fbcab4",
+    "gurobipy",
+    "torch",
+    "transformers>=4.51,<5",   # v5 apply_chat_template returns BatchEncoding -> breaks brickgpt llm.py
+    "peft",
+    "trl",
+    "datasets",
+    "accelerate",
+    "numpy>=2",
+    "tqdm",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/brickrl"]
+
+[tool.hatch.metadata]
+allow-direct-references = true   # needed for the brickgpt git dependency, else `uv sync` fails
+
+[tool.uv]
+# brickgpt pins numpy<2 only for bpy (rendering), which this package never imports. pyarrow/datasets/trl
+# need numpy 2, so override it. Rendering stays in Elwin's separate upstream env.
+override-dependencies = ["numpy>=2"]

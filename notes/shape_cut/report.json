@@ -1,0 +1,123 @@
+{
+ "samples_total_unique": 194,
+ "table_samples_used": 123,
+ "dropped_leak_samples": 0,
+ "p10_90": {
+  "stable": {
+   "samples": 48,
+   "viol_samples": 14,
+   "captions": 34,
+   "viol_captions_distinct": 13,
+   "viol_kinds_samples": {
+    "no_top": 4,
+    "tall": 2,
+    "flat": 8,
+    "leg_long": 2,
+    "leg_short": 1
+   },
+   "viol_with_cut_found": 10
+  },
+  "unstable": {
+   "samples": 36,
+   "viol_samples": 23,
+   "captions": 29,
+   "viol_captions_distinct": 20,
+   "viol_kinds_samples": {
+    "no_top": 14,
+    "flat": 5,
+    "leg_long": 4,
+    "tall": 4,
+    "leg_short": 1
+   },
+   "viol_with_cut_found": 8
+  },
+  "early_stop": {
+   "samples": 39,
+   "viol_samples": 29,
+   "captions": 29,
+   "viol_captions_distinct": 25,
+   "viol_kinds_samples": {
+    "leg_short": 6,
+    "tall": 13,
+    "no_top": 18,
+    "leg_long": 3,
+    "flat": 1
+   },
+   "viol_with_cut_found": 11
+  },
+  "ALL": {
+   "samples": 123,
+   "viol_samples": 66,
+   "captions": 63,
+   "viol_captions_distinct": 49,
+   "viol_kinds_samples": {
+    "no_top": 36,
+    "leg_short": 8,
+    "tall": 19,
+    "flat": 14,
+    "leg_long": 9
+   },
+   "viol_with_cut_found": 26
+  }
+ },
+ "p25_75": {
+  "stable": {
+   "samples": 48,
+   "viol_samples": 28,
+   "captions": 34,
+   "viol_captions_distinct": 22,
+   "viol_kinds_samples": {
+    "no_top": 4,
+    "leg_short": 10,
+    "tall": 5,
+    "flat": 10,
+    "leg_long": 11
+   },
+   "viol_with_cut_found": 20
+  },
+  "unstable": {
+   "samples": 36,
+   "viol_samples": 32,
+   "captions": 29,
+   "viol_captions_distinct": 27,
+   "viol_kinds_samples": {
+    "no_top": 14,
+    "flat": 11,
+    "leg_short": 7,
+    "tall": 13,
+    "leg_long": 6
+   },
+   "viol_with_cut_found": 15
+  },
+  "early_stop": {
+   "samples": 39,
+   "viol_samples": 38,
+   "captions": 29,
+   "viol_captions_distinct": 29,
+   "viol_kinds_samples": {
+    "leg_short": 9,
+    "leg_long": 9,
+    "tall": 22,
+    "no_top": 18,
+    "flat": 1
+   },
+   "viol_with_cut_found": 17
+  },
+  "ALL": {
+   "samples": 123,
+   "viol_samples": 98,
+   "captions": 63,
+   "viol_captions_distinct": 59,
+   "viol_kinds_samples": {
+    "no_top": 36,
+    "leg_short": 26,
+    "flat": 22,
+    "leg_long": 26,
+    "tall": 40
+   },
+   "viol_with_cut_found": 42
+  }
+ },
+ "tables_by_capgroup_p10_90_exclusive": {},
+ "note_no_top_excl": "viol_with_cut_found counts violating captions where a leg-top was detected (cut possible); 'no_top' samples have no cut."
+}

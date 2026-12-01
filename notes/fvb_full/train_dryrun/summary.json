@@ -1,0 +1,177 @@
+{
+ "cutoff": "dryrun",
+ "include_scan": true,
+ "tokenizer": "real(tokenizers, base tokenizer.json)",
+ "seed": 20261201,
+ "split_heldout_frac": "hash<20 (fixed 20%, no fallback)",
+ "near_end_def": "cut_frac>=0.9",
+ "warnings": [],
+ "heldout_captions": 16,
+ "heldout_share_by_category": {
+  "chair": "13/76",
+  "table": "3/34"
+ },
+ "train_captions_total": 94,
+ "arms": {
+  "fvb": {
+   "train": {
+    "pairs": 97,
+    "captions": 67,
+    "chair": 73,
+    "table": 24,
+    "near_scratch_share": 0.144,
+    "near_end_share": 0.062,
+    "scan_share": 0.155,
+    "max_pairs_per_caption": 3
+   },
+   "train_probe": {
+    "d_tokens": 0.5,
+    "d_bricks": 0.5,
+    "d_height": 0.49
+   },
+   "heldout_probe": {
+    "d_tokens": 0.48,
+    "d_bricks": 0.48,
+    "d_height": 0.56
+   },
+   "heldout_probe_lenmatched": {
+    "d_tokens": 0.2,
+    "d_bricks": 0.2,
+    "d_height": 0.5
+   },
+   "caps_applied": {
+    "per_caption_cap4_dropped": 0,
+    "near_scratch_dropped": 1
+   },
+   "heldout": {
+    "pairs": 25,
+    "captions": 15,
+    "chair": 21,
+    "table": 4,
+    "near_scratch_share": 0.12,
+    "near_end_share": 0.08,
+    "scan_share": 0.08,
+    "max_pairs_per_caption": 3
+   },
+   "heldout_lenmatched": {
+    "threshold": 0.1,
+    "pairs": 18,
+    "captions": 13,
+    "chair": 15,
+    "table": 3,
+    "near_scratch_share": 0.111,
+    "near_end_share": 0.056,
+    "scan_share": 0.056,
+    "max_pairs_per_caption": 2
+   },
+   "heldout_by_tags": {
+    "category": {
+     "chair": 21,
+     "table": 4
+    },
+    "cut_method": {
+     "flagged": 23,
+     "scan": 2
+    },
+    "near_scratch": 3
+   }
+  },
+  "stab_h2": {
+   "train": {
+    "pairs": 97,
+    "captions": 75,
+    "chair": 73,
+    "table": 24,
+    "near_scratch_share": 0.134,
+    "near_end_share": 0.062,
+    "scan_share": 0.175,
+    "max_pairs_per_caption": 4
+   },
+   "train_probe": {
+    "d_tokens": 0.52,
+    "d_bricks": 0.52,
+    "d_height": 0.51
+   },
+   "heldout_probe": {
+    "d_tokens": 0.36,
+    "d_bricks": 0.36,
+    "d_height": 0.56
+   },
+   "heldout_probe_lenmatched": {
+    "d_tokens": 0.55,
+    "d_bricks": 0.55,
+    "d_height": 0.55
+   },
+   "caps_applied": {},
+   "heldout": {
+    "pairs": 28,
+    "captions": 16,
+    "chair": 24,
+    "table": 4,
+    "near_scratch_share": 0.143,
+    "near_end_share": 0.071,
+    "scan_share": 0.071,
+    "max_pairs_per_caption": 3
+   },
+   "heldout_lenmatched": {
+    "threshold": 0.1,
+    "pairs": 20,
+    "captions": 14,
+    "chair": 17,
+    "table": 3,
+    "near_scratch_share": 0.15,
+    "near_end_share": 0.05,
+    "scan_share": 0.05,
+    "max_pairs_per_caption": 2
+   },
+   "heldout_by_tags": {
+    "category": {
+     "chair": 24,
+     "table": 4
+    },
+    "cut_method": {
+     "flagged": 26,
+     "scan": 2
+    },
+    "near_scratch": 4
+   }
+  },
+  "stab_h2_full_reportonly": {
+   "train": {
+    "pairs": 138,
+    "captions": 94,
+    "chair": 101,
+    "table": 37,
+    "near_scratch_share": 0.13,
+    "near_end_share": 0.051,
+    "scan_share": 0.167,
+    "max_pairs_per_caption": 4
+   },
+   "caps_applied": {
+    "per_caption_cap4_dropped": 0
+   },
+   "train_probe": {
+    "d_tokens": 0.51,
+    "d_bricks": 0.51,
+    "d_height": 0.51
+   }
+  }
+ },
+ "pre_cap_train_pairs": {
+  "fvb": 98,
+  "stab_h2": 138
+ },
+ "total_pairs": {
+  "fvb": 123,
+  "stab_h2": 166
+ },
+ "sha256": {
+  "fvb_heldout.jsonl": "bc914765152a4c00",
+  "fvb_heldout_lenmatched.jsonl": "b95e9f67e23a55c1",
+  "fvb_train.jsonl": "5801e06338ca801d",
+  "stab_h2_full_train.jsonl": "3dd8135bdd160f73",
+  "stab_h2_heldout.jsonl": "87e0278883c0925b",
+  "stab_h2_heldout_lenmatched.jsonl": "43a89b1ab2d831e2",
+  "stab_h2_train.jsonl": "b54b3e8e193003f2"
+ }
+}

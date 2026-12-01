@@ -1,0 +1,22 @@
+{
+ "1": {
+  "pair_id": "bonL2_G_a0a3a665d044",
+  "A": "chosen"
+ },
+ "2": {
+  "pair_id": "bonL1_G_f90edf10db6c",
+  "A": "chosen"
+ },
+ "3": {
+  "pair_id": "bonL3_G_f94f148e838e",
+  "A": "rejected"
+ },
+ "4": {
+  "pair_id": "bonL3_G_79b4fbaeca80",
+  "A": "rejected"
+ },
+ "5": {
+  "pair_id": "bonL0_G_80a21d115553",
+  "A": "chosen"
+ }
+}

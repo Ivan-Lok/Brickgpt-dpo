@@ -1,0 +1,5 @@
+{"prefix_id": "n617404729b8__0phys", "cut_type": "phys", "prefix_len": 1, "stable_tol0": true, "floating_idx": [], "collision": false, "first_flagged_idx_strict": null, "max_stress_strict": 0.0}
+{"prefix_id": "n9f045a53321__0phys", "cut_type": "phys", "prefix_len": 1, "stable_tol0": true, "floating_idx": [], "collision": false, "first_flagged_idx_strict": null, "max_stress_strict": 0.0}
+{"prefix_id": "na86113cdebb__0phys", "cut_type": "phys", "prefix_len": 7, "stable_tol0": true, "floating_idx": [], "collision": false, "first_flagged_idx_strict": null, "max_stress_strict": 0.0196}
+{"prefix_id": "nc141be3b53d__0phys", "cut_type": "phys", "prefix_len": 73, "stable_tol0": true, "floating_idx": [], "collision": false, "first_flagged_idx_strict": null, "max_stress_strict": 0.0529}
+{"prefix_id": "nfaa3643d057__0phys", "cut_type": "phys", "prefix_len": 22, "stable_tol0": true, "floating_idx": [], "collision": false, "first_flagged_idx_strict": null, "max_stress_strict": 0.0}

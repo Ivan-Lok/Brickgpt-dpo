@@ -1,0 +1,69 @@
+{
+ "prefixes": 19,
+ "n_samples": 105,
+ "n_feasible": 30,
+ "n_unstable": 51,
+ "pairs_S": 9,
+ "pairs_L": 5,
+ "no_feasible": 8,
+ "pairs_F": 3,
+ "pairs_C": 2,
+ "train_pairs": 13,
+ "heldout_pairs": 6,
+ "args": {
+  "samples": [
+   "samples_ip-172-31-37-51_w0.jsonl",
+   "samples_ip-172-31-37-51_w1.jsonl",
+   "samples_ip-172-31-37-51_w2.jsonl"
+  ],
+  "clip": [
+   "clip.jsonl"
+  ],
+  "gt_clip": [
+   "gt_clip.jsonl"
+  ],
+  "pool": "../../bon/prefix_pool.jsonl",
+  "out_dir": "pairs3",
+  "types": "S,C,F,L",
+  "max_per_prefix": 4,
+  "clip_margin": 0.015,
+  "gt_clip_slack": 0.02,
+  "abs_clip_floor": 0.0,
+  "fill_slack": 0.05,
+  "f_holes": 0.05,
+  "f_dlayer": 0.1,
+  "f_clip_band": 0.01,
+  "q_margin": 0.05,
+  "min_diff": 0.05,
+  "small_tol": 9.0,
+  "len_ratio_max": 9.0,
+  "heldout_frac": 0.2,
+  "max_ratio": 1.75,
+  "long_ratio": 2.0,
+  "max_dh": 3
+ },
+ "pairs": 19,
+ "by_kind": {
+  "S": 9,
+  "L": 5,
+  "F": 3,
+  "C": 2
+ },
+ "small_gap_before": -0.0429,
+ "small_gap_after": -0.0429,
+ "len_ratio_nonL_before": 1.563,
+ "len_ratio_nonL_after": 1.563,
+ "dropped": {},
+ "captions": 10,
+ "prefixes_with_pairs": 10,
+ "mean_iou_w": 0.1927,
+ "mean_iou_l": 0.1532,
+ "mean_clip_w": 0.294,
+ "mean_clip_l": 0.2633,
+ "mean_dino_w": 0.9163,
+ "mean_dino_l": 0.885,
+ "mean_fill_w": 0.3199,
+ "mean_fill_l": 0.2885,
+ "denser_chosen": 12,
+ "longer_chosen": 5
+}

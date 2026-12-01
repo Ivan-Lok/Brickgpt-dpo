@@ -1,0 +1,78 @@
+{
+ "1": {
+  "pair_id": "bon_S_aeefabe183e2",
+  "A": "chosen"
+ },
+ "2": {
+  "pair_id": "bon_L_aeefabe183e2",
+  "A": "chosen"
+ },
+ "3": {
+  "pair_id": "bon_S_434420e4e6f6",
+  "A": "rejected"
+ },
+ "4": {
+  "pair_id": "bon_F_ed99e1b75a0c",
+  "A": "rejected"
+ },
+ "5": {
+  "pair_id": "bon_S_aaa8b9e0a6d6",
+  "A": "chosen"
+ },
+ "6": {
+  "pair_id": "bon_C_aaa8b9e0a6d6",
+  "A": "rejected"
+ },
+ "7": {
+  "pair_id": "bon_L_aaa8b9e0a6d6",
+  "A": "chosen"
+ },
+ "8": {
+  "pair_id": "bon_S_f92083c64e3b",
+  "A": "rejected"
+ },
+ "9": {
+  "pair_id": "bon_S_290e7bf81e37",
+  "A": "rejected"
+ },
+ "10": {
+  "pair_id": "bon_C_290e7bf81e37",
+  "A": "chosen"
+ },
+ "11": {
+  "pair_id": "bon_F_290e7bf81e37",
+  "A": "chosen"
+ },
+ "12": {
+  "pair_id": "bon_S_30dd3717f5f3",
+  "A": "chosen"
+ },
+ "13": {
+  "pair_id": "bon_L_30dd3717f5f3",
+  "A": "rejected"
+ },
+ "14": {
+  "pair_id": "bon_S_85dbd04af264",
+  "A": "chosen"
+ },
+ "15": {
+  "pair_id": "bon_S_b085caf94f3a",
+  "A": "chosen"
+ },
+ "16": {
+  "pair_id": "bon_F_b085caf94f3a",
+  "A": "rejected"
+ },
+ "17": {
+  "pair_id": "bon_L_b085caf94f3a",
+  "A": "chosen"
+ },
+ "18": {
+  "pair_id": "bon_S_f9fc3236f214",
+  "A": "chosen"
+ },
+ "19": {
+  "pair_id": "bon_L_f9fc3236f214",
+  "A": "chosen"
+ }
+}

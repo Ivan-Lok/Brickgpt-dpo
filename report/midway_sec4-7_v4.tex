@@ -1,0 +1,253 @@
+% ============================================================================
+% Midway executive summary, Sections 4--7 (v4)
+% Base: the team's merged version (PDF 6), keeping teammates' edits.
+% Restored from v3: per-variant ladder headings in Sec 4, the Fig. ?? fix in
+% Planned experiments, the plan-risk sentence, the full AI-use (Ivan) paragraph,
+% and Sec 7 costs from the course price sheet (spot g5.2xlarge is not on it).
+% Tables 1--2 are single-column; only fig:bricks is kept.
+% ============================================================================
+\providecommand{\tbd}{\textcolor{gray}{--}}
+
+\section{Approach}
+\label{sec:approach}
+
+We run a controlled study of which preference pairs best distill BrickGPT's
+rollback into the policy, extending BrickDPO~\citep{brickdpo2025} on top
+of our replication (Fig.~\ref{fig:overview}). $\pi_{\mathrm{SFT}}$ is the
+released BrickGPT (LoRA $r{=}32$, $\alpha{=}16$); the goal is a policy that is
+stable in one pass with RB off.
+
+\paragraph{Feedback.}
+On training captions stratified over the 21 categories, $\pi_{\mathrm{SFT}}$
+yields whole builds ($K{=}4$ samples per caption, RS on, RB off, labeled by
+the Gurobi check) and rollback triples: a rollback at brick $k$ gives the
+stable prefix $P=b_{1:k-1}$, the discarded continuation $y_l$ (starting at
+the brick the solver flagged), and the suffix $y_w$ of the build that finally
+passes. Whole builds feed RFT and DPO-seq; triples feed DPO-prefix and
+DPO-local. We keep a triple only if $P$ is a
+prefix of the final build and
+$\mathrm{IoU}(B_w,B^\star)\ge\mathrm{IoU}(B_l,B^\star)-0.05$, so smaller or
+flatter builds are not preferred for free (team-written
+\texttt{rollback\_logger.py}, \texttt{build\_pairs.py}).
+
+\paragraph{Objective.}
+Every variant trains a fresh LoRA from $\pi_{\mathrm{SFT}}$ with
+$\pi_{\mathrm{ref}}=\pi_{\mathrm{SFT}}$ on the same number of examples;
+the DPO variants minimize the DPO loss~\citep{rafailov2023dpo}
+\begin{equation}
+\mathcal{L} = -\mathbb{E}\big[\log\sigma\big(r_\theta(x,y_w)-r_\theta(x,y_l)\big)\big],
+\label{eq:dpo}
+\end{equation}
+where $r_\theta(x,y)=\beta\log[\pi_\theta(y\mid x)/\pi_{\mathrm{ref}}(y\mid x)]$,
+$\beta{=}0.1$, learning rate $5{\times}10^{-6}$. Because $\log\pi(y\mid x)$
+sums over tokens, the pair design decides which bricks get gradient and
+whether the margin can be won by length instead of stability. Each variant
+below changes one thing.
+
+\paragraph{RFT.}
+Fine-tunes with the SFT loss on the model's own stable, filtered
+builds~\citep{gulcehre2023rest}: the same successes with no failures,
+testing whether negatives matter.
+
+\paragraph{DPO-seq.}
+Pairs a stable and an unstable whole build sampled independently for the
+same caption ($x=c$). They differ from the first brick, so gradient spreads over bricks that did not cause the collapse.
+
+\paragraph{DPO-prefix (BrickDPO).}
+Uses $x=(c,P)$ with whole continuations, so both sides branch where the
+failure starts, as in Step-DPO~\citep{lai2024stepdpo}. Since
+$\log\pi(P\oplus y)=\log\pi(P)+\log\pi(y\mid P)$, the prefix cancels in the
+margin; the real change from DPO-seq is the rollback-matched branch point.
+But $y_w$ and $y_l$ differ in length, and BrickDPO's builds grew from 105.6 to
+up to 200 bricks, a known DPO length bias~\citep{lu2024sampo,liu2024lddpo}.
+
+\paragraph{DPO-local (ours).}
+Cuts both continuations to their first $n=\min(m,|y_w|,|y_l|)$ bricks. This
+equalizes length in bricks, puts gradient only right after the branch point, and drops
+EOS from both sides, so stopping stays with $\pi_{\mathrm{SFT}}$. Collapses
+caused by load added much later fall outside the window, so we sweep
+$m\in\{1,5,20\}$. Training uses TRL~\citep{vonwerra2020trl} with tokenization
+matching BrickGPT's continuation prompt (\texttt{train\_dpo.py}).
+
+% ============================================================================
+\section{Experiments}
+\label{sec:experiments}
+
+\paragraph{Setup.}
+We use the authors' 250 evaluation prompts and decoding settings (temperature
+0.6, up to 500 rejections per brick, up to 100 rollbacks), seed 42, on free
+Kaggle T4 GPUs. Meta's Llama access was pending, so midway runs load the base
+weights from an ungated copy of the same model
+(\texttt{unsloth/Llama-3.2-1B-Instruct}) with the BrickGPT adapter merged
+locally; later runs will use Meta's official weights. The authors' generation
+script reads each build under the key \texttt{lego}, while current BrickGPT
+returns \texttt{bricks}, so we generate with our own script in the same output
+format.
+
+\paragraph{Baseline replication (RQ1).}
+Table~\ref{tab:replication} reproduces the paper's decoding ablation. With no
+RS and no RB, 36.4\% of builds are valid and 12.8\% stable (paper: 37.2\% and
+12.8\%); with RS only, all are valid and 23.2\% stable (paper: 24.0\%). Full
+RS+RB finished the first 24 of its 30 prompts before the session ended: 23 of
+24 are stable (paper: 98.8\%), and the one failure used all 100 rollbacks.
+Every paper validity and stability value lies inside our 95\% interval, and
+RS-only builds are identical to No RS/no RB builds wherever the latter are
+valid. Rollback costs a median of 3 rollbacks and 137\,s per build versus the
+paper's 2 and 40.8\,s (hardware not stated), likely because the T4 is slower
+and our builds needed slightly more rollbacks; we will rerun RS+RB on all 250
+prompts on AWS. CLIP and DINO are deferred because rendering is too slow on
+our current hardware.
+
+\paragraph{Training pipeline check (not a result).}
+On 64 synthetic pairs (real stable builds cut at a random brick, with $y_l$
+the true suffix lifted three layers), 30 steps per variant at a deliberately
+high learning rate ($5{\times}10^{-5}$) cut the loss from 0.693 to about 0.50
+(seq, prefix) and 0.55 (local); on these pairs seq and prefix coincide
+because the shared prefix cancels. The merged DPO-local adapter loads into BrickGPT and changes 4
+of 5 test builds. The real-pair pilot moves from Nov~20 to Nov~25, pending the
+rollback logger and pair builder.
+
+\paragraph{Planned experiments.}
+Table~\ref{tab:main} is the planned comparison, filled once per matched
+budget (500 and 1k pairs): RFT and the three DPO variants against
+$\pi_{\mathrm{SFT}}$ (RQ2), the DPO-local window sweep $m\in\{1,5,20\}$ (RQ3),
+and DPO-local without the shape filter (RQ4). DPO should beat
+$\pi_{\mathrm{SFT}}$'s 23.2\% Stable@1 and RFT, and DPO-local should match
+DPO-prefix with brick counts near $\pi_{\mathrm{SFT}}$. We expect a small
+$m$ to fix local errors but miss load-driven collapses, so Stable@1 should
+peak at an intermediate $m$; without the IoU filter we expect more Stable@1
+but smaller builds and more 1$\times$1 bricks; and higher Stable@1 should
+mean fewer rollbacks and faster RB-on builds.
+Fig.~\ref{fig:bricks} tracks brick counts, where a shift right of BrickGPT
+signals inflation. For RQ5, each model's RB-on run gives final stability
+against seconds per build. All comparisons use bootstrap 95\% CIs over
+prompts.
+
+\begin{table}[t]
+\centering
+\caption{Replication of BrickGPT (Pun et al., Table~1), \emph{paper / ours}; $\pm$: half-width of a 95\% bootstrap CI. CLIP/DINO pending. All runs on a Tesla T4; RS+RB: first 24 prompts.}
+\label{tab:replication}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+ & No RS, no RB & RS only & RS + RB \\
+\scriptsize ours: & \scriptsize full250, n=250 & \scriptsize full250, n=250 & \scriptsize first24, n=24 \\
+\midrule
+\% valid & 37.2 / 36.4\textsubscript{$\pm$6.0} & 100.0 / 100.0\textsubscript{$\pm$0.0} & 100.0 / 100.0\textsubscript{$\pm$0.0} \\
+\% stable & 12.8 / 12.8\textsubscript{$\pm$4.2} & 24.0 / 23.2\textsubscript{$\pm$5.0} & 98.8 / 95.8\textsubscript{$\pm$6.2} \\
+Mean stab. & 0.956 / 0.960\textsubscript{$\pm$0.01} & 0.947 / 0.946\textsubscript{$\pm$0.01} & 0.996 / 0.996\textsubscript{$\pm$0.00} \\
+Min.\ stab. & 0.325 / 0.322\textsubscript{$\pm$0.09} & 0.228 / 0.217\textsubscript{$\pm$0.05} & 0.915 / 0.916\textsubscript{$\pm$0.08} \\
+Rollbacks (med.) & n/a & n/a & 2.0 / 3.0\textsubscript{$\pm$1.5} \\
+Sec./build (med.) & n/r / 26.0\textsubscript{$\pm$2.8} & n/r / 29.1\textsubscript{$\pm$2.7} & 40.8 / 137.1\textsubscript{$\pm$90.7} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Planned comparison (RQ2--RQ4). Stable@1: RS, no RB; other columns with RB (medians for rollbacks and time). BrickGPT: Stable@1 from RS-only ($n{=}250$), rest from RS+RB ($n{=}24$). --: not run yet.}
+\label{tab:main}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Model & Stable@1 & Final \% & Rollb. & s/build & \#bricks & \% 1$\times$1 \\
+\midrule
+BrickGPT (ours) & 23.2\textsubscript{$\pm$5.0} & 95.8\textsubscript{$\pm$6.2} & 3.0 & 137.1 & 79.5 & 18.0 \\
+\midrule
+RFT & \tbd & \tbd & \tbd & \tbd & \tbd & \tbd \\
+DPO-seq & \tbd & \tbd & \tbd & \tbd & \tbd & \tbd \\
+DPO-prefix (BrickDPO) & \tbd & \tbd & \tbd & \tbd & \tbd & \tbd \\
+DPO-local, $m{=}1$ & \tbd & \tbd & \tbd & \tbd & \tbd & \tbd \\
+DPO-local, $m{=}5$ & \tbd & \tbd & \tbd & \tbd & \tbd & \tbd \\
+DPO-local, $m{=}20$ & \tbd & \tbd & \tbd & \tbd & \tbd & \tbd \\
+DPO-local, no IoU filter & \tbd & \tbd & \tbd & \tbd & \tbd & \tbd \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig3_brick_counts}
+  \caption{Bricks per build. Box: quartiles; line: median; whiskers: 1.5 IQR.
+  A shift right relative to BrickGPT would indicate build inflation.}
+  \label{fig:bricks}
+\end{figure}
+
+% ============================================================================
+\section{Plan, Human Work, \& AI Use}
+\label{sec:plan}
+
+\begin{table}[h]
+\centering\small
+\caption{Remaining milestones (M = Megha, E = Elwin, I = Ivan).}
+\label{tab:timeline}
+\begin{tabular}{lll}
+\toprule
+Dates & Milestone & Owner \\
+\midrule
+Nov 21--24 & Rollback logger, pair builder, tests & M, I (E reviews) \\
+Nov 22--26 & Whole-build sampling; rollback harvesting & M \\
+Nov 25 & Pilot DPO-local, 500 real pairs & I \\
+Nov 26--Dec 1 & RFT and all DPO variants at 500 / 1k; $m$ sweep & I \\
+Nov 28--Dec 3 & Evaluation, RB off and on; RQ4 & E, M \\
+Dec 2--10 & Poster; final report and code & all \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Plan and human work.}
+Table~\ref{tab:timeline} updates the proposal: the pilot moves to Nov~25 and
+pair budgets shrink to 500 and 1k to fit the shared \$300 credit. Megha owns
+inference and replication (RQ1, RQ5), Elwin evaluation and the shortcut
+analysis (RQ4), and Ivan pairs and training (RQ2--3); Megha and Ivan
+pair-program the logger and pair builder, which Elwin reviews on hand-built
+structures. If the AWS quota stays pending, we keep RB-off work on Kaggle and
+move only rollback harvesting to AWS once it is granted; if cost runs high, we
+use spot instances and drop the 500-pair budget first.
+
+\paragraph{AI use: methods and training (Ivan).}
+We used Claude (Anthropic) for boilerplate code (setup, baseline runner,
+Kaggle notebook, DPO training wrapper), debugging dependency errors, and
+drafting Sections 4--7 from our proposal and run logs, which we revised. The
+rollback logger and pair construction are team-written, and research
+decisions, experiment runs and interpretation are human work. We checked AI
+code by running it end to end (baseline against the paper, the trainer on
+synthetic pairs) and reviewed every edit to the text. Every number comes from
+our own runs; sessions are logged in \texttt{AI\_USE\_LOG.md}. We will keep
+these boundaries for the final report.
+
+% Keep Elwin's "AI use: evaluation and Sections 1--3 (Elwin)" and Megha's
+% "AI use: baseline runs (Megha)" paragraphs here exactly as they are in Overleaf.
+
+% ============================================================================
+\section{Thought Experiment on Compute}
+\label{sec:compute}
+
+\paragraph{Used so far.}
+All midway compute was free Kaggle T4 time (\$0), since our AWS G-instance
+quota request is still pending: about 4 GPU-hours for the No RS/no RB run
+(8,335\,s for 230 builds plus a 20-prompt timing run) and the DPO pipeline
+check, 2.94 for RS-only (including a 20-prompt timing test) and 2.14 for
+RS+RB on 24 prompts, summed from logged per-build times; about 9 T4 GPU-hours
+in total, ${\approx}\$5$ at the course price sheet's \$0.53/h (g4dn.xlarge).
+RB-off builds averaged 35.7\,s without RS and 42.3\,s with it, below the
+proposal's ${\approx}50$\,s A10G assumption; rollback cost (137\,s median) is
+the main risk.
+
+\paragraph{Within \$300.}
+Pair budgets 500 and 1k, 2 seeds, rollback capped at 20 while harvesting,
+RB-on evaluation for three models, RB-off evaluation on free Kaggle GPUs:
+${\approx}174$ A10G GPU-hours worst case, ${\approx}\$176$ at the price
+sheet's on-demand rate (g5.xlarge, \$1.01/h).
+
+\paragraph{With an extra \$450.}
+The full proposal plan: 2k pairs for every variant, 3 seeds, and RB-on
+evaluation for all six models (${\approx}320$ GPU-hours, ${\approx}\$323$ on
+demand), turning RQ3 into a budget curve with error bars.
+
+\paragraph{With \$1{,}000.}
+\$1{,}000 buys ${\approx}990$ A10G-hours on demand. Beyond the full plan, we
+would add an on-policy second round (harvest rollbacks from the best DPO-local
+model and retrain), and run the $m$ sweep and no-filter runs at every budget
+to measure stability hacking against data size. We would keep the 1B model
+fixed, since the question is about pair design.

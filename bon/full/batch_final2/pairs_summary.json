@@ -1,0 +1,72 @@
+{
+ "prefixes": 258,
+ "n_samples": 1085,
+ "n_feasible": 192,
+ "n_unstable": 682,
+ "no_feasible": 163,
+ "pairs_S": 79,
+ "pairs_C": 17,
+ "pairs_L": 8,
+ "pairs_F": 9,
+ "train_pairs": 83,
+ "heldout_pairs": 18,
+ "args": {
+  "samples": [
+   "/tmp/claude-0/-home-user/c0a5566c-2297-5645-af74-63c449b3bb88/scratchpad/full/samples_merged.jsonl"
+  ],
+  "clip": [
+   "/tmp/claude-0/-home-user/c0a5566c-2297-5645-af74-63c449b3bb88/scratchpad/full/east/clip.jsonl",
+   "/tmp/claude-0/-home-user/c0a5566c-2297-5645-af74-63c449b3bb88/scratchpad/full/west/clip.jsonl"
+  ],
+  "gt_clip": [
+   "/tmp/claude-0/-home-user/c0a5566c-2297-5645-af74-63c449b3bb88/scratchpad/full/east/gt_clip.jsonl",
+   "/tmp/claude-0/-home-user/c0a5566c-2297-5645-af74-63c449b3bb88/scratchpad/full/west/gt_clip.jsonl"
+  ],
+  "pool": "/tmp/claude-0/-home-user/c0a5566c-2297-5645-af74-63c449b3bb88/scratchpad/bon/prefix_pool.jsonl",
+  "out_dir": "/tmp/claude-0/-home-user/c0a5566c-2297-5645-af74-63c449b3bb88/scratchpad/full/pairs",
+  "types": "S,C,F,L",
+  "max_per_prefix": 2,
+  "clip_margin": 0.015,
+  "gt_clip_slack": 0.02,
+  "abs_clip_floor": 0.0,
+  "fill_slack": 0.05,
+  "f_holes": 0.05,
+  "f_dlayer": 0.1,
+  "f_clip_band": 0.01,
+  "q_margin": 0.05,
+  "min_diff": 0.05,
+  "small_tol": 0.01,
+  "len_ratio_max": 1.1,
+  "heldout_frac": 0.2,
+  "max_ratio": 1.75,
+  "long_ratio": 2.0,
+  "max_dh": 3
+ },
+ "pairs": 101,
+ "by_kind": {
+  "S": 70,
+  "C": 16,
+  "F": 8,
+  "L": 7
+ },
+ "small_gap_before": -0.0182,
+ "small_gap_after": -0.0097,
+ "len_ratio_nonL_before": 1.173,
+ "len_ratio_nonL_after": 1.097,
+ "dropped": {
+  "small": 7,
+  "length": 5
+ },
+ "captions": 73,
+ "prefixes_with_pairs": 78,
+ "mean_iou_w": 0.2219,
+ "mean_iou_l": 0.2026,
+ "mean_clip_w": 0.2892,
+ "mean_clip_l": 0.276,
+ "mean_dino_w": 0.9131,
+ "mean_dino_l": 0.9065,
+ "mean_fill_w": 0.2546,
+ "mean_fill_l": 0.2568,
+ "denser_chosen": 56,
+ "longer_chosen": 36
+}

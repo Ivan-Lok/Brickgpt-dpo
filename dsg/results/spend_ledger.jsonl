@@ -1,0 +1,19 @@
+{"tag": "gen_questions 131", "in": 107036, "out": 19737, "calls": 131, "usd": 0.05580}
+{"tag": "answer cycles gt seed0", "in": 362, "out": 36, "calls": 1, "usd": 0.00015}
+{"tag": "answer cycles gt,sft,prefix_ep4 seed0", "in": 31560, "out": 2760, "calls": 90, "usd": 0.01278}
+{"tag": "answer cycles gt,sft,prefix_ep4 seed1", "in": 31560, "out": 2760, "calls": 90, "usd": 0.01278}
+{"tag": "answer grid gt,sft,prefix_ep4 seed0", "in": 32910, "out": 2760, "calls": 90, "usd": 0.01318}
+{"tag": "answer grid gt,sft,prefix_ep4 seed1", "in": 32910, "out": 2764, "calls": 90, "usd": 0.01319}
+{"tag": "answer sep gt,sft,prefix_ep4 seed0", "in": 81870, "out": 2768, "calls": 90, "usd": 0.02788}
+{"tag": "answer sep gt,sft,prefix_ep4 seed1", "in": 81870, "out": 2800, "calls": 90, "usd": 0.02792}
+{"tag": "answer both gt,sft,prefix_ep4 seed0", "in": 51180, "out": 2760, "calls": 90, "usd": 0.01867}
+{"tag": "answer both gt,sft,prefix_ep4 seed1", "in": 51180, "out": 2760, "calls": 90, "usd": 0.01867}
+{"tag": "answer both gt,sft,prefix,prefix_ep4,sft_support,sftsup_prefix_ep4,armA,gtsft_prefix_ep4,gtsft_sftsup_prefix_ep4,rft_prefix_ep2,shape_prefix_ep8 seed0", "in": 813956, "out": 41976, "calls": 1441, "usd": 0.29456}
+{"tag": "answer grid bonA_ep2,gt,sft,prefix,prefix_ep4 seed0", "in": 237015, "out": 19084, "calls": 655, "usd": 0.09401}
+{"tag": "answer grid bonAnoEx2_ep2 seed0", "in": 36087, "out": 2885, "calls": 100, "usd": 0.01429}
+{"tag": "answer grid bonAnoEx2_ep2 seed0", "in": 11316, "out": 931, "calls": 31, "usd": 0.00451}
+{"tag": "answer grid sft,prefix,prefix_ep4,bonA_ep2,gt seed1", "in": 237015, "out": 19136, "calls": 655, "usd": 0.09407}
+{"tag": "answer grid bonAnoE_ep2 seed0", "in": 47403, "out": 3820, "calls": 131, "usd": 0.0188}
+{"tag": "answer grid bonAnoEx2_ep2 seed1", "in": 36087, "out": 2897, "calls": 100, "usd": 0.0143}
+{"tag": "answer grid bonAnoE_ep2 seed0", "in": 0, "out": 0, "calls": 0, "usd": 0.0}
+{"tag": "gen_questions fresh200", "in": 163292, "out": 28895, "calls": 200, "usd": 0.08366}

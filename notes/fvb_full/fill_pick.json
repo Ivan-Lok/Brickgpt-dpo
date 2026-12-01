@@ -1,0 +1,169 @@
+{
+ "pool": 323,
+ "total_dfill_le0": 111,
+ "total_dfill_gt0": 212,
+ "results": {
+  "none": {
+   "train": {
+    "pairs": 264,
+    "captions": 184,
+    "chair": 195,
+    "table": 69,
+    "frac_pos_dfill": 0.659,
+    "probes": {
+     "d_tokens": 0.551,
+     "d_bricks": 0.551,
+     "d_height": 0.53,
+     "d_fill": 0.669,
+     "d_small_share": 0.627,
+     "d_rep_layers": 0.521,
+     "d_solid_box": 0.504
+    }
+   },
+   "heldout": {
+    "pairs": 59,
+    "captions": 39,
+    "probes": {
+     "d_tokens": 0.576,
+     "d_bricks": 0.576,
+     "d_height": 0.517,
+     "d_fill": 0.656,
+     "d_small_share": 0.576,
+     "d_rep_layers": 0.526,
+     "d_solid_box": 0.5
+    }
+   },
+   "valid": false
+  },
+  "F-a": {
+   "train": {
+    "pairs": 143,
+    "captions": 112,
+    "chair": 112,
+    "table": 31,
+    "frac_pos_dfill": 0.371,
+    "probes": {
+     "d_tokens": 0.567,
+     "d_bricks": 0.567,
+     "d_height": 0.546,
+     "d_fill": 0.612,
+     "d_small_share": 0.443,
+     "d_rep_layers": 0.51,
+     "d_solid_box": 0.5
+    }
+   },
+   "heldout": {
+    "pairs": 32,
+    "captions": 25,
+    "probes": {
+     "d_tokens": 0.707,
+     "d_bricks": 0.707,
+     "d_height": 0.455,
+     "d_fill": 0.636,
+     "d_small_share": 0.374,
+     "d_rep_layers": 0.562,
+     "d_solid_box": 0.5
+    }
+   },
+   "valid": false
+  },
+  "F-b": {
+   "train": {
+    "pairs": 187,
+    "captions": 140,
+    "chair": 144,
+    "table": 43,
+    "frac_pos_dfill": 0.62,
+    "probes": {
+     "d_tokens": 0.543,
+     "d_bricks": 0.543,
+     "d_height": 0.497,
+     "d_fill": 0.634,
+     "d_small_share": 0.61,
+     "d_rep_layers": 0.47,
+     "d_solid_box": 0.5
+    }
+   },
+   "heldout": {
+    "pairs": 39,
+    "captions": 29,
+    "probes": {
+     "d_tokens": 0.593,
+     "d_bricks": 0.593,
+     "d_height": 0.537,
+     "d_fill": 0.58,
+     "d_small_share": 0.509,
+     "d_rep_layers": 0.463,
+     "d_solid_box": 0.5
+    }
+   },
+   "valid": false
+  },
+  "F-c": {
+   "train": {
+    "pairs": 180,
+    "captions": 143,
+    "chair": 138,
+    "table": 42,
+    "frac_pos_dfill": 0.5,
+    "probes": {
+     "d_tokens": 0.561,
+     "d_bricks": 0.561,
+     "d_height": 0.517,
+     "d_fill": 0.514,
+     "d_small_share": 0.558,
+     "d_rep_layers": 0.511,
+     "d_solid_box": 0.5
+    }
+   },
+   "heldout": {
+    "pairs": 42,
+    "captions": 30,
+    "probes": {
+     "d_tokens": 0.629,
+     "d_bricks": 0.629,
+     "d_height": 0.465,
+     "d_fill": 0.515,
+     "d_small_share": 0.551,
+     "d_rep_layers": 0.425,
+     "d_solid_box": 0.5
+    }
+   },
+   "valid": true
+  },
+  "F-b+bal": {
+   "train": {
+    "pairs": 142,
+    "captions": 115,
+    "chair": 106,
+    "table": 36,
+    "frac_pos_dfill": 0.5,
+    "probes": {
+     "d_tokens": 0.56,
+     "d_bricks": 0.56,
+     "d_height": 0.503,
+     "d_fill": 0.518,
+     "d_small_share": 0.613,
+     "d_rep_layers": 0.472,
+     "d_solid_box": 0.5
+    }
+   },
+   "heldout": {
+    "pairs": 34,
+    "captions": 25,
+    "probes": {
+     "d_tokens": 0.643,
+     "d_bricks": 0.643,
+     "d_height": 0.531,
+     "d_fill": 0.395,
+     "d_small_share": 0.448,
+     "d_rep_layers": 0.429,
+     "d_solid_box": 0.5
+    }
+   },
+   "valid": false
+  }
+ },
+ "picked": "F-c",
+ "rule": "valid filter keeping most train pairs (ties F-a)"
+}

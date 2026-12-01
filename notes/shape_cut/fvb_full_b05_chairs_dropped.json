@@ -1,0 +1,10 @@
+{
+ "n_rows": 31,
+ "n_kept": 29,
+ "dropped": [
+  "n6a296dd53ba__0phys",
+  "nafbfb6539e2__0phys"
+ ],
+ "floating": [],
+ "missing_check": []
+}
