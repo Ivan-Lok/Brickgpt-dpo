@@ -77,6 +77,13 @@ BrickGPT (base model + rollback) · **BrickDPO (F25 10-423 project; rollback→D
 | **Prefix-DPO ep4** | **.618 / .626** | .420 | .324 | .722 | 31% |
 
 ### Panel 6 — Examples
+
+**Showcase (use these for "it works"):**
+
+![Showcase chairs](docs/img/S1_showcase_chairs.jpg)
+![Showcase tables](docs/img/S2_showcase_tables.jpg)
+*Fig. 3a–b. Success cases: SFT falls over (floating bricks), while prefix-DPO ep2 and ep4 build the described object and it stands. Selection rule (state it if asked): SFT unstable, ep2 AND ep4 both stable, not dense, size within 0.7–1.4× GT, DSG ≥ .75; ranked by voxel IoU with GT. All 8 captions in dev131 that pass this strict rule are shown, so these are curated best cases, not typical ones (typical ones: Fig. 3 below and §4).*
+
 ![Same caption, every model](docs/img/G0a_all_models.jpg)
 *Fig. 3. Same dev131 caption, every model (random captions). SFT builds fall over (red, floating bricks); DPO ep2/ep4 build the same object and stand. Labels give bricks, height, fill, DSG.* A second set: `docs/img/G0b_all_models.jpg`. A hand-picked "good cases" grid with Cycles renders: `docs/img/figA_good_cases.jpg`.
 
