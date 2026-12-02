@@ -26,6 +26,9 @@ Prefix-DPO (DPO on BrickGPT's own rollback prefixes) is our working method: Stab
 - **Main analysis finding:** stability-only preference labels are confounded with density; DPO learns "same number of bricks, ~30% bigger, legs merge".
 - **Caveat:** ep4 vs ep2 is n.s. once dense builds are excluded (p=.27). On a second new dev set (dev2, 130 captions) ep2 = .354.
 - **New (Dec 1 evening), generalization:** on dev2 (130 new captions, never used for any choice), FVB fill-balanced reaches Stable@1 **.623 / .662 vs ep2 .354 / .369** (p = 2e-5). It is the strongest Stable@1 arm and it holds on unseen captions; the trade-off is density (dense 52% vs 22%), so S&ND is n.s. (.315 vs .292). See §2 and D9.
+- **New (Dec 1 night), LD-DPO:** same 284 prefix pairs and 36 steps as ep2, only adding TRL `ld_alpha=0.5` (length-desensitized DPO, suggested by our TA). dev131 Stable@1 **.527 / .595 vs ep2 .443 / .489** (p = .12 / .039), S&ND .435 / .473, dense unchanged (25%), no template collapse. Single seed, fast sampler, many arms tested tonight → treat as a positive trend, not a proven win. LD-72 vs ep4 pending. See §2, §3 item 8, D11.
+- **Pair audit (answers the TA's length question):** in our 284 prefix pairs, chosen continuations average 57 bricks vs 71 for rejected; length alone predicts the label ~60% of the time.
+- **Closed tonight:** GT-replay arms (mixing ground-truth builds into training) all lose to ep2 on dev2 (.238–.338 vs .354).
 - **Two shortcuts:** DPO arms densify but keep shape diversity; RFT-nd keeps density normal but memorizes one chair (17 distinct chair shapes vs 30–40 for DPO arms). See §3 item 7.
 - **Must cite** F25 10-423 "BrickDPO" (near-identical rollback→DPO on cars).
 
@@ -121,6 +124,7 @@ Use the compact negative-results table in §2 plus Fig. 6 (mode collapse) and on
 | GT | – | – | .333 | .900 / – | .320 / – | |
 | BrickGPT SFT | .137 / .160 | .099 | – | .804 / – | .280 / 13% | baseline |
 | **Prefix-DPO ep2** | **.443 / .489** | .359 | .327 | .763 / .688 | .328 / 24% | main model |
+| LD-DPO 36 (ep2 recipe + `ld_alpha=0.5`) | .527 / .595 (vs ep2 p = .12 / .039) | .435 (1e-6: .473) | – | pending | – / 25% | fast sampler; single seed; fewer, bigger bricks (n/GT .74, 1×1 .074); 33 / 65 distinct chair / table shapes (no collapse); LD-72 pending |
 | **Prefix-DPO ep4** | **.618 / .626** | .420 (n.s. vs ep2, p=.27) | .324 | .722 / – | .361 / 31% | dose curve |
 | FVB (first-violation branching) | .603 / .702 | .267 | .332 | .706 / .609 | .472 / 58% | densifies |
 | FVB fill-balanced pairs | .595 / .679 | .290 | .334 | .730 / .643 | .448 / 52% | still densifies |
@@ -136,6 +140,7 @@ ep4 vs ep2 Stable@1 p=.0008; CLIP −.003 and DINO −.004 (n.s.). Epochs were p
 | Prefix-DPO ep2 | .354 / .369 | .292 | – | 22% |
 | **FVB fill-balanced** | **.623 / .662** (p = 2e-5 vs ep2) | .315 (n.s.) | .436 | 52% |
 | RFT-nd v3_hi | running | | | |
+| GT replay S@250 / S@full / M@50% / M@100% | .238 / .338 / .323 / .300 (tol0) | | | |
 | ep4 | deferred | | | |
 
 Reading: the dev131 pattern repeats on unseen captions. Fill-balanced is our strongest Stable@1 arm and the gain is not a dev131 artifact; the price is densification (dense rate 2.4× ep2), so the stable-and-not-dense rate does not improve. Present it as the "max stability" reference point next to ep2, not as the main model. ep2 itself is lower on dev2 (.354 vs .443), so dev131 numbers are optimistic in absolute terms.
@@ -156,6 +161,7 @@ Reading: the dev131 pattern repeats on unseen captions. Fill-balanced is our str
 | FVB / fill-balanced / stab-h2 | see table | Stability via densification |
 | RFT-nd v3_hi | see table | Stability via chair template collapse |
 | Fidelity-DPO between stable siblings | not run | Only 17% of cuts give reliable pairs; DSG test-retest SD .172 |
+| GT replay (mix ground-truth builds into SFT on own stable builds: S@250, S@full, M@50%, M@100%) | dev2 .238 / .338 / .323 / .300 vs ep2 .354 | Brings back the small-brick style (1×1 .14–.22) without the precision; tables keep stacking legs |
 | Shape / scan cuts for FVB | 1/6 captions, 31% yield | No usable pairs |
 
 ---
@@ -185,6 +191,8 @@ All DPO arms keep 30–40 distinct chair shapes (largest cluster 5–9). RFT-nd 
 
 ![Diversity](docs/img/P6_diversity.jpg)
 *Fig. 7. Distinct chair shapes and largest near-copy cluster per arm (dev131).*
+
+8. **The main pair set also carries a length bias, and removing it helps a little (so far).** Chosen continuations in the 284 prefix pairs average 57 bricks vs 71 for rejected; brick count alone predicts the label ~60% of the time. LD-DPO (TRL `ld_alpha=0.5`, down-weights the log-prob of tokens beyond the shorter response) on the same pairs and steps: Stable@1 .527 / .595 vs ep2 .443 / .489, dense unchanged (.252), no collapse. Mechanism was the opposite of our prediction: builds got *fewer and bigger* bricks (n/GT .85 → .74), and chair top-zone repeated layers went up (.412). Caveats: single seed, fast sampler, p = .039 only at tol 1e-6 and not corrected for the many arms tried tonight; LD may simply change the effective step size, so the real test is LD-72 vs ep4 (and ep3 .496). Gemini DSG −.064 (borderline).
 
 ---
 
@@ -344,6 +352,10 @@ Say: *"We re-checked on 130 captions we had never looked at. Our strongest arm s
 Evidence: DPO arms keep 30–40 distinct chair shapes (GT 50, SFT 41); RFT-nd has 17, with 32/51 chairs in one cluster. See §3 item 7 and Fig. 7.
 Say: *"Any 'be stable' signal gets gamed by the cheapest stable output. DPO's cheapest move is bigger bricks; self-distillation's cheapest move is copying one chair that always stands. Next step is a signal that rewards stability and penalizes both."*
 
+**D11. Our own pairs had a length bias; a one-flag fix (LD-DPO) is a promising trend.**
+Evidence: chosen 57 vs rejected 71 bricks; length alone ~60% predictive. LD-DPO 36 steps: .527 / .595 vs ep2 .443 / .489 (p = .12 / .039), dense unchanged, no collapse. Single seed; LD-72 vs ep4 pending.
+Say: *"Our TA asked whether DPO was just learning 'shorter'. We checked: in our pairs the stable continuation is about 20% shorter, and length alone predicts the label 60% of the time. Turning on length-desensitized DPO, same data and steps, gave a further gain without more densification. It's one seed, so we call it a trend."*
+
 **D8. "Blocking is not repairing."**
 Evidence: a support guard at decode time (block obviously unsupported bricks): SFT .137 → .183, ep2 .443 → .466; guard-SFT (teach self-repair with synthetic targets) failed because ~90% of synthetic targets were wrong and got memorized.
 Say (only if asked or in Panel 8): *"Stopping bad bricks at decode time helps a little; teaching the model to repair needs real repair data, which we don't have."*
@@ -382,6 +394,7 @@ Transition lines that help the flow:
 | Why does CLIP not drop if builds get denser? | CLIP on renders mostly checks "is this a chair"; a slightly thicker chair is still a chair. That's a metric limitation, which is why we add fill and DSG. |
 | You picked epochs on the same set you report? | Yes, so ep2 → ep4 is presented as a dose curve, not a tuned result. On a second dev set ep2 = .354, and the final numbers come from a fresh test run once (Thu). |
 | Does it generalize beyond your dev set? | Yes for stability: on 130 unseen captions fill-balanced is .623 vs ep2 .354 (p = 2e-5). The density trade-off also repeats (52% vs 22% dense), so S&ND does not improve. A fresh test (run once) gives the final numbers. |
+| Is DPO just learning 'shorter' from your pairs? (TA's question) | Possibly in part: in our 284 pairs chosen is 57 vs 71 bricks and length alone is ~60% predictive. Two checks: length-adjusted odds ratio ≈ 4.8 at eval, and LD-DPO (removes the length term) still improves Stable@1 (.527 vs .443, single seed). |
 | Why not just self-distill on stable outputs (RFT)? | We did. It avoids density but memorizes: 32 of 51 chairs became one build. Every 'be stable' signal we tried found a shortcut (D10). |
 | Only one seed? | Yes, compute-limited. Paired tests on the same captions; seed 2 is planned if time allows. |
 | Why only chairs and tables? | They have legs, seats and overhangs, where instability actually happens, and one harvest covers both. Other categories are future work. |
