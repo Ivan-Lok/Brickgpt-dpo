@@ -1,0 +1,10 @@
+bench: 9/12 prompts qualify (SFT unstable@1e-6, LD-72 stable@both); showing first 2 by object id
+piano: 9/12 prompts qualify (SFT unstable@1e-6, LD-72 stable@both); showing first 2 by object id
+sofa: 3/12 prompts qualify (SFT unstable@1e-6, LD-72 stable@both); showing first 2 by object id
+car: 2/12 prompts qualify (SFT unstable@1e-6, LD-72 stable@both); showing first 2 by object id
+bus: 0/12 prompts qualify (SFT unstable@1e-6, LD-72 stable@both); showing first 0 by object id
+train: 1/12 prompts qualify (SFT unstable@1e-6, LD-72 stable@both); showing first 1 by object id
+vessel: 2/12 prompts qualify (SFT unstable@1e-6, LD-72 stable@both); showing first 2 by object id
+guitar: 2/12 prompts qualify (SFT unstable@1e-6, LD-72 stable@both); showing first 2 by object id
+dev131 chair: 37/51 qualify; showing first 4 by object id
+dev131 table: 39/80 qualify; showing first 4 by object id
