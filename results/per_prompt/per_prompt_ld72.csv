@@ -1,0 +1,333 @@
+set,model,object_id,category,caption,stable_tol0,stable_tol1e-6,dense,floating,n_bricks,gt_n_bricks,height,gt_height,fill,gt_fill
+dev131,ld72,c435de7be7f5bcba65ba78ad9601cf1b,chair,"Angular chair with blocky backrest, flat square seat, supported by rectangular legs.",1,1,1,0,66,106,18,18,0.403,0.155
+dev131,ld72,126347c2c4404eba96a3517f50eeb9f4,table,Rectangular table featuring a flat top and four robust legs.,1,1,0,0,61,65,8,8,0.319,0.383
+dev131,ld72,9cf9313fcb038801815b2b467e8e2eac,table,A simple square platform supported by four legs.,0,0,1,1,313,220,18,18,0.561,0.23
+dev131,ld72,9e6d6817c0a0a022fdb7f86985d6e5ad,table,"A rectangular table with a top divided into two corrugated sections. Each section comprises parallel ridges running lengthwise. The table stands on four uniform legs, positioned at each corner, providing even support for the structure.",1,1,1,0,126,96,14,12,0.489,0.187
+dev131,ld72,13c680c1fd4d1ab4bdaed8eb424ecfdb,table,Simple table with flat top and supporting sides.,1,1,1,0,43,101,5,10,0.881,0.448
+dev131,ld72,5067a76bac4fd7892665f68ebc337f05,chair,"This chair has a squared design, with the backrest slightly taller than the armrests. The seat is enclosed by straight sides, uniformly aligned with the back, forming a cohesive box shape ideal for a neat and uniform appearance.",0,1,1,0,88,284,8,16,0.563,0.383
+dev131,ld72,765d6e5ebce3fe25aa11adad6b2a69c,table,"Rectangular table with a broad, flat top. Its base features two intersecting rectangular beams forming a cross.",1,1,1,0,51,68,6,11,0.466,0.195
+dev131,ld72,b7eecafd15147c01fabd49ee8315e8b9,table,An L-shaped table with distinct angles and edges.,1,1,1,0,46,112,5,8,0.83,0.267
+dev131,ld72,60790035c8126a677645b4fdaedbc34,chair,Compact chair with a tall backrest and serrated seat.,1,1,1,0,67,122,18,18,0.444,0.23
+dev131,ld72,6a254cc3d81881c91a3b39b07e4b3d0f,chair,"Rectangular chair with vertically stacked backrest segments, a flat seat extending outward, and square legs, each leg positioned precisely at the seat’s corners for balanced support.",1,1,0,0,66,71,18,18,0.327,0.24
+dev131,ld72,4f4b6167ef11ae4e8f8c11a24c52ebb,chair,A cubic chair featuring thick rectangular armrests and a recessed square seat. ,0,0,0,1,191,365,15,16,0.304,0.472
+dev131,ld72,1a521b256704b08fb6068c62e84866a1,table,Contemporary table featuring a minimalist geometric design with bold shapes.,0,1,0,0,69,152,18,18,0.243,0.426
+dev131,ld72,c12ab3b5a8d40626c6027d1f057f82f5,table,"Circular tabletop with a subtly layered surface. The table is supported by a series of equidistant legs, creating a stable base.",0,0,0,1,131,99,19,7,0.128,0.262
+dev131,ld72,2bc58f346be3570ed739a99f2688300e,table,Rectangular tabletop supported by four corner legs.,1,1,0,0,79,59,6,3,0.747,0.708
+dev131,ld72,7a2f94d95992b5716521d4b69744cc6d,table,"A square table with a flat surface supported by four legs, interconnected at the base in an X pattern.",1,1,0,0,128,126,15,8,0.185,0.298
+dev131,ld72,db64db160fd13a514e1a714ee619465a,table,"A compact table with layered, staggered surfaces and sturdy legs.",0,0,0,1,73,128,13,15,0.296,0.235
+dev131,ld72,161be2d2421c18154e61d5e9018b6ba9,table,"Rectangular tabletop on a layered, offset pedestal structure.",1,1,1,0,55,94,5,7,0.729,0.51
+dev131,ld72,2c6815654a9d4c2aa3f600c356573d21,chair,Abstract chair with layered contours and geometric design.,1,1,0,0,144,307,18,13,0.396,0.371
+dev131,ld72,be745a383ceccfe453fa79783efbc3bf,chair,Chair with a tall backrest and square seat supported by solid legs.,1,1,0,0,74,114,18,18,0.381,0.366
+dev131,ld72,ef5eb51bbb7141c119fb4103277a6b93,chair,"The chair features a vertically layered, three-section backrest rising from a squared seat. It rests on four evenly positioned legs, giving it stability. The backrest segments are equal in height, gradually stepping up from the seat’s level, creating a cohesive geometric form.",1,1,0,0,74,225,18,18,0.286,0.347
+dev131,ld72,61fafe333f8c79c78716341f2dff4249,table,A table featuring a square surface and four evenly spaced legs.,1,1,0,0,154,119,17,11,0.172,0.236
+dev131,ld72,660deb63defcf872e76bc197b3a3ffc0,table,This round table has a circular flat top supported by three vertical pillars that are positioned evenly underneath.,0,0,1,1,290,144,15,18,0.534,0.175
+dev131,ld72,249de04d8d7e4061cb9cf5f7d536cddb,table,Minimalist cubic table with integrated shelving.,0,1,1,0,194,284,20,15,0.97,0.563
+dev131,ld72,b97cbaff986d5db4490ad276cd2af3a4,table,"Table with a rectangular top, storage on one side, and central support.",1,1,0,0,158,139,15,10,0.454,0.585
+dev131,ld72,6af7f1e6035abb9570c2e04669f9304e,table,"A square table with a top divided into four equal sections, each slightly raised. It stands on straight legs at each corner, giving it a balanced and stable appearance.",1,1,0,0,153,73,19,7,0.171,0.299
+dev131,ld72,6dc0048e4326feaaa6c03a53cf0a14c9,table,Circular tabletop supported by a complex vertical column.,0,0,1,1,262,143,18,12,0.369,0.197
+dev131,ld72,a72b18ca7d4aec7e67cfebe3c2e9790f,table,"Square table with intricate, segmented legs.",1,1,0,0,195,223,19,14,0.268,0.242
+dev131,ld72,11520534ea9a889c7d36177f6cb74069,table,"Rectangular table top resting on four sturdy, straight legs.",0,0,0,1,60,62,9,8,0.274,0.217
+dev131,ld72,e75ddddd62dac8a119fb4103277a6b93,table,"Square table with short, sturdy legs.",0,1,0,0,164,86,20,8,0.171,0.283
+dev131,ld72,7aeafb18b724738b9d57383d20e2e6b7,table,A four-legged table with a multi-tiered top and reinforced legs.,1,1,0,0,138,112,11,6,0.539,0.569
+dev131,ld72,cc445d016f3a487d84cc5b3c1e5e75d5,table,"Elliptical surface with uniformly spaced protrusions, supported by structured sections underneath.",0,0,1,1,31,126,3,8,0.712,0.347
+dev131,ld72,93dc91115a9002e1663fcfd6703c85f3,chair,"Chair with a tall backrest, square seat, and four straight legs.",1,1,0,0,72,87,18,18,0.321,0.308
+dev131,ld72,78952b099c650a85d42ec7e303174a87,chair,An artistic chair with a prominent backrest and symmetrical legs.,1,1,1,0,77,114,18,18,0.444,0.177
+dev131,ld72,fbd890f1f0280b884b47ef9f38e7ab27,chair,Simple chair with straight backrest and flat seat.,1,1,0,0,70,72,18,18,0.353,0.357
+dev131,ld72,d92354e060c98854b0ffd7a60ee2298f,table,Rectangular table with a flat top surface and four legs.,1,1,0,0,61,79,8,12,0.319,0.238
+dev131,ld72,5fc3b7d677788b486cd47753062bdba4,chair,Chair featuring a tall backrest and straight-edged seat surface.,1,1,1,0,66,65,18,18,0.327,0.174
+dev131,ld72,a68f06157d6ba8d4f51f77a6d7299806,table,A table featuring a rectangular top supported by four slender legs.,1,1,0,0,62,60,9,10,0.325,0.233
+dev131,ld72,69e35c579a68fe146045fdc35419ee6c,chair,Curved chair with a spiral shape.,0,0,0,1,102,266,18,17,0.28,0.228
+dev131,ld72,e0df9f745fe38b389bac1502ed0eb150,chair,"Chair with an upright backrest, wide seat, supported by evenly spaced legs, and narrow square arm supports flanking the seat.",1,1,1,0,65,73,18,18,0.407,0.27
+dev131,ld72,9a864d5de972a8c7cb686b8b855fed61,chair,Chair with tall backrest and rectangular seat.,1,1,1,0,66,56,18,18,0.327,0.213
+dev131,ld72,f444df40dadd83e22cedd65b2f6d1fdf,chair,"The chair has a high, segmented backrest and narrow, straight legs.",1,1,1,0,77,113,18,18,0.371,0.116
+dev131,ld72,392093300321b9e1eca22c501ad0a77a,table,"The table consists of a rectangular top slightly extending over four square legs, with each leg positioned at the corners, contributing to a balanced and stable appearance.",1,1,0,0,84,47,11,6,0.399,0.476
+dev131,ld72,330d08738230faf0bc78bb6f3ca89e4c,chair,Connected chairs with distinct vertical back supports and separated seat bases.,1,1,0,0,74,113,18,11,0.381,0.345
+dev131,ld72,e18b448f7e5f6ecc1baf720a45fc5c38,table,"Minimalist square table, open on two sides, with a rectangular top supported by uniform pillars.",1,1,1,0,174,128,18,10,0.967,0.458
+dev131,ld72,11c8f43ef796e23941e621b1a4bf507f,chair,"The chair has a pronounced backrest with parallel horizontal layers, a flat seat with square edges, and robust angled legs.",1,1,1,0,66,121,18,15,0.403,0.212
+dev131,ld72,93d61cd5da999d774b3c42e318f3affc,table,"A rectangular table with a flat surface, supported by four legs.",1,1,1,0,61,60,5,5,0.692,0.455
+dev131,ld72,c48014610839bde3b8e687cbf40e9e47,chair,"Chair features a backrest with a series of vertically stacked segments forming a gentle curve, transitioning into a flat, rectangular seating area. Four evenly spaced, solid rectangular legs extend downward, providing substantial support.",1,1,1,0,71,119,18,18,0.305,0.184
+dev131,ld72,96d9944f46bd330979414e04132a8bef,chair,"A chair with four equal-length legs supporting a square seat. The vertical backrest is aligned with the rear leg pair, while parallel armrests extend at right angles from the backrest.",1,1,0,0,76,111,18,18,0.219,0.192
+dev131,ld72,6acf2b080e171859412dfc90452742c7,table,"A small rectangular tabletop sits above four straight, symmetrically positioned legs.",1,1,0,0,66,89,9,14,0.291,0.206
+dev131,ld72,bee929929700e99fad8a0ee9b106700e,chair,"A chair with a straight, high backrest and rectangular seat, resting on four evenly spaced legs. The backrest has two notches on top, and the legs are directly aligned with the edges of the seat, forming a stable rectangular base.",1,1,1,0,90,79,17,18,0.356,0.234
+dev131,ld72,cd224ca2a8aa04b11362d127df6d94eb,table,"Circular surface elevated by four equally spaced, angled legs.",1,1,1,0,254,119,14,9,0.42,0.213
+dev131,ld72,46c7367eede2d9c5ca2ed12df13a916a,chair,A chair with an elevated backrest in a rectangular form.,1,1,1,0,62,57,18,10,0.351,0.17
+dev131,ld72,6fd5741bbf559e0ff51f77a6d7299806,table,"Square table featuring four robust legs attached at the corners, providing elevation. The tabletop is flat and slightly thicker than the legs, ensuring a consistent structure.",1,1,0,0,153,156,19,7,0.171,0.549
+dev131,ld72,d4b5f8edc72b4676f4175ee3a177350a,chair,"Chair with a tall backrest, each leg extending directly downward. The seat is flat and slightly raised from the ground.",1,1,0,0,71,193,18,18,0.371,0.295
+dev131,ld72,78393a855f214f387fdfb54d66251309,chair,Compact chair featuring a straight backrest and square seat.,1,1,1,0,66,117,18,18,0.327,0.215
+dev131,ld72,9e84d2ed1fc4a0efc772d43f7a27a1e,table,Rectangular table featuring a hollow center with open sides and ends.,0,1,1,0,69,79,5,8,0.9,0.562
+dev131,ld72,34ca15546a48e34798d5fc0473d00a1c,table,"Square table with a flat horizontal top and four vertical legs at each corner, each leg equidistantly placed.",1,1,1,0,345,179,20,13,0.471,0.278
+dev131,ld72,597b0d10535c25d538f21a3304cc4bdc,table,"A square table featuring a flat top surface supported by a robust central column. This column extends downwards into a wide, flat base that ensures balanced support, creating a strong geometric presence.",0,0,0,1,141,238,18,12,0.242,0.29
+dev131,ld72,637b36b2e5db7f513f7e27638e63d848,chair,Boxy chair with a high backrest connected to a flat seat and rectangular arms extending from the seat base.,1,1,0,0,83,184,18,18,0.381,0.443
+dev131,ld72,87ebd707ca90700d8b424343280aeccb,table,"The table features a square top and robust, evenly spaced legs.",1,1,0,0,222,257,15,11,0.471,0.43
+dev131,ld72,2952ec189e993eeb17e114a7b3c6fb1,chair,"This chair showcases a vertical slatted backrest about double the height of its seat, which is horizontally aligned and supported by four square, evenly positioned legs. Armrests extend forward, matching the seat's plane, adding to the chair's balanced structure.",1,1,0,0,95,141,18,18,0.355,0.28
+dev131,ld72,2936cfb442eeb0a32a673c8b84dfc32,chair,Simple chair with a tall back and straight legs.,1,1,0,0,86,103,18,18,0.315,0.259
+dev131,ld72,35c2de57ee36f652492d9da2668ec34c,chair,Chair with angular backrest and segmented base.,0,0,0,1,84,209,18,18,0.309,0.248
+dev131,ld72,c8276ccc8fc631104a7dc8b5b1635d46,table,"A rectangular table with a flat surface. The table includes four vertical legs positioned at each corner, achieving a balanced and cohesive appearance.",1,1,0,0,66,74,9,9,0.291,0.285
+dev131,ld72,627f4b1f48b6190b9341eeec703c4d4f,table,"Rectangular table top, supported by four evenly spaced, vertical legs.",0,0,0,1,60,66,9,8,0.274,0.291
+dev131,ld72,39f0da2d45ad3b6deb82e56bb4ec31e1,table,Rectangular table with four legs.,1,1,0,0,111,82,14,7,0.279,0.41
+dev131,ld72,311c07b96ce39f82c70d3fe6f2ca143f,chair,"This seat has a solid, elevated square base with high armrests and a low-profile back.",1,1,0,0,81,315,8,14,0.509,0.587
+dev131,ld72,e488826128fe3854b300c4ca2f51c01b,chair,"Square-seated chair featuring an upright, rectangular backrest and straight legs.",1,1,0,0,74,98,18,18,0.293,0.203
+dev131,ld72,a5071459f9774ff43215fffb0cc2c59b,table,Square table featuring a uniform flat top and four cylindrical legs at each corner.,1,1,0,0,166,214,19,12,0.179,0.257
+dev131,ld72,2692e57df4705d4d10faac7a8c2754de,table,Small square table with a flat top and robust legs.,1,1,0,0,153,200,19,13,0.171,0.378
+dev131,ld72,1f0c62f30be6f19aa6fc75a75fb8d65e,table,"A table having a rectangular surface with four evenly spaced, stable legs attached to each corner.",0,0,1,1,134,85,13,11,0.458,0.248
+dev131,ld72,ff8921eb06e95b9cfebad4f49b26ec52,chair,"This chair features a straight backrest slightly inclined backward, broad armrests with rounded edges extending outwards, a spacious seat positioned high above the ground, and four round, stable legs supporting the structure.",1,1,0,0,71,265,18,16,0.35,0.323
+dev131,ld72,8999368504d4374ce4e346ee2650d150,chair,"Chair featuring a tall, straight backrest and angular seat design.",1,1,0,0,67,312,18,18,0.444,0.46
+dev131,ld72,ccb96ea5f047c97f278d386bfa54545,table,Rectangular table with a flat top and sturdy legs.,0,0,1,1,214,62,18,7,0.649,0.361
+dev131,ld72,91be45a6b74f2fa283b00891f680579,chair,"This chair features a pronounced angular backrest that transitions into a compact seat area, elevated by a robust, open rectangular frame. Each component interlocks, creating a unique, geometric form with a strong structural base.",0,0,0,1,85,180,18,16,0.287,0.189
+dev131,ld72,3b9e28ad033825b6d0ae74ce506ca590,table,Round table featuring a textured surface and intricate leg structure.,0,0,0,1,177,215,20,16,0.223,0.16
+dev131,ld72,bac7bae00f0553bac88c75598a661012,table,"Long table with a textured surface on top, supported by cylindrical legs at each corner.",0,0,0,1,96,51,13,6,0.406,0.366
+dev131,ld72,cf010623152e31ad2366f6466c2cbc19,table,A square table with a supported base.,0,1,0,0,164,144,20,12,0.171,0.44
+dev131,ld72,279351131d06222cbe9bca6d7b2e5b3,table,"This table has a rectangular flat top with four equidistant legs at each corner, reinforced by under-table beams connecting the legs for additional support and stability.",1,1,0,0,64,80,9,6,0.319,0.499
+dev131,ld72,10db06b0d15bd4ee72f847ab4bec38ed,table,"Square table with a thick, flat surface and straight, slender legs.",1,1,0,0,167,149,19,18,0.174,0.268
+dev131,ld72,1e3fba4500d20bb49b9f2eb77f5e247e,chair,Compact chair with simple backrest and legs.,1,1,0,0,70,59,18,18,0.353,0.376
+dev131,ld72,23e1e8b7ea54079cd5217e3e48d1c0d9,table,Simple table featuring a flat rectangular surface and evenly spaced legs.,1,1,0,0,66,55,9,6,0.291,0.38
+dev131,ld72,31fc10f348cdd2f77f754cef9da1323a,chair,"A chair featuring a straight backrest, armrests, and a sturdy configuration.",1,1,0,0,62,142,18,18,0.325,0.226
+dev131,ld72,5bb5b15807158f71504721639e19f609,chair,"Chair with square seat, straight back, and rectangular legs.",1,1,0,0,72,201,18,18,0.321,0.338
+dev131,ld72,bdf30e94446293c645de94e1bc93a4f6,table,"The table has an elevated rectangular surface with uniform edges, supported by four thin vertical legs at each corner.",0,0,0,1,60,137,9,16,0.274,0.2
+dev131,ld72,6cbed10088dfb841e2a5f8edb044130e,chair,"A cubic chair with open rectangular spaces, the backrest and seat are aligned at ninety degrees. The backrest extends downward, matching the seat's length. Both sides feature rectangular cutouts, contributing to the open and airy aesthetic.",0,0,1,1,115,150,10,18,0.404,0.25
+dev131,ld72,c0c823f094d972c94b3c42e318f3affc,chair,"A chair featuring a high backrest and four legs, slightly reclined.",1,1,1,0,72,149,18,18,0.321,0.145
+dev131,ld72,9c7c3478edebfc1031d38697be8abe58,chair,"Chair with a curved backrest taller than its square seat, supported by four solid legs.",1,1,0,0,74,243,18,18,0.31,0.275
+dev131,ld72,2ba1779986eb9546f51f77a6d7299806,chair,"A chair with a high, flat backrest attached to a rectangular seat. The seat rests on four squat, rectangular legs with an open space underneath, emphasizing its geometric design.",1,1,1,0,74,75,18,18,0.381,0.245
+dev131,ld72,ddbcb5a22a0c3aab35de8f8daf95ff3e,table,Circular table with a raised top consisting of numerous small cubes forming a serrated edge.,0,0,1,1,318,93,19,5,0.46,0.356
+dev131,ld72,70f1b5f74faa9bda664b3b9b23ddfcbc,table,"A rectangular table with a wide top offset along its length. Each end features two thick legs, narrowly spaced with a slight central gap. The tabletop slightly overhangs on one long side, offering a balanced yet distinct silhouette.",1,1,0,0,75,68,11,7,0.33,0.329
+dev131,ld72,b5699ce2511433f3b28ede0f9f5a31e9,chair,"A geometric chair featuring a vertically tiered backrest and angular seat positioned above the base. The base comprises layered elements mirroring the vertical theme. The chair's design accentuates height with its upright back, balanced by the elevated seat structure.",1,1,0,0,106,91,18,18,0.312,0.221
+dev131,ld72,ed6e26db873ded9573e85324169605dc,table,"Circular table with a grid-like top and an indented, notched circumference.",0,0,0,1,315,171,18,7,0.512,0.432
+dev131,ld72,92b81e84090fdab2f027786820c3fec4,chair,Chair displaying a rectangular seating area with a tall vertical back extending from the rear edge.,1,1,0,0,74,164,18,18,0.381,0.39
+dev131,ld72,5191d64e9a1b9664bfdcc70dcc16baa1,table,"Table features a flat rectangular top, supported by four straight legs at each corner.",0,0,0,1,68,68,9,8,0.296,0.271
+dev131,ld72,241ea467140a03a1e015e8084a32eed1,table,"U-shaped table with a flat top surface and vertical columns along the outer edges. Beneath, three hollow sections provide additional geometric interest.",1,1,1,0,62,269,7,9,0.558,0.386
+dev131,ld72,7f4a5479c612805bb04e388f56884ae1,table,"The table features a round top composed of evenly distributed, uniform elements. The base consists of a central column flanked by two angular supports, both providing stability and reinforcing the geometric continuity of the piece.",1,1,0,0,194,227,19,11,0.331,0.307
+dev131,ld72,8885e21ea12d6fc2b41f1e9ce6f64e36,table,"Squared tabletop supported by parallel, intersecting X-shaped legs with open spaces between them.",1,1,1,0,118,127,18,18,0.379,0.188
+dev131,ld72,9c1b0058dfe027cbf519adc9991b5f11,table,Table featuring a flat rectangular surface over four evenly spaced legs.,1,1,0,0,64,65,9,9,0.319,0.291
+dev131,ld72,5b43111740009e719159f4cd32e8e02d,chair,Chair with straight backrest and square seat.,1,1,0,0,66,75,18,18,0.327,0.246
+dev131,ld72,cbd789375190fd62f3d2cb60d3f3bab,table,An L-shaped table featuring a raised top and angular legs.,1,1,1,0,207,129,18,8,0.575,0.249
+dev131,ld72,ed59a9478c7cdaa27d892bb924f972b4,table,"A table with a smooth rectangular top supported by three vertical structures, creating storage-like cavities. These supports are arranged with two at the ends and one centrally placed to maintain balance.",0,1,1,0,171,74,18,8,1.0,0.481
+dev131,ld72,e36e90c1db6bf1d5470412e9b69c8933,table,A rectangular table featuring layered shelves as support.,1,1,0,0,77,206,8,13,0.641,0.626
+dev131,ld72,32ddda038bd1bc15c3bd24f986301745,table,Round table with segmented legs and a perforated top.,0,0,0,1,178,154,19,13,0.217,0.184
+dev131,ld72,cafca523ae3653502454f22008de5a3e,table,Rectangular table with a flat top and sturdy legs.,0,0,1,1,214,148,18,11,0.649,0.434
+dev131,ld72,56a57ef7c3385c9f2f38c0d2792fb5e,table,"Table with a rounded top and multiple straight, vertical legs.",0,0,0,1,125,150,13,13,0.22,0.255
+dev131,ld72,4552ab193b8566acea343d0d02e4d3bf,chair,"Chair featuring a tall backrest, flat seat, and angular legs.",1,1,1,0,65,115,18,18,0.407,0.166
+dev131,ld72,77c4867b42d73d9bf24f05137699edbe,chair,"Chair features a tall, tiered backrest, rectangular seat, and four sturdy legs.",1,1,0,0,77,139,18,18,0.338,0.26
+dev131,ld72,11ff78cc42de92ca597976c675750537,table,"Rectangular table with a flat top surface and two wide legs, providing stability.",1,1,1,0,43,81,5,6,0.881,0.504
+dev131,ld72,453e290f4425e0604671fddd657dec0a,table,Square-shaped table featuring four symmetrically positioned legs.,1,1,0,0,195,178,19,18,0.268,0.259
+dev131,ld72,6ba59a9ea719aefcd323d6bd8db8de5b,table,"A table with a simple square surface supported by four corner legs. The legs are of equal height, providing uniform support, and the top lies flat, forming a right-angle edge to a minimalist, square construction.",0,0,0,1,156,193,14,16,0.256,0.189
+dev131,ld72,a088285efee5f0dbbc6a6acad56465f2,table,"A compact rectangular table, proportionally twice as long as wide, with four evenly positioned legs extending from each corner, maintaining consistent spacing and height across all sides.",1,1,0,0,67,125,9,11,0.291,0.401
+dev131,ld72,f6c5bf92d03a93e247839bae1bc65257,table,"A rectangular tabletop supported by four even, proportional legs. The legs extend directly from each corner, creating stability.",1,1,0,0,62,73,8,9,0.29,0.276
+dev131,ld72,94ef9a352eefe9455ac8254dd793f590,chair,"Creative chair design with a square seat, elevated layered backrest, and four straight legs forming a stable base.",1,1,1,0,69,75,18,18,0.322,0.191
+dev131,ld72,5f3fd62e285aeaae4e2090b842effe89,table,"Rectangular table with a flat top, sturdily supported by four legs evenly spaced at the corners.",1,1,0,0,61,132,8,10,0.319,0.417
+dev131,ld72,809cd21e86d7caac3162de0102da9582,chair,"Square chair with a high backrest, squared armrests, and four sturdy legs.",0,0,0,1,298,211,18,15,0.385,0.347
+dev131,ld72,80b2eb0e500bca46f3412e3273fc1682,table,"The table features a flat, rectangular surface supported by four equally spaced, wide legs.",0,0,0,0,70,92,10,7,0.295,0.378
+dev131,ld72,dbf2123ee206a81b8b00eeaf68a1358,table,A rectangular table with four legs.,1,1,0,0,61,123,8,13,0.319,0.343
+dev131,ld72,e2efc1a73017a3d2e76bc197b3a3ffc0,table,Table with layered horizontal surfaces and vertical supports.,1,1,0,0,52,144,17,10,0.258,0.469
+dev131,ld72,a44a0a014b0c1d60609fb05dbd8681bd,table,"Table featuring a rectangular top, overhanging one side, supported by divided legs.",1,1,0,0,67,67,7,8,0.518,0.537
+dev131,ld72,317c099a20806d10b5c1550bc8448972,table,Square table featuring an open design underneath.,0,0,0,1,163,98,12,7,0.433,0.363
+dev131,ld72,855e0dd7d801faf61886830ef08153db,table,Table featuring a flat rectangular top supported by four blocky legs.,0,0,0,1,63,64,9,7,0.344,0.346
+dev131,ld72,382b49301bbd3d707d6dfba3e792b660,table,"A rectangular table with a flat, smooth top supported by two vertical side panels. Each panel features two square cutouts arranged in a grid-like fashion, contributing to a balanced aesthetic while maintaining a lightweight form.",0,0,1,1,75,116,5,11,0.81,0.272
+dev131,ld72,7fc52894c0d1e26dc433ba3e0e025e8c,chair,"Minimalist chair with a vertical backrest and a seat extending forward, supported by two solid, blocky legs.",1,1,0,0,74,171,18,18,0.381,0.318
+dev131,ld72,2669d4df8adda44571a782a4379556c7,chair,Chair featuring a sloped backrest meeting a flat base.,1,1,0,0,66,152,18,16,0.403,0.315
+dev131,ld72,6a2c94b2c34c6134490ad276cd2af3a4,table,A low-standing table featuring straight lines and a flat rectangular top.,1,1,0,0,117,52,14,5,0.391,0.483
+dev131,ld72,19c0e93cdca6433fb8d33c22fd35264c,table,Rounded table top supported by vertical and angled column pieces beneath.,0,0,1,1,177,105,12,6,0.414,0.3
+dev131,ld72,81c291ab8abc1d0172b24bdfca058442,chair,Chair with slatted backrest and simple legs.,1,1,1,0,70,146,18,18,0.353,0.162
+dev131,ld72,387b1c9a2f50ec314b3c42e318f3affc,table,Rectangular table featuring a flat top and four equally spaced legs at each corner.,1,1,0,0,67,55,9,7,0.291,0.339
+dev131,ld72,8c2ec4b15289d88cc5d1c45cadcaa3eb,table,"A rectangular table showing a sturdy construction with an open compartment beneath the top, the sides enclosing three surfaces while leaving one face open for accessibility.",1,1,1,0,130,150,10,18,0.79,0.57
+dev131,ld72,dcdb75ba399230bf98f5bccb3529a48d,chair,Simple chair with distinct geometric features.,1,1,1,0,69,114,18,18,0.361,0.206
+devcat,ld72,a8943da1522d056650da8b99982a3057,basket,Basket with straight vertical sides and rectangular upper compartments.,1,1,1,0,258,57,18,5,0.84,0.328
+devcat,ld72,f15e1a252c89c4d3494d18cf12f347f3,basket,"Hexagonal basket showcasing a multi-layered pyramid shape, with ascending tiers. Each side forms step-like layers culminating in a geometric pinnacle.",0,0,0,1,365,292,20,9,0.482,0.466
+devcat,ld72,f0c2ecb032e4230c50da8b99982a3057,basket,A long basket with high walls and rectangular form.,1,1,1,0,77,42,8,4,0.585,0.458
+devcat,ld72,27f58201df188ce0c76e1e2d1feb4ae,basket,"A round basket displaying vertical ridges around its side and a handle that arches gracefully, crossing the top. The handle attaches at opposite edges, extending slightly above the rim, creating a uniform appearance with the basket body.",0,0,1,1,347,243,19,14,0.541,0.171
+devcat,ld72,9b8db1890e6b74d430c7810cba6da248,basket,"Basket featuring square panels on each side, with edges meeting at right angles and an unobstructed top.",1,1,1,0,250,406,16,18,0.712,0.457
+devcat,ld72,92e4d52351791ce9d9ba459409ec63ed,bed,The bed has a horizontal top surface with two symmetrical end extensions.,0,1,0,0,92,187,18,14,0.404,0.385
+devcat,ld72,2c8b8a58ecffdaa17b9c6deef486a7d8,bed,Double-decker bed with vertical posts and horizontal sleeping platforms.,1,1,0,0,142,93,18,10,0.467,0.569
+devcat,ld72,d3aa611e639ea0228998b3b64a143d42,bed,Compact bunk bed with dual sleeping areas and vertical supports.,0,0,1,1,144,154,18,18,0.465,0.355
+devcat,ld72,28bf7b22618b3df750bfb13a96421ac0,bed,"A dual-level rectangular bed with a flat top, parallel sides, and a consistent top-to-bottom alignment.",0,1,0,0,58,132,18,12,0.248,0.423
+devcat,ld72,359c25c700ef86bfb4e9891cf4a003db,bed,Low-profile bed with a straight backrest.,0,0,0,1,110,65,18,5,0.322,0.48
+devcat,ld72,af840a4bad942462938fba07665a5a0b,bed,Bunk bed with upper and lower sleeping areas.,0,0,0,1,109,160,18,15,0.332,0.395
+devcat,ld72,b16913335a26e380d1a4117555fc7e56,bed,Sectional sofa featuring a curved shape and tiered backrest.,0,1,1,0,64,83,5,5,0.612,0.46
+devcat,ld72,d7b9238af2efa963c862eec8232fff1e,bed,Single-level bed with a flat sleeping area and an upright rectangular headboard.,0,0,1,1,116,103,18,8,0.566,0.465
+devcat,ld72,9c203361eac308754b8a0e1f781de28e,bed,"A bunk bed with two horizontal levels, each supported at the corners by vertical posts. The posts extend above the top level, creating a defined structure.",1,1,0,0,118,172,14,18,0.463,0.42
+devcat,ld72,4dbd37cb85686dea674ce64e4bf77aec,bed,A rectangular bed with high headboard and footboard.,0,1,1,0,63,143,9,12,0.556,0.342
+devcat,ld72,c9eb8864f33152a3e09520ec2bf55884,bed,"A rectangular bed with a flat sleeping area, bordered by a vertical headboard and raised side panels, resting on a sturdy, blocky base.",0,0,0,1,137,153,18,7,0.531,0.713
+devcat,ld72,fcf45c518cc630c6af372cbaa79ddbc5,bed,Simple bunk with vertical supports and horizontal slats.,0,0,1,0,81,158,10,16,0.472,0.312
+devcat,ld72,6b9b014c54423664a9bf865a81345d8e,bench,"The bench includes three parallel seating levels, each rising higher, with a robust and evenly spaced support system underneath.",1,1,0,0,88,58,12,7,0.414,0.379
+devcat,ld72,2e016658e44247bd2056b4bd5d870b47,bench,"The bench has a flat, rectangular seating area. Its backrest runs parallel and slightly lower than the seat, extending the same length. Each end is supported by two solid, block-style legs, providing elevated support and stability.",1,1,1,0,68,48,7,9,0.535,0.257
+devcat,ld72,10db917982072df1739680f4e31f35e0,bench,"A long rectangular bench with a block-patterned surface, supported by four stubby legs at each corner. The bench's flat top makes up most of its structure, with the legs positioned at the far corners, slightly inset to create a sense of depth.",1,1,0,0,59,70,5,4,0.681,0.596
+devcat,ld72,94bd6118c10de515d201085e80edb26a,bench,Compact bench with straight backrest and armrests.,1,1,0,0,97,51,16,8,0.3,0.344
+devcat,ld72,504ad0bf35b2004dd2b12aa6a0f050b3,bench,"Rectangular bench with a linear backrest, horizontal seat, four sturdy legs, and a solid base.",0,0,0,1,69,70,10,10,0.317,0.292
+devcat,ld72,90d6cf58f5e9ba30c175dd3be8577953,bench,A straight bench featuring a flat top and rectangular legs.,1,1,0,0,38,24,7,3,0.34,0.63
+devcat,ld72,fbed7adcac3217912056b4bd5d870b47,bench,"Bench with a flat top surface and robust, rectangular side legs.",0,0,1,1,61,45,8,7,0.502,0.365
+devcat,ld72,d77f648c6df22a05c6510aa63622330c,bench,"Bench featuring a flat rectangular seat, elevated on four blocky legs set at the corners.",1,1,0,0,48,75,6,8,0.478,0.427
+devcat,ld72,84e95910bf6b0b3bb411c6406cd0f9e7,bench,"A bench with an asymmetrical, blocky form.",1,1,1,0,28,66,6,7,0.506,0.266
+devcat,ld72,723138769c7c84eb5006d092e9ad4f03,bench,Rectangular bench with layered seating and stepped surface.,1,1,0,0,175,41,18,5,0.674,0.581
+devcat,ld72,cd49cc9aa0377a298fb953ed1ae534fa,bench,"An elongated bench with a segmented, elevated backrest and six sturdy, evenly spaced leg supports. The bench is twice as long as it is high, with a consistent height along its linear design.",0,0,0,1,68,44,8,5,0.35,0.502
+devcat,ld72,ac1b9a34ed8450bb2644d7d4d7ea2c7,bench,"A rectangular bench with a flat top and two sturdy, block-like legs positioned at each end. The surface is composed of a consistent series of indented details, and the legs are thick, providing a balanced support for the structure.",1,1,0,0,42,35,9,6,0.449,0.432
+devcat,ld72,e2ae1407d8f26bba7a1a3731b05e0891,birdhouse,"Birdhouse with an angled roof composed of horizontal tiers, resting on a rectangular front. It stands on a broad base extending slightly beyond the main body.",0,0,0,1,75,211,18,14,0.464,0.418
+devcat,ld72,45c547298f85241b959ad2f80f4dbcca,birdhouse,"The birdhouse is geometrically distinct with its peaked roof, an extended entrance passage, and a layered structure.",1,1,1,0,158,113,18,9,0.9,0.26
+devcat,ld72,cfd6df4bf7abeb318ac033353d37592a,birdhouse,Compact birdhouse with a flat roof.,0,0,0,1,113,196,18,13,0.429,0.398
+devcat,ld72,9c038a6c2564f3b0560e99aa033eed2e,birdhouse,"A birdhouse featuring a rectangular main section elevated on a long column, composed of staggered horizontal layers.",1,1,1,0,28,36,18,18,0.852,0.209
+devcat,ld72,1e46876da968e5de233e9dd8288dd718,bookshelf,Vertical shelf unit featuring symmetrical compartments.,1,1,0,0,75,124,18,18,0.796,0.715
+devcat,ld72,fb1a15143f6df0b35d3dc7a81f13d5e8,bookshelf,"Rectangular shelving structure with three evenly distributed, horizontal compartments and solid vertical supports.",0,1,1,0,147,242,18,18,0.922,0.664
+devcat,ld72,a27245122e4c284d67aad4e7f685c416,bookshelf,"A vertical bookcase with two evenly spaced horizontal shelves. The side panels and back form a rectangular prism, with consistent height, width, and depth, creating a stable and symmetric structure.",1,1,0,0,23,80,18,18,0.389,0.556
+devcat,ld72,3040f51df4b6f5748abbce8b0b4c2d45,bookshelf,Vertical shelving structure with stacked rectangular compartments and geometric alignment.,1,1,1,0,72,98,18,18,0.969,0.604
+devcat,ld72,2f30f402c00a166368068eb0ef40fbb1,bookshelf,A rectangular bookshelf standing upright with several evenly spaced openings.,0,1,1,0,162,163,18,18,0.997,0.794
+devcat,ld72,66bc5227baaedf84997000b44d733da,bookshelf,"The bookshelf has a flat top extending slightly over three evenly spaced horizontal shelves. Vertical side panels support the structure, with two internal dividers strengthening the middle and top shelves for added stability.",0,1,1,0,158,116,18,14,1.0,0.611
+devcat,ld72,fabbfb00c3d698a8b022c94235bc8601,bookshelf,"Vertical bookcase, tall with three evenly spaced open sections.",1,1,1,0,75,109,18,18,0.97,0.827
+devcat,ld72,cfda7e588ae6c925ff1830d863863fa1,bookshelf,"The bookshelf has a flat top, three vertically stacked horizontal compartments, and solid sides.",0,0,0,1,99,135,12,14,0.39,0.669
+devcat,ld72,43731a6a4bd64ae5492d9da2668ec34c,bookshelf,Rectangular bookshelf with multiple shelves and uniform spacing.,1,1,0,0,72,112,16,12,0.554,0.685
+devcat,ld72,4e26a2e39e3b6d39961b70a6f96df2a4,bookshelf,Bookshelf comprising three rows and four columns of rectangular compartments.,0,1,1,0,169,93,19,8,0.995,0.796
+devcat,ld72,ff62d6b0cde34b7f6f1e631ee7d027b9,bookshelf,Tiered bookcase featuring vertical dividers and flat shelves.,0,1,1,0,156,105,18,18,0.943,0.685
+devcat,ld72,32131c4f13c51192bbb25886240eea46,bookshelf,Narrow bookshelf featuring a rectangular frame and vertical gaps.,0,1,1,0,72,136,18,17,0.946,0.354
+devcat,ld72,d655a217ad7d8974ce60bdf271ddc452,bottle,Elongated bottle showing vertical alignment and varied block top edge.,0,0,0,1,150,210,18,18,0.42,0.51
+devcat,ld72,cc399bb619ddddf7c13f8623d10d3404,bottle,"Rectangular bottle, square base, uniform height. Composed of layers of bricks with consistent vertical orientation.",0,0,0,1,208,164,18,18,0.42,0.514
+devcat,ld72,a1c63c463ad7fc1fb549927fbd0d12d,bottle,A vertical bottle with stacked rectangular forms and a tiered top.,0,0,0,1,102,166,18,18,0.44,0.577
+devcat,ld72,9ba6291a60113dbfeb6d856318cd1a7e,bottle,Elongated bottle with a rectangular body and layered top.,0,0,0,1,165,122,18,18,0.383,0.508
+devcat,ld72,40aee078f0390b7134076b5960251711,bottle,Tall bottle with rectangular form and stacked upper features.,0,0,0,1,140,115,14,18,0.492,0.574
+devcat,ld72,caa8379f21c74f611f058bf0578300,bottle,"Elongated bottle composed of several stacked cylindrical segments, each decreasing in size.",0,0,0,1,159,112,18,18,0.356,0.496
+devcat,ld72,f079d5f4f4a8cd9318431871c8e05789,bottle,"The bottle features vertical symmetry with a textured, column-like form.",0,0,0,1,140,208,18,18,0.381,0.5
+devcat,ld72,d829ffd1d35f36a61ad51dad4e9c1543,bottle,"A tall bottle with a cylindrical shape featuring distinct stacked segments. The base widens slightly, supporting a series of graduated tiers. The top narrows into a rounded cap with vertical ribbed detailing, contrasting the smooth body below.",0,0,0,1,173,192,18,18,0.448,0.476
+devcat,ld72,3b956918a41da89c325e6e8eb2c67fd8,bottle,"A bottle with a narrow, tiered neck rising from a broad rectangular base. The structure features layers that decrease in width towards the top, creating a stepped pyramid-like profile leading to the narrowest section at the peak.",1,1,0,0,43,179,18,18,0.109,0.364
+devcat,ld72,1ae823260851f7d9ea600d1a6d9f6e07,bottle,Tall bottle with stepped top and rectangular body.,0,0,0,1,136,119,18,18,0.335,0.511
+devcat,ld72,43ad6585f6b9a64675e1008a71b1c5e9,bottle,"Tall bottle with a tiered, angular design.",0,0,0,1,167,216,18,18,0.419,0.365
+devcat,ld72,cf0a733f9a63f4f5664b3b9b23ddfcbc,bottle,A vertical bottle with layered sections and a blocky silhouette.,0,1,1,0,98,236,18,18,0.56,0.324
+devcat,ld72,ee3b4a98683feab4633d74df68189e22,bowl,Rounded bowl structure formed by an intricate arrangement of stacked elements with consistent ridges.,1,1,1,0,320,240,18,9,0.504,0.347
+devcat,ld72,4530e6df2747b643f6415fd62314b5ed,bowl,"Rounded bowl with a layered, tiered construction and interlocking edges.",0,0,1,1,411,159,19,6,0.514,0.313
+devcat,ld72,6a772d12b98ab61dc26651d9d35b77ca,bowl,"The bowl has a rounded base with a jagged, stepped rim formed by successive layers, creating a textured exterior.",0,0,0,1,301,174,18,6,0.419,0.34
+devcat,ld72,3a7737c7bb4a6194f60bf3def77dca62,bowl,A bowl composed of staggered vertical columns forming a textured surface.,0,0,1,1,301,202,18,9,0.418,0.227
+devcat,ld72,899af991203577f019790c8746d79a6f,bowl,"Geometric bowl with layered, stepped design.",0,0,1,1,283,213,19,9,0.367,0.239
+devcat,ld72,53f5240e1e82c96e2d20e9f11baa5f8f,bowl,Bowl featuring a tiered structure of interconnected vertical elements.,0,0,1,1,180,290,10,12,0.443,0.28
+devcat,ld72,4017528ab5816338664b3b9b23ddfcbc,bowl,"A bowl exhibiting a circular, layered design with a jagged rim. Its cylindrical body is built from sequential, interlocking sections with a textured, tiered pattern. The top edge displays irregular elevations, adding a dynamic element to the overall structure.",0,0,0,1,276,223,19,7,0.362,0.455
+devcat,ld72,aa70f5e55fa61d8dac6b8e58caf61f95,bowl,"Geometric bowl featuring a rounded form and angular, stepped sides.",0,0,0,1,277,362,18,12,0.38,0.357
+devcat,ld72,f2cb15fb793e7fa244057c222118625,bowl,"A bowl with a circular base, rising into a cylindrical structure with a ridged exterior. The design features a series of uniform, stacked components that create a stepped effect. Each segment is proportional, tapering towards the top to form a cohesive, rounded shape.",0,0,1,1,363,172,18,6,0.502,0.262
+devcat,ld72,d5b3fb99c8084a6c5430c0f7a585e679,bowl,"Complex bowl with angular walls, alternating heights, and distinct patterning.",0,0,1,1,315,382,18,13,0.525,0.324
+devcat,ld72,570b7043031f05b6601e240e768fce7b,bus,Bus with a long rectangular shape and flat top.,0,1,1,0,57,69,5,7,0.924,0.578
+devcat,ld72,685c9ef95d3e779aeb0efde6945afda8,bus,"Rectangular bus featuring a flat top, straight sides, and defined corners.",0,1,0,0,66,77,7,6,0.752,0.878
+devcat,ld72,5f36b7a19c0f8308576927b79fa8f91b,bus,"The bus displays a blocky, horizontal stature, with a stepped roofline and distinct edges.",0,0,0,1,83,94,7,6,0.68,0.854
+devcat,ld72,d40461c73eef2a7ccbdda2562495e10b,bus,Solid bus featuring a uniform rectangular body with angular edges.,1,1,1,0,74,66,7,6,0.819,0.63
+devcat,ld72,2ef8ecfcff403cc0403492478acd0aac,bus,"A long, rectangular bus with a flat top featuring a uniform pattern of small protrusions. The sides are smooth with a slight brick-like indentation. The rear section is slightly elevated, maintaining a consistent width throughout, resembling a streamlined, geometric form.",1,1,0,0,63,65,6,5,0.833,0.769
+devcat,ld72,f1620392bd8d9249193d7855ecfc1bd3,bus,Bus with a tiered profile and blocky design.,0,0,1,1,67,90,7,11,0.803,0.343
+devcat,ld72,358ea149995d8b826ca2b6e5474aad11,bus,Elongated bus featuring a straight top surface and stepped back end.,0,1,0,0,62,58,6,5,0.828,0.782
+devcat,ld72,a1b73422396977a841cefd10ce5d6cc0,bus,"The bus features a long rectangular form, tiered blocks on top, and indented front and rear sections, creating a stepped effect.",0,1,0,0,93,67,9,6,0.706,0.709
+devcat,ld72,a02e4c26e3d769be221d7b13f13a827e,bus,"Long, rectangular bus with a box-like front protrusion.",0,1,1,0,107,67,11,5,0.796,0.694
+devcat,ld72,6f2436c52c0a78947d2d874548544c4e,bus,Bus with a blocky rectangular form and distinct edges.,0,1,1,0,57,99,5,8,0.924,0.485
+devcat,ld72,c7bf88ef123ed4221694f51f0d69b70d,bus,"The bus features a long, boxy shape with a flat roof.",0,1,1,0,85,53,8,5,0.878,0.767
+devcat,ld72,e945160734280e1927a32abbd63df691,bus,"Elongated rectangular bus structure with layered sections, vertical and horizontal alignment creating compartmental features.",0,1,0,0,74,54,7,6,0.81,0.801
+devcat,ld72,eb86c8c2a20066d0fb1468f5fc754e02,camera,"A camera design with a curved central structure and an extended, round protrusion on one side.",1,1,0,0,79,162,17,18,0.275,0.264
+devcat,ld72,6c14c6f6cca53a6710d0920f7087353b,camera,Compact rectangular camera featuring a prominent circular front element.,1,1,1,0,96,165,11,14,0.479,0.348
+devcat,ld72,60923e8a6c785a8755a834a7aafb0236,camera,"An upright camera design with a forward-projecting lens, compact base, and squared top section.",1,1,1,0,81,111,18,18,0.404,0.286
+devcat,ld72,eeac3253fc4c0b429092ea6b09901598,car,"Rectangular car with layered, block-like geometric features.",1,1,0,0,88,94,6,7,0.626,0.612
+devcat,ld72,1d82316d98f620513b86a9df4269733,car,"Quadrilateral car with tiered front, squared back, and flat roof. Rectangular sides align with the top.",0,1,0,0,94,84,7,6,0.534,0.608
+devcat,ld72,f3760c5e8b97149163b803b494079757,car,"Vehicle with a squared roof, tiered cabin, and symmetrical sides. Block-like body with stacked rear section.",0,1,0,0,69,98,6,8,0.499,0.437
+devcat,ld72,728f6f29382b70053ce4e6f97016bd5a,car,"Car with a rectangular form, a flat roof, prominent horizontal layers, and a tiered front end.",0,0,0,1,167,92,18,6,0.37,0.506
+devcat,ld72,fab45f900797908bbda733a39f84326d,car,"Block-shaped car with a layered roof composed of two main levels. The squared front leads into a sloped hood. The base is longer than wide, with a distinct tiered roof profile and flat rear end.",1,1,0,0,102,85,7,6,0.593,0.616
+devcat,ld72,b51d8c15d8f603c350937622ac92802,car,Compact car with geometric shapes and layered components.,0,1,0,0,96,119,8,6,0.486,0.53
+devcat,ld72,6a06a8905edb576edb976bf16d451bb2,car,"A geometric car with a layered roof, squared-off front section, and defined, angular sides featuring block-like protrusions at the rear.",0,0,0,1,106,103,8,6,0.435,0.527
+devcat,ld72,98316f2e772d60587e5e3333f4cc9f83,car,"Compact car with a rectangular front, raised rear, contoured roof, and boxy body.",0,1,0,0,99,76,7,5,0.559,0.625
+devcat,ld72,9a152b11907b11074549b3c52ae0632e,car,"Rectangular car form with a stepped roof, rounded back, and blocky front projection, connected by distinct side patterns.",0,1,1,0,75,100,5,7,0.591,0.438
+devcat,ld72,7a756a1c54cd3a5a1b3611fc576bceff,car,"Automobile featuring distinct, layered tiers, curved front, and flat rear.",0,0,1,1,79,86,5,6,0.657,0.517
+devcat,ld72,781b45d3eb625148248a78e10a40d8eb,car,"Elongated car structure with a flat roof, segmented surfaces, rectangular sides, and stepped detail on top.",0,1,0,0,99,39,6,4,0.608,0.708
+devcat,ld72,b4d258dc5a12f9f7ade7f700b19bcf4a,car,"A compact car with a rectangular base and tiered roofline. The car features angular front and rear sections, with a protruding central ridge. Its sides extend slightly outward, creating a geometric, angular aesthetic.",0,0,0,1,89,45,6,4,0.535,0.694
+devcat,ld72,c99fd50cca7aebcf63e148e250c0340d,guitar,"An abstract guitar form, featuring a tall neck and sharp edges.",0,0,1,1,29,25,18,18,0.429,0.153
+devcat,ld72,4064b0ee5430ec6baef45fef9b6cadb4,guitar,"A sharply outlined guitar, featuring a tall neck and rectangular base.",1,1,0,0,30,21,18,18,0.639,0.602
+devcat,ld72,d4b021a085d836dd2b996d5d44e09408,guitar,"A narrow-bodied guitar with a long neck and squared headstock, joined seamlessly.",1,1,1,0,31,25,18,18,0.648,0.478
+devcat,ld72,913f3c90f5b78256e98e318d424a4bb9,guitar,"The guitar has a tall, rectangular neck connected to a square body.",1,1,1,0,19,27,18,18,0.639,0.324
+devcat,ld72,2b394d7e325c0ff5f48dc85fa744ff46,guitar,"A guitar consisting of a tall, linear neck seamlessly joined to a compact rectangular body. The neck has a slight extension at the top, while the body includes additional angular protrusions, creating a unique silhouette.",1,1,0,0,28,43,18,18,0.476,0.569
+devcat,ld72,b05152856ba7ceee1e7516298c9158e1,guitar,Guitar with defined neck and tapered longitudinal extension.,1,1,0,0,22,30,18,18,0.5,0.5
+devcat,ld72,a78c3356a5dca4e7670b811945485012,guitar,Guitar with an elongated neck and rounded body.,1,1,1,0,23,27,18,18,0.5,0.296
+devcat,ld72,59e7e8bc76d47722b48e9ff3519bfb40,guitar,"Guitar configuration with an extended neck rising above a stable, symmetrical base, accentuated by a pair of outward flaring sections.",0,0,1,1,18,23,18,18,0.62,0.361
+devcat,ld72,173e4f1824f7b9fa93f0194265a9746c,guitar,Guitar featuring a flat base and vertical neck.,1,1,0,0,19,22,18,18,0.491,0.435
+devcat,ld72,798c7b38b096e7cbeccd82bb51193a7f,guitar,"Guitar featuring a tall, slender neck with a small, blocky body base and minimalistic design components.",1,1,0,0,22,26,18,18,0.54,0.544
+devcat,ld72,980e470ec52ca71863ae8c3a62777578,guitar,"Guitar structure composed of a narrow neck, varied block sizes, and an angular body positioned at the bottom.",0,0,0,1,24,25,18,18,0.491,0.417
+devcat,ld72,bac2a7eae4f7d1a8dac47853b7da5949,guitar,"This guitar shows a balanced layout with a straight neck, an angular headstock, and a rectangular body, slightly offset to one side.",0,0,1,1,18,39,18,18,0.62,0.464
+devcat,ld72,cdfe4639a2da7801d50406298c1adb95,jar,Elongated jar with rounded body and vertical symmetry.,0,0,0,1,114,292,18,18,0.271,0.541
+devcat,ld72,8f0c5b50ea07f88e59c1c78579056df,jar,An angular jar exhibiting geometric precision and layered tiers.,0,0,0,1,111,150,20,18,0.338,0.328
+devcat,ld72,4b574003434d2ba041034a9ebee74b0c,jar,"Hexagonal jar featuring a stacked, tiered form and pointed top.",0,0,0,1,167,146,18,18,0.383,0.328
+devcat,ld72,b89f48fd4a8921dffdbe2bf897d8a820,jar,"The jar consists of interlocking, rectangular segments positioned in a cylindrical pattern, with a stepped surface and a narrow opening.",1,1,0,0,98,349,18,18,0.324,0.338
+devcat,ld72,3cd46f573c68e5fcfd41ffe96f6ef4b4,jar,"The jar rises vertically with uneven, stepped surfaces that taper towards the top.",1,1,0,0,89,193,18,18,0.162,0.249
+devcat,ld72,6bce9e16470b57d0c5beea20858a99d5,jar,Jar with a tiered structure and stepped geometric extensions.,0,0,0,1,159,138,18,18,0.363,0.405
+devcat,ld72,998c2b635922ace93c8d0fdfb1cc2535,jar,The jar displays a multi-tiered form with rectangular features and stacked elements.,0,0,1,1,182,364,20,18,0.415,0.295
+devcat,ld72,c5351c4aa1011866cef8c6985387af2a,jar,A rectangular jar with stepped layers on top.,0,1,0,0,193,173,18,13,0.435,0.521
+devcat,ld72,edb8e199485be4e968747a7f12307bdb,jar,"This jar's form includes a rounded top leading to a series of vertically stacked layers with evenly spaced grooves, enhancing its cylindrical appearance.",0,0,0,1,175,406,18,18,0.341,0.389
+devcat,ld72,f9ae4485b706ab1893fa5ed2239f9b08,jar,"A jar featuring stacked horizontal layers, transitioning into complex shapes.",1,1,0,0,133,198,18,18,0.395,0.329
+devcat,ld72,c795ed7d374e893964558a1c6a2a9f11,jar,"The jar features a geometric configuration with layered, protruding contours.",0,0,1,1,148,119,18,18,0.417,0.15
+devcat,ld72,789d336e4456d8854dff7c27c1f6df72,jar,"A tall, geometric jar with layered detailing.",1,1,0,0,110,236,18,18,0.38,0.411
+devcat,ld72,fad118b32085f3f2c2c72e575af174cd,mug,"An elongated cylindrical mug with a vertically stacked structure, complemented by a segmented handle projecting outward from the side, positioned centrally on the main body.",1,1,0,0,254,397,18,17,0.415,0.383
+devcat,ld72,a6d9f9ae39728831808951ff5fb582ac,mug,"This mug features a tall hexagonal body accentuated by vertical ridges that enhance its geometric profile. A multi-faceted handle, mirroring the body’s angular theme, is positioned midway up one side, providing a striking visual contrast to the otherwise uniform structure.",0,0,1,1,244,334,18,14,0.454,0.339
+devcat,ld72,c39fb75015184c2a0c7f097b1a1f7a5,mug,"This mug has a scalloped top edge and sides with multiple staggered tiers, forming a distinctive pattern.",1,1,1,0,320,340,19,14,0.472,0.257
+devcat,ld72,414772162ef70ec29109ad7f9c200d62,mug,"Geometric mug with rectangular facets, vertical alignment, wide handle, and flat top edge.",0,0,0,1,266,362,18,14,0.309,0.408
+devcat,ld72,ff1a44e1c1785d618bca309f2c51966a,mug,A polygonal mug with a grooved vertical structure.,0,0,0,1,265,409,14,16,0.374,0.308
+devcat,ld72,dcec634f18e12427c2c72e575af174cd,mug,"A cylindrical mug with a vertical groove pattern surrounds the tall, hollow body. A rectangular handle, equal in height to the mug, projects outward from one side and is composed of stacked geometric layers, ensuring a firm and balanced attachment.",0,0,1,1,303,397,18,17,0.485,0.383
+devcat,ld72,1f035aa5fc6da0983ecac81e09b15ea9,mug,Mug with a round body and a distinct handle.,0,0,1,1,374,408,20,15,0.489,0.342
+devcat,ld72,7223820f07fd6b55e453535335057818,mug,"A vertical mug with a cylindrical form, featuring an intricate stacking of varying heights.",0,0,1,1,190,315,18,14,0.414,0.272
+devcat,ld72,7d282cc3cedd40c8b5c4f4801d3aada,mug,"An intricately constructed mug with a cylindrical shape defined by stacked vertical segments. The arched handle, centrally placed on one side, extends from the top edge to the mid-point, accentuating the mug’s tall and structured form.",0,0,1,1,208,354,18,16,0.477,0.312
+devcat,ld72,fd1f9e8add1fcbd123c841f9d5051936,mug,Mug with vertical cylindrical form and solid handle.,0,0,1,1,310,350,18,18,0.464,0.356
+devcat,ld72,cf777e14ca2c7a19b4aad3cc5ce7ee8,mug,Mug with a cylindrical body and a curved handle.,1,1,0,0,182,353,18,14,0.353,0.324
+devcat,ld72,1d18255a04d22794e521eeb8bb14c5b3,mug,Faceted mug with vertical ridges and angular handle.,0,0,1,1,312,306,18,13,0.403,0.24
+devcat,ld72,58fbc1679a7b229b7773fd259c9bf7d7,piano,Grand piano with a raised lid and sturdy legs.,1,1,0,0,79,135,13,14,0.306,0.229
+devcat,ld72,8cb0a98e336a767421eda8d3e50ed928,piano,"A small piano with a flat layered top, slightly stepped front, and recessed sides, exhibiting an organized geometric form.",1,1,1,0,43,87,4,6,0.701,0.531
+devcat,ld72,282e61eed4ab9a06bd049a07b95e6725,piano,"Upright piano featuring clean, angular lines and defined edges.",1,1,1,0,164,159,12,15,0.891,0.45
+devcat,ld72,8b987a81642f3cbf195d81040cc60,piano,A small piano with a distinctive silhouette.,1,1,1,0,132,246,15,17,0.517,0.267
+devcat,ld72,3e2a452e802b178eb72f1eb118b6fbc3,piano,Upright piano with rectangular body and flat top.,1,1,1,0,200,119,20,11,0.97,0.63
+devcat,ld72,f1e27303883d1c444e09ebaf49b0cb2f,piano,Upright piano with layered rectangular components.,1,1,0,0,129,155,16,9,0.513,0.493
+devcat,ld72,8775d936d5f3f38176145360ae4439bd,piano,A rectangular piano with a flat top and uniform sides.,1,1,0,0,31,28,3,2,1.0,1.0
+devcat,ld72,804adfb0fa907adc238ec815c61acb8,piano,Rectangular piano with layered keys representation.,0,0,0,1,49,20,9,2,0.246,0.931
+devcat,ld72,ef21ff42091957d19df921a933a453c5,piano,"Piano featuring a flat, rectangular top supported by two vertical sides.",1,1,1,0,255,113,18,11,0.895,0.484
+devcat,ld72,a56bbdcb466fbe47472f0eaae2165f9,piano,"Long rectangular piano structure, layered keys, consistent patterning, balanced elevation.",1,1,0,0,57,17,8,2,0.358,1.0
+devcat,ld72,38900730fdf8d22b8377768c43f7783c,piano,Small grand piano featuring a unique angular perimeter and a raised main body supported by sturdy legs.,1,1,0,0,88,127,18,6,0.309,0.486
+devcat,ld72,89e4214536b63bb13fbcdcb4c54d4ba8,piano,Compact piano with flat top and sturdy base.,1,1,0,0,66,93,6,9,0.585,0.505
+devcat,ld72,53f3285cbd0c4add1620f4d6ce4714f9,pot,"This pot features a rectangular vertical base capped with clustered, varied-height blocks.",1,1,1,0,139,213,18,18,0.479,0.232
+devcat,ld72,b3c256f5013d9c2244c183864792bc2b,pot,Tiered pot with a square shape.,0,0,0,1,115,165,18,12,0.254,0.298
+devcat,ld72,38c66f3168743604a2c59a4d90e63212,pot,A rectangular container with an open top and pronounced base layers.,0,0,0,1,119,49,18,6,0.52,0.611
+devcat,ld72,125ef534450afd4de770d8514271b45e,pot,"Cube pot with an open top, four vertical sides, and an elevated base.",1,1,1,0,365,311,18,18,0.752,0.48
+devcat,ld72,93aa00349b151dd37df4feb40f08ca17,pot,"Cylindrical pot featuring a layered, geometric upper section atop a tall, smooth base.",0,0,0,1,54,133,18,18,0.184,0.249
+devcat,ld72,25a43049dbe332ed30cd51d117004d92,pot,"A pot featuring layers of ascending, stacked shapes.",1,1,1,0,156,329,18,18,0.574,0.34
+devcat,ld72,aee91e867dd2be3ea2c59a4d90e63212,pot,Cuboid pot featuring a hollow interior and uniform vertical sides.,0,1,1,0,161,73,9,8,0.678,0.456
+devcat,ld72,71421e76243826a8a2c59a4d90e63212,pot,"Geometric pot with a square profile, layered edges, and flat foundational support.",0,0,1,1,73,137,6,13,0.697,0.272
+devcat,ld72,e0725fd7859fa238ff67c12005f72d2,pot,"Tall, angular pot with a geometric profile.",1,1,0,0,128,83,18,18,0.414,0.418
+devcat,ld72,10de406de3078873a2c59a4d90e63212,pot,"An open-top rectangular pot with vertical sides and a flat base. The height is about half the length, and the width is slightly narrower than the height, creating a stable profile. The pot's design emphasizes symmetry and balance.",0,0,0,1,73,68,16,7,0.415,0.524
+devcat,ld72,f04a8c4946e7941ad0d7efee165f0a98,pot,A rectangular pot with a tiered upper section built with geometric components.,0,1,0,0,108,71,18,7,0.441,0.615
+devcat,ld72,f1f7ec7a146470a272652f4081ec5a77,pot,"A long, rectangular pot with an elevated structure featuring four corner legs. The pot has an open top with recessed interior space, framed on both longer sides and narrower ends, creating a sturdy and balanced appearance.",0,0,0,1,77,70,18,8,0.534,0.469
+devcat,ld72,a995c3e90cc656e0c81bdfff91c7f69,sofa,"Sofa with a straight back, blocky structure.",1,1,0,0,47,82,6,8,0.462,0.597
+devcat,ld72,5a2da4b824000054d8390ec1728b1e3e,sofa,"An elongated sofa with a high backrest, matching the length of the seat.",1,1,0,0,54,43,8,5,0.448,0.658
+devcat,ld72,c3f48348482f8c5df4ae8c93f4db5e6,sofa,Rectangular sofa featuring a straight backrest and right-angled armrests.,1,1,0,0,63,63,7,6,0.516,0.606
+devcat,ld72,c3cb7d181b205d58a72e1f459869ef30,sofa,"An L-shaped sofa with two connected rectangular sections, each having backrests aligned perpendicularly to their sides.",1,1,1,0,26,109,3,6,0.789,0.468
+devcat,ld72,6f84940f81a61eef2e9208ffa1a27124,sofa,Compact sofa with straight backrest and simple armrests.,0,0,0,1,61,93,8,7,0.635,0.574
+devcat,ld72,53ce13a6f6a1a5f9f15e23b99997e42b,sofa,"A corner sectional sofa designed in an L-shape with high backrests and angular sides. The seating extends perpendicularly from the corner, creating a symmetrical appearance. The elevated backrests are uniform in height across the entire length, and the corner angles are sharply defined, ensuring a cohesive form.",1,1,1,0,99,87,9,5,0.669,0.439
+devcat,ld72,72045d74edb0547581a172d69c52a28a,sofa,A compact couch with a straight backrest and prominent armrests.,1,1,1,0,46,71,7,7,0.631,0.393
+devcat,ld72,fc48d6602ba4904b5bbac631310d500f,sofa,This L-sectional comprises two rectangular seating areas joined perpendicularly with a uniform height.,0,1,1,0,65,69,7,5,0.96,0.54
+devcat,ld72,7a32d6d22231a58d32388c13cc4a0ba3,sofa,Angular sofa with staggered backrest and rectangular seating. Backrest height is uneven with the higher edge at the corner bend.,0,0,0,1,136,72,15,6,0.367,0.427
+devcat,ld72,b67232c18d00fca7593ebeeedbff73b,sofa,"Small sofa with a straight backrest, square armrests, and simple legs.",0,0,1,1,62,116,5,11,0.612,0.372
+devcat,ld72,b1b2195e45bf0495593ebeeedbff73b,sofa,Compact corner sofa featuring a prominent L shape and sectional base.,0,1,1,0,47,54,5,5,0.532,0.392
+devcat,ld72,92be674b2edb7f54d18c447b567dbc27,sofa,Rectangular sofa featuring short armrests and a straight backrest.,1,1,0,0,75,82,8,8,0.564,0.48
+devcat,ld72,166bd86229867093031b562a9def0c1,tower,"Tall tower with a slender, vertical design.",1,1,1,0,36,69,18,18,1.0,0.556
+devcat,ld72,64942df95c33b2911dacca859c0fc7c,tower,"Tall tower exhibiting a layered, multi-tiered apex design.",1,1,0,0,92,313,18,18,0.435,0.42
+devcat,ld72,ab10a5607c25e6b0d730ccbc8780d609,tower,"This tiered tower has a broad, rectangular base leading to diminishing tiers and a slender spire that extends upwards.",0,0,0,1,147,104,18,18,0.371,0.387
+devcat,ld72,44e8212fe3d44b1ec8b200f28f6c5853,tower,"Rectangular tower, tall and narrow, with top extension and lower recessed portals.",0,0,0,1,139,164,19,18,0.426,0.491
+devcat,ld72,a2beb5f14190c1702637f1559971e0a6,tower,"A vertically elongated tower with a rectangular base, topped with staggered, narrow peaks creating an asymmetrical summit.",0,0,0,1,41,110,18,18,0.63,0.833
+devcat,ld72,7344d6188932b2de72f6aef300d24d64,tower,"Narrow tower with a series of ascending, increasingly recessed top portions. The base comprises closely aligned segments assembled into a robust foundation.",1,1,1,0,106,66,18,18,0.472,0.232
+devcat,ld72,1b781ad3315b36510f233dcbf8432d5,tower,A tall tower featuring a multi-tiered base and extending column.,0,1,0,0,28,88,18,18,0.133,0.109
+devcat,ld72,149f13db5c358ecfde1c31612629d3dc,tower,"Two vertically aligned towers with angular pinnacles, staggered protrusions, and closely set bases. Each tower exhibits a series of step-like formations ascending towards the peak, creating a cohesive and interlocking appearance.",0,0,1,1,33,222,18,18,0.667,0.279
+devcat,ld72,c85bd50e2ac803aedfca80608ef618ad,tower,Stepped tower with a split top.,1,1,1,0,36,145,18,18,0.644,0.445
+devcat,ld72,b13143d5f71e38d24738aee9841818fe,tower,"A vertical tower featuring a tiered, geometric structure.",1,1,0,0,83,70,18,18,0.498,0.562
+devcat,ld72,c2a2b8c3b9884d5095c46bada0d9437f,tower,"Tall hexagonal tower exhibiting vertical ridges and layers, topped unevenly.",0,0,0,1,133,292,18,18,0.402,0.372
+devcat,ld72,a2a67baf798eaa72dd8e272fd230200,train,Railway vehicle with elongated rectangular shape and stacked sections.,1,1,0,0,52,58,8,6,0.401,0.678
+devcat,ld72,59b9e0fc43c367df52470de2774d6099,train,"Train with a flat, elongated form and blocky geometry.",0,1,1,0,47,13,6,4,0.864,0.75
+devcat,ld72,cfe064a6bbc9a33a64efb12b82a690dc,train,"Rectangular train structure with layered top segments, straight sides, and flat bottom.",0,1,1,0,40,54,5,5,0.911,0.72
+devcat,ld72,84a3fd24d2cefcfcd781754d41e2576e,train,"Long, straight train design with a uniform rectangular form.",0,0,0,1,54,24,6,3,0.785,0.907
+devcat,ld72,bfca8640e2b87091bd76ea3609a7cd12,train,"A train with a rectangular, elongated shape. It has a smooth top surface and indents underneath, forming two distinct support areas. Its linear layout gives a uniform appearance with a raised section running along the base, creating a balanced design.",1,1,0,0,44,25,6,3,0.651,0.815
+devcat,ld72,12733f035bee06de52aed63c67d1c6,train,"Linear train shape, vertical stack on top, prominent rectangular front edge.",0,1,0,0,49,13,7,4,0.67,0.778
+devcat,ld72,6f4ac6a0940302a31307b8e7d9f7be90,train,"Elongated train featuring a raised, flat upper section and platform-like base.",1,1,0,0,38,11,5,3,0.533,0.617
+devcat,ld72,e71a412203c7d783ddd78f4c842acf97,train,Train with elongated rectangular form and layered construction.,0,1,1,0,32,35,4,5,0.922,0.752
+devcat,ld72,2c25a659d3f1b5d5543c83125736ede7,train,"Train structure with a rectangular base, risen block sections, and layered top.",0,1,0,0,47,28,6,4,0.864,0.852
+devcat,ld72,b9257fc9ef316cb56d99dfe91d90e769,train,Rectangular train featuring layered segments and a distinct sloped front.,0,1,1,0,34,46,4,5,0.681,0.536
+devcat,ld72,bea62459ad724a7a3b371d842587b0d2,train,"Train engine with elongated, rectangular shape, flat roof, squared front and back. Side details include row on top and notched corner at one end, creating a geometric design.",1,1,0,0,43,32,6,4,0.544,0.824
+devcat,ld72,277c840eeb343b7d85b408a8edc983b,train,The train features tiered steps leading to a prominent front.,0,1,0,0,87,26,7,4,0.816,0.75
+devcat,ld72,feaf5c41e664348220dfe072b77502f8,vessel,"A vessel resembling a small boat with angular, stepped sides. The front exhibits an elevated prow while the central section is recessed, creating a hollow space. The structure is uniformly rectangular with a defined, layered contour along the sides.",0,0,0,1,57,57,6,4,0.572,0.538
+devcat,ld72,3fb4fa12a4718cdb2001fe4ad7074729,vessel,Elongated vessel with a rectangular base and protruding rectangular elements.,0,1,1,0,33,20,6,4,0.593,0.426
+devcat,ld72,8faf5fbe39f67f3dfa2eb3102eea4e72,vessel,Rectangular vessel with a detailed end structure.,0,1,0,0,42,43,5,5,0.614,0.681
+devcat,ld72,5f1956ad3dd52a69d3a2c7c88c74aa63,vessel,"A vessel with elevated platforms, interconnected by L-shaped, tiered structures.",1,1,0,0,61,82,18,8,0.289,0.213
+devcat,ld72,4f245403e6366d48fb3294f1e40c8a29,vessel,"Vessel with a long rectangular base, topped by a blocky central section. The sides taper to raised edges at both ends, forming a symmetrical profile.",0,1,1,0,52,52,6,5,0.659,0.538
+devcat,ld72,630bc6dc892aa9bc642f9e27aaf0c47a,vessel,"The vessel displays a layered surface with pronounced vertical extensions at varied intervals, forming a dynamic topography.",0,0,0,1,65,55,18,8,0.267,0.486
+devcat,ld72,f39ff9453d6247fd5ad805579cc24068,vessel,Wide rectangular vessel featuring symmetrical cylindrical towers.,0,1,0,0,77,27,18,6,0.271,0.301
+devcat,ld72,d7755acf25baf326e625a0837cc45a0f,vessel,Angular vessel featuring stepped sides and layered structure.,0,0,0,1,32,107,6,10,0.297,0.353
+devcat,ld72,9b300840d96e46f08c173f7caf7ef0ff,vessel,Long oval vessel with tiered structure.,1,1,1,0,24,20,3,5,0.642,0.389
+devcat,ld72,59d2e9b3b4de8695a0c75f497eade21,vessel,Vessel with rectangular body and stepped sides.,0,1,1,0,72,54,8,5,0.708,0.376
+devcat,ld72,4c433697f371db56459e601c4b110252,vessel,"The vessel features an extended, flat rectangular design with distinct linear edges.",1,1,0,0,36,18,5,2,0.615,0.917
+devcat,ld72,eb00c722894c3d70c40386bdd72f9a0,vessel,Horizontally layered vessel with an extended base and tall vertical rod.,1,1,0,0,59,103,9,11,0.328,0.27

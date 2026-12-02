@@ -1,0 +1,12 @@
+set,model,loss,pairs,steps,sampler,n,stable@0,stable@1e-06,snd@0,snd@1e-06,dense,fill,gt_fill,n_bricks,floating,labels
+dev131,SFT,— (BrickGPT SFT),—,0,upstream,131,0.137,0.16,0.099,0.115,0.13,0.28,0.32,130.4,0.832,gurobi
+dev131,ep2,DPO (β .1),284 prefix (chair/table),36,upstream,131,0.443,0.489,0.359,0.374,0.244,0.328,0.32,105.9,0.511,gurobi
+dev131,ep4,DPO (β .1),284 prefix (chair/table),72,upstream,131,0.618,0.626,0.42,0.42,0.313,0.361,0.32,126.8,0.359,gurobi
+dev131,LD-36,"LD-DPO (β .1, α .5)",284 prefix (chair/table),36,fast,131,0.527,0.595,0.435,0.473,0.252,0.338,0.32,98.2,0.397,gurobi
+dev131,LD-72,"LD-DPO (β .1, α .5)",284 prefix (chair/table),72,fast,131,0.702,0.756,0.458,0.481,0.359,0.399,0.32,110.0,0.237,gurobi
+devcat,SFT,— (BrickGPT SFT),—,0,upstream,201,0.209,0.269,0.129,0.169,0.219,0.454,0.482,139.8,0.731,gurobi
+devcat,LD-36,"LD-DPO (β .1, α .5)",284 prefix (chair/table),36,fast,201,0.388,0.557,0.244,0.313,0.408,0.54,0.482,99.9,0.443,gurobi
+devcat,LD-72,"LD-DPO (β .1, α .5)",284 prefix (chair/table),72,fast,201,0.398,0.612,0.239,0.333,0.418,0.546,0.482,114.0,0.383,gurobi
+devcat,M1,"LD-DPO (β .1, α .5)",470 multi-cat,120,fast,201,0.333,0.502,0.174,0.259,0.433,0.573,0.482,134.7,0.498,gurobi
+devcat,M2,"LD-DPO (β .1, α .5)",754 union,192,fast,201,0.368,0.547,0.224,0.269,0.433,0.532,0.482,159.0,0.453,gurobi
+devcat,M2-72,"LD-DPO (β .1, α .5)",754 union,72,fast,201,0.418,0.642,0.179,0.259,0.532,0.604,0.482,135.4,0.353,gurobi
