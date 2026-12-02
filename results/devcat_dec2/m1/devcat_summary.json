@@ -1,0 +1,511 @@
+{
+ "run": "runs/devcat/mc_m1",
+ "ref": null,
+ "groups": {
+  "ALL": {
+   "n": 201,
+   "stable@0": 0.333,
+   "types@0": {
+    "floating": 100,
+    "stable": 67,
+    "physics": 34
+   },
+   "stable@1e-06": 0.502,
+   "types@1e-06": {
+    "floating": 100,
+    "stable": 101
+   },
+   "fill": 0.573,
+   "fill_gt": 0.482,
+   "dense_rate": 0.433,
+   "box_rate": 0.438,
+   "box_rate_gt": 0.249,
+   "n_bricks_mean": 134.7,
+   "gt_n_mean": 130.0,
+   "n_ratio_median": 1.1,
+   "height_median": 18,
+   "gt_height_median": 11,
+   "stable_not_dense@0": 0.174,
+   "stable_not_dense@1e-06": 0.259
+  },
+  "basket": {
+   "n": 5,
+   "stable@0": 0.0,
+   "types@0": {
+    "floating": 5
+   },
+   "stable@1e-06": 0.0,
+   "types@1e-06": {
+    "floating": 5
+   },
+   "fill": 0.738,
+   "fill_gt": 0.376,
+   "dense_rate": 0.8,
+   "box_rate": 0.6,
+   "box_rate_gt": 0.0,
+   "n_bricks_mean": 246.6,
+   "gt_n_mean": 208,
+   "n_ratio_median": 1.84,
+   "height_median": 18,
+   "gt_height_median": 9,
+   "stable_not_dense@0": 0.0,
+   "stable_not_dense@1e-06": 0.0
+  },
+  "bed": {
+   "n": 12,
+   "stable@0": 0.417,
+   "types@0": {
+    "floating": 7,
+    "stable": 5
+   },
+   "stable@1e-06": 0.417,
+   "types@1e-06": {
+    "floating": 7,
+    "stable": 5
+   },
+   "fill": 0.463,
+   "fill_gt": 0.443,
+   "dense_rate": 0.25,
+   "box_rate": 0.167,
+   "box_rate_gt": 0.083,
+   "n_bricks_mean": 136.9,
+   "gt_n_mean": 133.6,
+   "n_ratio_median": 0.96,
+   "height_median": 18.0,
+   "gt_height_median": 12.0,
+   "stable_not_dense@0": 0.333,
+   "stable_not_dense@1e-06": 0.333
+  },
+  "bench": {
+   "n": 12,
+   "stable@0": 0.583,
+   "types@0": {
+    "floating": 5,
+    "stable": 7
+   },
+   "stable@1e-06": 0.583,
+   "types@1e-06": {
+    "floating": 5,
+    "stable": 7
+   },
+   "fill": 0.413,
+   "fill_gt": 0.423,
+   "dense_rate": 0.333,
+   "box_rate": 0.25,
+   "box_rate_gt": 0.083,
+   "n_bricks_mean": 108.2,
+   "gt_n_mean": 52.2,
+   "n_ratio_median": 2.0,
+   "height_median": 15.0,
+   "gt_height_median": 7.0,
+   "stable_not_dense@0": 0.333,
+   "stable_not_dense@1e-06": 0.333
+  },
+  "birdhouse": {
+   "n": 4,
+   "stable@0": 0.0,
+   "types@0": {
+    "physics": 1,
+    "floating": 3
+   },
+   "stable@1e-06": 0.25,
+   "types@1e-06": {
+    "stable": 1,
+    "floating": 3
+   },
+   "fill": 0.782,
+   "fill_gt": 0.321,
+   "dense_rate": 1.0,
+   "box_rate": 0.75,
+   "box_rate_gt": 0.0,
+   "n_bricks_mean": 131,
+   "gt_n_mean": 139,
+   "n_ratio_median": 1.12,
+   "height_median": 18.0,
+   "gt_height_median": 13.5,
+   "stable_not_dense@0": 0.0,
+   "stable_not_dense@1e-06": 0.0
+  },
+  "bookshelf": {
+   "n": 12,
+   "stable@0": 0.167,
+   "types@0": {
+    "physics": 9,
+    "floating": 1,
+    "stable": 2
+   },
+   "stable@1e-06": 0.917,
+   "types@1e-06": {
+    "stable": 11,
+    "floating": 1
+   },
+   "fill": 0.845,
+   "fill_gt": 0.663,
+   "dense_rate": 0.75,
+   "box_rate": 0.833,
+   "box_rate_gt": 0.833,
+   "n_bricks_mean": 130.8,
+   "gt_n_mean": 126.1,
+   "n_ratio_median": 0.95,
+   "height_median": 18.0,
+   "gt_height_median": 18.0,
+   "stable_not_dense@0": 0.083,
+   "stable_not_dense@1e-06": 0.25
+  },
+  "bottle": {
+   "n": 12,
+   "stable@0": 0.25,
+   "types@0": {
+    "floating": 9,
+    "stable": 3
+   },
+   "stable@1e-06": 0.25,
+   "types@1e-06": {
+    "floating": 9,
+    "stable": 3
+   },
+   "fill": 0.385,
+   "fill_gt": 0.476,
+   "dense_rate": 0.083,
+   "box_rate": 0.0,
+   "box_rate_gt": 0.0,
+   "n_bricks_mean": 146.9,
+   "gt_n_mean": 169.9,
+   "n_ratio_median": 0.79,
+   "height_median": 18.0,
+   "gt_height_median": 18.0,
+   "stable_not_dense@0": 0.167,
+   "stable_not_dense@1e-06": 0.167
+  },
+  "bowl": {
+   "n": 10,
+   "stable@0": 0.0,
+   "types@0": {
+    "floating": 10
+   },
+   "stable@1e-06": 0.0,
+   "types@1e-06": {
+    "floating": 10
+   },
+   "fill": 0.377,
+   "fill_gt": 0.314,
+   "dense_rate": 0.2,
+   "box_rate": 0.1,
+   "box_rate_gt": 0.0,
+   "n_bricks_mean": 264.3,
+   "gt_n_mean": 241.7,
+   "n_ratio_median": 1.32,
+   "height_median": 18.0,
+   "gt_height_median": 9.0,
+   "stable_not_dense@0": 0.0,
+   "stable_not_dense@1e-06": 0.0
+  },
+  "bus": {
+   "n": 12,
+   "stable@0": 0.417,
+   "types@0": {
+    "physics": 6,
+    "stable": 5,
+    "floating": 1
+   },
+   "stable@1e-06": 0.917,
+   "types@1e-06": {
+    "stable": 11,
+    "floating": 1
+   },
+   "fill": 0.7,
+   "fill_gt": 0.691,
+   "dense_rate": 0.333,
+   "box_rate": 0.75,
+   "box_rate_gt": 0.75,
+   "n_bricks_mean": 81.2,
+   "gt_n_mean": 71.6,
+   "n_ratio_median": 0.99,
+   "height_median": 8.0,
+   "gt_height_median": 6.0,
+   "stable_not_dense@0": 0.25,
+   "stable_not_dense@1e-06": 0.583
+  },
+  "camera": {
+   "n": 3,
+   "stable@0": 0.333,
+   "types@0": {
+    "floating": 2,
+    "stable": 1
+   },
+   "stable@1e-06": 0.333,
+   "types@1e-06": {
+    "floating": 2,
+    "stable": 1
+   },
+   "fill": 0.488,
+   "fill_gt": 0.299,
+   "dense_rate": 0.667,
+   "box_rate": 0.333,
+   "box_rate_gt": 0.0,
+   "n_bricks_mean": 103.7,
+   "gt_n_mean": 146,
+   "n_ratio_median": 0.68,
+   "height_median": 18,
+   "gt_height_median": 18,
+   "stable_not_dense@0": 0.0,
+   "stable_not_dense@1e-06": 0.0
+  },
+  "car": {
+   "n": 12,
+   "stable@0": 0.25,
+   "types@0": {
+    "floating": 8,
+    "physics": 1,
+    "stable": 3
+   },
+   "stable@1e-06": 0.333,
+   "types@1e-06": {
+    "floating": 8,
+    "stable": 4
+   },
+   "fill": 0.541,
+   "fill_gt": 0.568,
+   "dense_rate": 0.167,
+   "box_rate": 0.25,
+   "box_rate_gt": 0.5,
+   "n_bricks_mean": 147.7,
+   "gt_n_mean": 85.1,
+   "n_ratio_median": 1.91,
+   "height_median": 13.0,
+   "gt_height_median": 6.0,
+   "stable_not_dense@0": 0.25,
+   "stable_not_dense@1e-06": 0.25
+  },
+  "guitar": {
+   "n": 12,
+   "stable@0": 0.167,
+   "types@0": {
+    "floating": 10,
+    "stable": 2
+   },
+   "stable@1e-06": 0.167,
+   "types@1e-06": {
+    "floating": 10,
+    "stable": 2
+   },
+   "fill": 0.717,
+   "fill_gt": 0.429,
+   "dense_rate": 0.917,
+   "box_rate": 1.0,
+   "box_rate_gt": 0.083,
+   "n_bricks_mean": 18,
+   "gt_n_mean": 27.8,
+   "n_ratio_median": 0.71,
+   "height_median": 18.0,
+   "gt_height_median": 18.0,
+   "stable_not_dense@0": 0.0,
+   "stable_not_dense@1e-06": 0.0
+  },
+  "jar": {
+   "n": 12,
+   "stable@0": 0.417,
+   "types@0": {
+    "floating": 7,
+    "stable": 5
+   },
+   "stable@1e-06": 0.417,
+   "types@1e-06": {
+    "floating": 7,
+    "stable": 5
+   },
+   "fill": 0.401,
+   "fill_gt": 0.357,
+   "dense_rate": 0.333,
+   "box_rate": 0.0,
+   "box_rate_gt": 0.0,
+   "n_bricks_mean": 148.4,
+   "gt_n_mean": 230.3,
+   "n_ratio_median": 0.6,
+   "height_median": 18.0,
+   "gt_height_median": 18.0,
+   "stable_not_dense@0": 0.25,
+   "stable_not_dense@1e-06": 0.25
+  },
+  "mug": {
+   "n": 12,
+   "stable@0": 0.167,
+   "types@0": {
+    "floating": 10,
+    "stable": 2
+   },
+   "stable@1e-06": 0.167,
+   "types@1e-06": {
+    "floating": 10,
+    "stable": 2
+   },
+   "fill": 0.462,
+   "fill_gt": 0.327,
+   "dense_rate": 0.417,
+   "box_rate": 0.167,
+   "box_rate_gt": 0.0,
+   "n_bricks_mean": 250.3,
+   "gt_n_mean": 360.4,
+   "n_ratio_median": 0.66,
+   "height_median": 18.0,
+   "gt_height_median": 14.5,
+   "stable_not_dense@0": 0.083,
+   "stable_not_dense@1e-06": 0.083
+  },
+  "piano": {
+   "n": 12,
+   "stable@0": 0.417,
+   "types@0": {
+    "floating": 3,
+    "stable": 5,
+    "physics": 4
+   },
+   "stable@1e-06": 0.75,
+   "types@1e-06": {
+    "floating": 3,
+    "stable": 9
+   },
+   "fill": 0.818,
+   "fill_gt": 0.584,
+   "dense_rate": 0.75,
+   "box_rate": 1.0,
+   "box_rate_gt": 0.333,
+   "n_bricks_mean": 165.9,
+   "gt_n_mean": 108.2,
+   "n_ratio_median": 1.72,
+   "height_median": 18.0,
+   "gt_height_median": 9.0,
+   "stable_not_dense@0": 0.083,
+   "stable_not_dense@1e-06": 0.25
+  },
+  "pot": {
+   "n": 12,
+   "stable@0": 0.5,
+   "types@0": {
+    "stable": 6,
+    "floating": 5,
+    "physics": 1
+   },
+   "stable@1e-06": 0.583,
+   "types@1e-06": {
+    "stable": 7,
+    "floating": 5
+   },
+   "fill": 0.523,
+   "fill_gt": 0.414,
+   "dense_rate": 0.583,
+   "box_rate": 0.417,
+   "box_rate_gt": 0.167,
+   "n_bricks_mean": 129.7,
+   "gt_n_mean": 141.8,
+   "n_ratio_median": 1.16,
+   "height_median": 18.0,
+   "gt_height_median": 12.5,
+   "stable_not_dense@0": 0.167,
+   "stable_not_dense@1e-06": 0.167
+  },
+  "sofa": {
+   "n": 12,
+   "stable@0": 0.417,
+   "types@0": {
+    "floating": 6,
+    "stable": 5,
+    "physics": 1
+   },
+   "stable@1e-06": 0.5,
+   "types@1e-06": {
+    "floating": 6,
+    "stable": 6
+   },
+   "fill": 0.582,
+   "fill_gt": 0.495,
+   "dense_rate": 0.333,
+   "box_rate": 0.5,
+   "box_rate_gt": 0.167,
+   "n_bricks_mean": 170.5,
+   "gt_n_mean": 78.4,
+   "n_ratio_median": 1.79,
+   "height_median": 16.5,
+   "gt_height_median": 6.0,
+   "stable_not_dense@0": 0.25,
+   "stable_not_dense@1e-06": 0.25
+  },
+  "tower": {
+   "n": 11,
+   "stable@0": 0.727,
+   "types@0": {
+    "stable": 8,
+    "floating": 3
+   },
+   "stable@1e-06": 0.727,
+   "types@1e-06": {
+    "stable": 8,
+    "floating": 3
+   },
+   "fill": 0.594,
+   "fill_gt": 0.426,
+   "dense_rate": 0.455,
+   "box_rate": 0.455,
+   "box_rate_gt": 0.091,
+   "n_bricks_mean": 82.7,
+   "gt_n_mean": 149.4,
+   "n_ratio_median": 0.33,
+   "height_median": 18,
+   "gt_height_median": 18,
+   "stable_not_dense@0": 0.364,
+   "stable_not_dense@1e-06": 0.364
+  },
+  "train": {
+   "n": 12,
+   "stable@0": 0.25,
+   "types@0": {
+    "physics": 7,
+    "floating": 2,
+    "stable": 3
+   },
+   "stable@1e-06": 0.833,
+   "types@1e-06": {
+    "stable": 10,
+    "floating": 2
+   },
+   "fill": 0.67,
+   "fill_gt": 0.748,
+   "dense_rate": 0.083,
+   "box_rate": 0.667,
+   "box_rate_gt": 0.917,
+   "n_bricks_mean": 71.3,
+   "gt_n_mean": 30.4,
+   "n_ratio_median": 2.6,
+   "height_median": 8.0,
+   "gt_height_median": 4.0,
+   "stable_not_dense@0": 0.25,
+   "stable_not_dense@1e-06": 0.75
+  },
+  "vessel": {
+   "n": 12,
+   "stable@0": 0.417,
+   "types@0": {
+    "stable": 5,
+    "physics": 4,
+    "floating": 3
+   },
+   "stable@1e-06": 0.75,
+   "types@1e-06": {
+    "stable": 9,
+    "floating": 3
+   },
+   "fill": 0.538,
+   "fill_gt": 0.457,
+   "dense_rate": 0.5,
+   "box_rate": 0.25,
+   "box_rate_gt": 0.167,
+   "n_bricks_mean": 82.7,
+   "gt_n_mean": 53.2,
+   "n_ratio_median": 1.86,
+   "height_median": 11.0,
+   "gt_height_median": 5.0,
+   "stable_not_dense@0": 0.083,
+   "stable_not_dense@1e-06": 0.333
+  }
+ }
+}

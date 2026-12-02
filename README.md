@@ -2,7 +2,7 @@
 
 Scaffold created 2026-11-20 for the midway report. Owner: Ivan (sampling, solver labels, pairs, RFT/DPO; RQ2–3).
 
-**Progress update & storyline:** [TEAM_UPDATE.md](TEAM_UPDATE.md) (Dec 1, 2026)
+**Progress update & storyline:** [TEAM_UPDATE.md](TEAM_UPDATE.md) (Dec 1, 2026) · **Dec 2 multi-category update:** [UPDATE_DEC2_MULTICAT.md](UPDATE_DEC2_MULTICAT.md)
 
 ## Layout
 ```

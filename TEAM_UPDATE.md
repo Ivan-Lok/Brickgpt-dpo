@@ -30,6 +30,7 @@ Prefix-DPO (DPO on BrickGPT's own rollback prefixes) is our working method: Stab
 - **Pair audit (answers the TA's length question):** in our 284 prefix pairs, chosen continuations average 57 bricks vs 71 for rejected; length alone predicts the label ~60% of the time.
 - **Closed tonight:** GT-replay arms (mixing ground-truth builds into training) all lose to ep2 on dev2 (.238–.338 vs .354).
 - **Two shortcuts:** DPO arms densify but keep shape diversity; RFT-nd keeps density normal but memorizes one chair (17 distinct chair shapes vs 30–40 for DPO arms). See §3 item 7.
+- **New (Dec 2), multi-category:** M1 (470 multi-category pairs) and M2 (+284 chair/table) at 4 epochs do **not** beat LD-72 on devcat (201 prompts, 19 new categories): Stable@1 M1 .333/.502, M2 .368/.547 vs LD-72 .398/.612 (M1 p=.013 worse at 1e-6; M2 n.s.). Causes: over-dose/likelihood displacement, 1x1-brick shortcut, empty-prefix pairs. LD-72 transfers zero-shot (SFT .269 → .612). Full write-up, eval outputs and renders: [UPDATE_DEC2_MULTICAT.md](UPDATE_DEC2_MULTICAT.md).
 - **Must cite** F25 10-423 "BrickDPO" (near-identical rollback→DPO on cars).
 
 **Presenting?** Start with [§8](#8-talk-track-discoveries-qa-context): glossary, 8 key discoveries with suggested wording, a 9-minute talk split, Q&A answers, rubric checklist.

@@ -21,3 +21,4 @@ __pycache__/
 
 # poster kit figures (TEAM_UPDATE.md)
 !docs/img/*.jpg
+!docs/img/devcat/*.jpg
