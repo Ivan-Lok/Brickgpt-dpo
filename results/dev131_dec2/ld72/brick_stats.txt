@@ -1,0 +1,9 @@
+dev131_ep2 all n 131 mean_n_bricks 105.9 median 86 mean_area 5.36 1x1 0.108 2x2 0.192
+dev131_ep2 chairs n 51 mean_n_bricks 87.8 median 80 mean_area 4.93 1x1 0.113 2x2 0.180
+dev131_ep2 tables n 80 mean_n_bricks 117.5 median 96 mean_area 5.57 1x1 0.106 2x2 0.197
+dev131_ep4 all n 131 mean_n_bricks 126.8 median 85 mean_area 6.11 1x1 0.084 2x2 0.198
+dev131_ep4 chairs n 51 mean_n_bricks 94.4 median 77 mean_area 5.21 1x1 0.093 2x2 0.223
+dev131_ep4 tables n 80 mean_n_bricks 147.5 median 118 mean_area 6.47 1x1 0.080 2x2 0.189
+dev131_ld_prefix_72 all n 131 mean_n_bricks 110.0 median 75 mean_area 6.70 1x1 0.041 2x2 0.255
+dev131_ld_prefix_72 chairs n 51 mean_n_bricks 83.1 median 74 mean_area 5.41 1x1 0.043 2x2 0.302
+dev131_ld_prefix_72 tables n 80 mean_n_bricks 127.2 median 118 mean_area 7.23 1x1 0.040 2x2 0.235

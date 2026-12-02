@@ -2,6 +2,8 @@
 
 Updated Dec 2, 2026, ~2:45 PM ET · Ivan · Companion to [TEAM_UPDATE.md](TEAM_UPDATE.md)
 
+**Poster kit (Dec 2 evening): [POSTER_KIT_DEC2.md](POSTER_KIT_DEC2.md)**
+
 **Bottom line:** LD-72 (trained only on 284 chair/table pairs) transfers zero-shot to 19 new categories: Stable@1 at tol 1e-6 goes **.269 (SFT) → .612**. Multi-category pairs at the same dose (**M2-72**, 72 steps) tie or slightly beat it (.639 vs .613 on 194 prompts, connectivity proxy). The full 4-epoch runs (M1, M2) lose, and the cause is **dose** (too many DPO steps → likelihood displacement), plus a "big brick" shortcut and 5 empty-prefix pairs that taught M1 to build in mid-air. Success examples: §4a.
 
 Eval set = **devcat**: 201 prompts, 19 categories never used in training (basket, bed, bench, birdhouse, bookshelf, bottle, bowl, bus, camera, car, guitar, jar, mug, piano, pot, sofa, tower, train, vessel). Single seed, fast sampler, rollback OFF, one sample per prompt. devcat was used to pick categories, so it is a DEV set; final numbers come from the sealed fresh test (Thu), which is **not** in this repo.
