@@ -1,0 +1,5603 @@
+[
+ {
+  "object_id": "c435de7be7f5bcba65ba78ad9601cf1b",
+  "category": "03001627",
+  "caption": "Angular chair with blocky backrest, flat square seat, supported by rectangular legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest angular/blocky rather than curved?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the seat flat and square in outline?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q6",
+    "q": "Are the legs rectangular in cross-section?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest angular/blocky rather than curved?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the seat flat and square in outline?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"shape\",\"parent\":\"Q6\",\"q\":\"Are the legs rectangular in cross-section?\"}]"
+ },
+ {
+  "object_id": "126347c2c4404eba96a3517f50eeb9f4",
+  "category": "04379243",
+  "caption": "Rectangular table featuring a flat top and four robust legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"}]"
+ },
+ {
+  "object_id": "9cf9313fcb038801815b2b467e8e2eac",
+  "category": "04379243",
+  "caption": "A simple square platform supported by four legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"}]"
+ },
+ {
+  "object_id": "9e6d6817c0a0a022fdb7f86985d6e5ad",
+  "category": "04379243",
+  "caption": "A rectangular table with a top divided into two corrugated sections. Each section comprises parallel ridges running lengthwise. The table stands on four uniform legs, positioned at each corner, providing even support for the structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the tabletop divided into two sections?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Does each tabletop section have parallel ridges running lengthwise?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "count",
+    "parent": "Q5",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the tabletop divided into two sections?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Does each tabletop section have parallel ridges running lengthwise?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q6\",\"type\":\"count\",\"parent\":\"Q5\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"}]"
+ },
+ {
+  "object_id": "13c680c1fd4d1ab4bdaed8eb424ecfdb",
+  "category": "04379243",
+  "caption": "Simple table with flat top and supporting sides.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the top supported by side panels rather than separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the supporting sides located at the ends of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the top supported by side panels rather than separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the supporting sides located at the ends of the tabletop?\"}]"
+ },
+ {
+  "object_id": "5067a76bac4fd7892665f68ebc337f05",
+  "category": "03001627",
+  "caption": "This chair has a squared design, with the backrest slightly taller than the armrests. The seat is enclosed by straight sides, uniformly aligned with the back, forming a cohesive box shape ideal for a neat and uniform appearance.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have armrests?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest slightly taller than the armrests?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Is the seat enclosed by straight sides?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the backrest uniformly aligned with the seat sides to form a box shape?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have armrests?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest slightly taller than the armrests?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Is the seat enclosed by straight sides?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the backrest uniformly aligned with the seat sides to form a box shape?\"}]"
+ },
+ {
+  "object_id": "765d6e5ebce3fe25aa11adad6b2a69c",
+  "category": "04379243",
+  "caption": "Rectangular table with a broad, flat top. Its base features two intersecting rectangular beams forming a cross.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a broad, flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a base made of beams rather than separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the base consist of two beams?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Are the two beams rectangular?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Do the two beams intersect to form a cross?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a broad, flat top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a base made of beams rather than separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the base consist of two beams?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Are the two beams rectangular?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Do the two beams intersect to form a cross?\"}]"
+ },
+ {
+  "object_id": "b7eecafd15147c01fabd49ee8315e8b9",
+  "category": "04379243",
+  "caption": "An L-shaped table with distinct angles and edges.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop L-shaped in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the tabletop have distinct straight edges forming angles?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop L-shaped in outline?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the tabletop have distinct straight edges forming angles?\"}]"
+ },
+ {
+  "object_id": "60790035c8126a677645b4fdaedbc34",
+  "category": "03001627",
+  "caption": "Compact chair with a tall backrest and serrated seat.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Does the seat have a serrated edge?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Does the seat have a serrated edge?\"}]"
+ },
+ {
+  "object_id": "6a254cc3d81881c91a3b39b07e4b3d0f",
+  "category": "03001627",
+  "caption": "Rectangular chair with vertically stacked backrest segments, a flat seat extending outward, and square legs, each leg positioned precisely at the seat\u2019s corners for balanced support.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the chair rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the backrest made of vertically stacked segments?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a flat seat?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   },
+   {
+    "id": "Q8",
+    "type": "relation",
+    "parent": "Q6",
+    "q": "Is each leg positioned at a corner of the seat?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the chair rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the backrest made of vertically stacked segments?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a flat seat?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"count\",\"parent\":\"Q6\",\"q\":\"Does the chair have four legs?\"},\n {\"id\":\"Q8\",\"type\":\"relation\",\"parent\":\"Q6\",\"q\":\"Is each leg positioned at a corner of the seat?\"}]"
+ },
+ {
+  "object_id": "4f4b6167ef11ae4e8f8c11a24c52ebb",
+  "category": "03001627",
+  "caption": "A cubic chair featuring thick rectangular armrests and a recessed square seat. ",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the chair cubic in overall form?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have armrests?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Are the armrests rectangular?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Is the seat square in outline?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Is the seat recessed below the surrounding frame?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the chair cubic in overall form?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have armrests?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Are the armrests rectangular?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Is the seat square in outline?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Is the seat recessed below the surrounding frame?\"}]"
+ },
+ {
+  "object_id": "1a521b256704b08fb6068c62e84866a1",
+  "category": "04379243",
+  "caption": "Contemporary table featuring a minimalist geometric design with bold shapes.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the table have a geometric design made of bold, angular shapes?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a visible tabletop?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a visible base or support structure?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the table have a geometric design made of bold, angular shapes?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a visible tabletop?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a visible base or support structure?\"}]"
+ },
+ {
+  "object_id": "c12ab3b5a8d40626c6027d1f057f82f5",
+  "category": "04379243",
+  "caption": "Circular tabletop with a subtly layered surface. The table is supported by a series of equidistant legs, creating a stable base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop circular?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the tabletop have a layered surface (more than one stacked layer)?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs spaced equidistantly around the table?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop circular?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the tabletop have a layered surface (more than one stacked layer)?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs spaced equidistantly around the table?\"}]"
+ },
+ {
+  "object_id": "2bc58f346be3570ed739a99f2688300e",
+  "category": "04379243",
+  "caption": "Rectangular tabletop supported by four corner legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"}]"
+ },
+ {
+  "object_id": "7a2f94d95992b5716521d4b69744cc6d",
+  "category": "04379243",
+  "caption": "A square table with a flat surface supported by four legs, interconnected at the base in an X pattern.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q3",
+    "q": "Are the legs interconnected near the base?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Do the interconnections form an X pattern?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q3\",\"q\":\"Are the legs interconnected near the base?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Do the interconnections form an X pattern?\"}]"
+ },
+ {
+  "object_id": "db64db160fd13a514e1a714ee619465a",
+  "category": "04379243",
+  "caption": "A compact table with layered, staggered surfaces and sturdy legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have more than one surface layer?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Are the layered surfaces staggered relative to one another?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have more than one surface layer?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Are the layered surfaces staggered relative to one another?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"}]"
+ },
+ {
+  "object_id": "161be2d2421c18154e61d5e9018b6ba9",
+  "category": "04379243",
+  "caption": "Rectangular tabletop on a layered, offset pedestal structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the top supported by a central pedestal rather than separate corner legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the pedestal made of stacked layers of different sizes?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the pedestal offset from the centre of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the top supported by a central pedestal rather than separate corner legs?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the pedestal made of stacked layers of different sizes?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the pedestal offset from the centre of the tabletop?\"}]"
+ },
+ {
+  "object_id": "2c6815654a9d4c2aa3f600c356573d21",
+  "category": "03001627",
+  "caption": "Abstract chair with layered contours and geometric design.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the chair have a geometric, angular overall form?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are there multiple stacked or stepped layers visible in the chair's contours?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n  {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n  {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n  {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the chair have a geometric, angular overall form?\"},\n  {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are there multiple stacked or stepped layers visible in the chair's contours?\"}\n]"
+ },
+ {
+  "object_id": "be745a383ceccfe453fa79783efbc3bf",
+  "category": "03001627",
+  "caption": "Chair with a tall backrest and square seat supported by solid legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat square in outline?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Are the legs solid blocks rather than thin sticks?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat square in outline?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Are the legs solid blocks rather than thin sticks?\"}]"
+ },
+ {
+  "object_id": "ef5eb51bbb7141c119fb4103277a6b93",
+  "category": "03001627",
+  "caption": "The chair features a vertically layered, three-section backrest rising from a squared seat. It rests on four evenly positioned legs, giving it stability. The backrest segments are equal in height, gradually stepping up from the seat\u2019s level, creating a cohesive geometric form.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the backrest divided into three distinct sections stacked vertically?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Are the three backrest sections equal in height?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat squared in outline?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the backrest divided into three distinct sections stacked vertically?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Are the three backrest sections equal in height?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat squared in outline?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"count\",\"parent\":\"Q6\",\"q\":\"Does the chair have four legs?\"}]"
+ },
+ {
+  "object_id": "61fafe333f8c79c78716341f2dff4249",
+  "category": "04379243",
+  "caption": "A table featuring a square surface and four evenly spaced legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs evenly spaced around the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs evenly spaced around the tabletop?\"}]"
+ },
+ {
+  "object_id": "660deb63defcf872e76bc197b3a3ffc0",
+  "category": "04379243",
+  "caption": "This round table has a circular flat top supported by three vertical pillars that are positioned evenly underneath.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop round?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the top supported by vertical pillars rather than separate corner legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have three pillars?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the pillars positioned evenly underneath the top?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop round?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the top supported by vertical pillars rather than separate corner legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have three pillars?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the pillars positioned evenly underneath the top?\"}]"
+ },
+ {
+  "object_id": "249de04d8d7e4061cb9cf5f7d536cddb",
+  "category": "04379243",
+  "caption": "Minimalist cubic table with integrated shelving.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the table cubic in overall form?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have integrated shelving?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the shelving located beneath the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the table cubic in overall form?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have integrated shelving?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the shelving located beneath the tabletop?\"}]"
+ },
+ {
+  "object_id": "b97cbaff986d5db4490ad276cd2af3a4",
+  "category": "04379243",
+  "caption": "Table with a rectangular top, storage on one side, and central support.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a storage section on one side?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the tabletop supported by a central support rather than separate corner legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a storage section on one side?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the tabletop supported by a central support rather than separate corner legs?\"}]"
+ },
+ {
+  "object_id": "6af7f1e6035abb9570c2e04669f9304e",
+  "category": "04379243",
+  "caption": "A square table with a top divided into four equal sections, each slightly raised. It stands on straight legs at each corner, giving it a balanced and stable appearance.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the tabletop divided into four sections?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the four sections equal in size?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is each section slightly raised above the surrounding surface?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q6",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the tabletop divided into four sections?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the four sections equal in size?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is each section slightly raised above the surrounding surface?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q6\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"}]"
+ },
+ {
+  "object_id": "6dc0048e4326feaaa6c03a53cf0a14c9",
+  "category": "04379243",
+  "caption": "Circular tabletop supported by a complex vertical column.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop circular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the tabletop supported by a central vertical column rather than separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Does the column have multiple distinct stacked sections or levels?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop circular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the tabletop supported by a central vertical column rather than separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Does the column have multiple distinct stacked sections or levels?\"}]"
+ },
+ {
+  "object_id": "a72b18ca7d4aec7e67cfebe3c2e9790f",
+  "category": "04379243",
+  "caption": "Square table with intricate, segmented legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs made of multiple stacked segments rather than a single smooth piece?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs made of multiple stacked segments rather than a single smooth piece?\"}]"
+ },
+ {
+  "object_id": "11520534ea9a889c7d36177f6cb74069",
+  "category": "04379243",
+  "caption": "Rectangular table top resting on four sturdy, straight legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs straight (not angled or curved)?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the tabletop rest directly on top of the legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs straight (not angled or curved)?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the tabletop rest directly on top of the legs?\"}]"
+ },
+ {
+  "object_id": "e75ddddd62dac8a119fb4103277a6b93",
+  "category": "04379243",
+  "caption": "Square table with short, sturdy legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Are the legs short relative to the tabletop size?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Are the legs short relative to the tabletop size?\"}]"
+ },
+ {
+  "object_id": "7aeafb18b724738b9d57383d20e2e6b7",
+  "category": "04379243",
+  "caption": "A four-legged table with a multi-tiered top and reinforced legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q3",
+    "type": "count",
+    "parent": "Q2",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a tabletop?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Is the tabletop made of multiple stacked tiers?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q2",
+    "q": "Do the legs have additional reinforcing elements attached to them?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q3\",\"type\":\"count\",\"parent\":\"Q2\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a tabletop?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Is the tabletop made of multiple stacked tiers?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q2\",\"q\":\"Do the legs have additional reinforcing elements attached to them?\"}]"
+ },
+ {
+  "object_id": "cc445d016f3a487d84cc5b3c1e5e75d5",
+  "category": "04379243",
+  "caption": "Elliptical surface with uniformly spaced protrusions, supported by structured sections underneath.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop elliptical in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the tabletop have protrusions on its surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the protrusions uniformly spaced across the surface?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the tabletop supported by structured sections underneath?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop elliptical in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the tabletop have protrusions on its surface?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the protrusions uniformly spaced across the surface?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the tabletop supported by structured sections underneath?\"}]"
+ },
+ {
+  "object_id": "93dc91115a9002e1663fcfd6703c85f3",
+  "category": "03001627",
+  "caption": "Chair with a tall backrest, square seat, and four straight legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat square in outline?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "count",
+    "parent": "Q5",
+    "q": "Does the chair have four legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Are the legs straight?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat square in outline?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q6\",\"type\":\"count\",\"parent\":\"Q5\",\"q\":\"Does the chair have four legs?\"},\n {\"id\":\"Q7\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Are the legs straight?\"}]"
+ },
+ {
+  "object_id": "78952b099c650a85d42ec7e303174a87",
+  "category": "03001627",
+  "caption": "An artistic chair with a prominent backrest and symmetrical legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest prominent (large relative to the seat)?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs arranged symmetrically?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest prominent (large relative to the seat)?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs arranged symmetrically?\"}]"
+ },
+ {
+  "object_id": "fbd890f1f0280b884b47ef9f38e7ab27",
+  "category": "03001627",
+  "caption": "Simple chair with straight backrest and flat seat.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight (vertical, not curved)?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the seat flat (horizontal, not sloped)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight (vertical, not curved)?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the seat flat (horizontal, not sloped)?\"}]"
+ },
+ {
+  "object_id": "d92354e060c98854b0ffd7a60ee2298f",
+  "category": "04379243",
+  "caption": "Rectangular table with a flat top surface and four legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"}]"
+ },
+ {
+  "object_id": "5fc3b7d677788b486cd47753062bdba4",
+  "category": "03001627",
+  "caption": "Chair featuring a tall backrest and straight-edged seat surface.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat surface?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Does the seat surface have straight edges?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat surface?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Does the seat surface have straight edges?\"}]"
+ },
+ {
+  "object_id": "a68f06157d6ba8d4f51f77a6d7299806",
+  "category": "04379243",
+  "caption": "A table featuring a rectangular top supported by four slender legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Are the legs slender (thin relative to the tabletop)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Are the legs slender (thin relative to the tabletop)?\"}]"
+ },
+ {
+  "object_id": "69e35c579a68fe146045fdc35419ee6c",
+  "category": "03001627",
+  "caption": "Curved chair with a spiral shape.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the chair have a curved overall form?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the chair have a spiral shape?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the chair have a curved overall form?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the chair have a spiral shape?\"}]"
+ },
+ {
+  "object_id": "e0df9f745fe38b389bac1502ed0eb150",
+  "category": "03001627",
+  "caption": "Chair with an upright backrest, wide seat, supported by evenly spaced legs, and narrow square arm supports flanking the seat.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest upright (roughly vertical) rather than reclined?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the seat wide relative to the chair's overall width?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Are the legs evenly spaced around the seat?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have narrow square arm supports flanking the seat?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest upright (roughly vertical) rather than reclined?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the seat wide relative to the chair's overall width?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Are the legs evenly spaced around the seat?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have narrow square arm supports flanking the seat?\"}]"
+ },
+ {
+  "object_id": "9a864d5de972a8c7cb686b8b855fed61",
+  "category": "03001627",
+  "caption": "Chair with tall backrest and rectangular seat.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat rectangular in outline?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat rectangular in outline?\"}]"
+ },
+ {
+  "object_id": "f444df40dadd83e22cedd65b2f6d1fdf",
+  "category": "03001627",
+  "caption": "The chair has a high, segmented backrest and narrow, straight legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest high relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest segmented into distinct sections?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Are the legs narrow and straight?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest high relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest segmented into distinct sections?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Are the legs narrow and straight?\"}]"
+ },
+ {
+  "object_id": "392093300321b9e1eca22c501ad0a77a",
+  "category": "04379243",
+  "caption": "The table consists of a rectangular top slightly extending over four square legs, with each leg positioned at the corners, contributing to a balanced and stable appearance.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Are the legs square in cross-section?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is each leg positioned at a corner of the tabletop?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the tabletop extend slightly beyond the legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Are the legs square in cross-section?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is each leg positioned at a corner of the tabletop?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the tabletop extend slightly beyond the legs?\"}]"
+ },
+ {
+  "object_id": "330d08738230faf0bc78bb6f3ca89e4c",
+  "category": "03001627",
+  "caption": "Connected chairs with distinct vertical back supports and separated seat bases.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a set of connected chairs?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does each chair have a vertical back support?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does each chair have a separate seat base?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the chairs joined together as a single connected unit?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q1",
+    "q": "Are there multiple chairs in the connected unit?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a set of connected chairs?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does each chair have a vertical back support?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does each chair have a separate seat base?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the chairs joined together as a single connected unit?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q1\",\"q\":\"Are there multiple chairs in the connected unit?\"}]"
+ },
+ {
+  "object_id": "e18b448f7e5f6ecc1baf720a45fc5c38",
+  "category": "04379243",
+  "caption": "Minimalist square table, open on two sides, with a rectangular top supported by uniform pillars.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the top supported by pillars rather than a solid base?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the space under the tabletop open on two sides?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the pillars uniform in size and shape?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the top supported by pillars rather than a solid base?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the space under the tabletop open on two sides?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the pillars uniform in size and shape?\"}]"
+ },
+ {
+  "object_id": "11c8f43ef796e23941e621b1a4bf507f",
+  "category": "03001627",
+  "caption": "The chair has a pronounced backrest with parallel horizontal layers, a flat seat with square edges, and robust angled legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Does the backrest have parallel horizontal layers?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Does the seat have square edges?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q6",
+    "q": "Are the legs angled rather than vertical?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\": \"Q1\", \"type\": \"object\", \"parent\": null, \"q\": \"Is this a chair?\"},\n  {\"id\": \"Q2\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a backrest?\"},\n  {\"id\": \"Q3\", \"type\": \"relation\", \"parent\": \"Q2\", \"q\": \"Does the backrest have parallel horizontal layers?\"},\n  {\"id\": \"Q4\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a seat?\"},\n  {\"id\": \"Q5\", \"type\": \"shape\", \"parent\": \"Q4\", \"q\": \"Does the seat have square edges?\"},\n  {\"id\": \"Q6\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair stand on separate legs?\"},\n  {\"id\": \"Q7\", \"type\": \"relation\", \"parent\": \"Q6\", \"q\": \"Are the legs angled rather than vertical?\"}\n]"
+ },
+ {
+  "object_id": "93d61cd5da999d774b3c42e318f3affc",
+  "category": "04379243",
+  "caption": "A rectangular table with a flat surface, supported by four legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"}]"
+ },
+ {
+  "object_id": "c48014610839bde3b8e687cbf40e9e47",
+  "category": "03001627",
+  "caption": "Chair features a backrest with a series of vertically stacked segments forming a gentle curve, transitioning into a flat, rectangular seating area. Four evenly spaced, solid rectangular legs extend downward, providing substantial support.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest formed from a series of vertically stacked segments?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Does the backrest form a gentle curve?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seating area flat and rectangular?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest formed from a series of vertically stacked segments?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Does the backrest form a gentle curve?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seating area flat and rectangular?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"count\",\"parent\":\"Q6\",\"q\":\"Does the chair have four legs?\"}]"
+ },
+ {
+  "object_id": "96d9944f46bd330979414e04132a8bef",
+  "category": "03001627",
+  "caption": "A chair with four equal-length legs supporting a square seat. The vertical backrest is aligned with the rear leg pair, while parallel armrests extend at right angles from the backrest.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the seat square in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the chair have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have armrests?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the seat square in outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the chair have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have armrests?\"}]"
+ },
+ {
+  "object_id": "6acf2b080e171859412dfc90452742c7",
+  "category": "04379243",
+  "caption": "A small rectangular tabletop sits above four straight, symmetrically positioned legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the tabletop small relative to the overall height?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Are the legs straight?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs positioned symmetrically?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the tabletop small relative to the overall height?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Are the legs straight?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs positioned symmetrically?\"}]"
+ },
+ {
+  "object_id": "bee929929700e99fad8a0ee9b106700e",
+  "category": "03001627",
+  "caption": "A chair with a straight, high backrest and rectangular seat, resting on four evenly spaced legs. The backrest has two notches on top, and the legs are directly aligned with the edges of the seat, forming a stable rectangular base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest high relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat rectangular?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "count",
+    "parent": "Q5",
+    "q": "Does the chair have four legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Are the legs aligned with the edges of the seat?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n  {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n  {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest high relative to the seat?\"},\n  {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat rectangular?\"},\n  {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n  {\"id\":\"Q6\",\"type\":\"count\",\"parent\":\"Q5\",\"q\":\"Does the chair have four legs?\"},\n  {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Are the legs aligned with the edges of the seat?\"}\n]"
+ },
+ {
+  "object_id": "cd224ca2a8aa04b11362d127df6d94eb",
+  "category": "04379243",
+  "caption": "Circular surface elevated by four equally spaced, angled legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop circular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs equally spaced around the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Are the legs angled rather than vertical?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop circular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs equally spaced around the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Are the legs angled rather than vertical?\"}]"
+ },
+ {
+  "object_id": "46c7367eede2d9c5ca2ed12df13a916a",
+  "category": "03001627",
+  "caption": "A chair with an elevated backrest in a rectangular form.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest elevated above the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest rectangular in outline?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest elevated above the seat?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest rectangular in outline?\"}]"
+ },
+ {
+  "object_id": "6fd5741bbf559e0ff51f77a6d7299806",
+  "category": "04379243",
+  "caption": "Square table featuring four robust legs attached at the corners, providing elevation. The tabletop is flat and slightly thicker than the legs, ensuring a consistent structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs attached at the corners of the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the tabletop flat?"
+   },
+   {
+    "id": "Q7",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the tabletop slightly thicker than the legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs attached at the corners of the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the tabletop flat?\"},\n {\"id\":\"Q7\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the tabletop slightly thicker than the legs?\"}]"
+ },
+ {
+  "object_id": "d4b5f8edc72b4676f4175ee3a177350a",
+  "category": "03001627",
+  "caption": "Chair with a tall backrest, each leg extending directly downward. The seat is flat and slightly raised from the ground.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Does each leg extend directly downward from the seat?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the seat flat?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the seat raised above the ground?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Does each leg extend directly downward from the seat?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the seat flat?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the seat raised above the ground?\"}]"
+ },
+ {
+  "object_id": "78393a855f214f387fdfb54d66251309",
+  "category": "03001627",
+  "caption": "Compact chair featuring a straight backrest and square seat.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight (not curved)?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat square in outline?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight (not curved)?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat square in outline?\"}]"
+ },
+ {
+  "object_id": "9e84d2ed1fc4a0efc772d43f7a27a1e",
+  "category": "04379243",
+  "caption": "Rectangular table featuring a hollow center with open sides and ends.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a hollow center opening in the top?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the sides of the table open (no solid panels enclosing the space underneath)?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the ends of the table open (no solid panels enclosing the space underneath)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a hollow center opening in the top?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the sides of the table open (no solid panels enclosing the space underneath)?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the ends of the table open (no solid panels enclosing the space underneath)?\"}]"
+ },
+ {
+  "object_id": "34ca15546a48e34798d5fc0473d00a1c",
+  "category": "04379243",
+  "caption": "Square table with a flat horizontal top and four vertical legs at each corner, each leg equidistantly placed.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat horizontal top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate vertical legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs equidistantly placed from one another?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat horizontal top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate vertical legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs equidistantly placed from one another?\"}]"
+ },
+ {
+  "object_id": "597b0d10535c25d538f21a3304cc4bdc",
+  "category": "04379243",
+  "caption": "A square table featuring a flat top surface supported by a robust central column. This column extends downwards into a wide, flat base that ensures balanced support, creating a strong geometric presence.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the top supported by a central column rather than separate corner legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q4",
+    "q": "Does the central column extend downwards into a base?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Is the base wide and flat?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the top supported by a central column rather than separate corner legs?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q4\",\"q\":\"Does the central column extend downwards into a base?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Is the base wide and flat?\"}]"
+ },
+ {
+  "object_id": "637b36b2e5db7f513f7e27638e63d848",
+  "category": "03001627",
+  "caption": "Boxy chair with a high backrest connected to a flat seat and rectangular arms extending from the seat base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest high relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a flat seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have armrests?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Are the armrests rectangular?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Do the armrests extend from the seat base?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\": \"Q1\", \"type\": \"object\", \"parent\": null, \"q\": \"Is this a chair?\"},\n  {\"id\": \"Q2\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a backrest?\"},\n  {\"id\": \"Q3\", \"type\": \"size\", \"parent\": \"Q2\", \"q\": \"Is the backrest high relative to the seat?\"},\n  {\"id\": \"Q4\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a flat seat?\"},\n  {\"id\": \"Q5\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have armrests?\"},\n  {\"id\": \"Q6\", \"type\": \"shape\", \"parent\": \"Q5\", \"q\": \"Are the armrests rectangular?\"},\n  {\"id\": \"Q7\", \"type\": \"relation\", \"parent\": \"Q5\", \"q\": \"Do the armrests extend from the seat base?\"}\n]"
+ },
+ {
+  "object_id": "87ebd707ca90700d8b424343280aeccb",
+  "category": "04379243",
+  "caption": "The table features a square top and robust, evenly spaced legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs evenly spaced around the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs evenly spaced around the tabletop?\"}]"
+ },
+ {
+  "object_id": "2952ec189e993eeb17e114a7b3c6fb1",
+  "category": "03001627",
+  "caption": "This chair showcases a vertical slatted backrest about double the height of its seat, which is horizontally aligned and supported by four square, evenly positioned legs. Armrests extend forward, matching the seat's plane, adding to the chair's balanced structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q2",
+    "q": "Is the backrest made of vertical slats?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest about double the height of the seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have armrests?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Do the armrests extend forward at the same level as the seat?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q8",
+    "type": "count",
+    "parent": "Q7",
+    "q": "Does the chair have four legs?"
+   },
+   {
+    "id": "Q9",
+    "type": "shape",
+    "parent": "Q7",
+    "q": "Are the legs square in cross-section?"
+   },
+   {
+    "id": "Q10",
+    "type": "relation",
+    "parent": "Q7",
+    "q": "Are the legs evenly positioned at the corners?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q2\",\"q\":\"Is the backrest made of vertical slats?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest about double the height of the seat?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have armrests?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Do the armrests extend forward at the same level as the seat?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q8\",\"type\":\"count\",\"parent\":\"Q7\",\"q\":\"Does the chair have four legs?\"},\n {\"id\":\"Q9\",\"type\":\"shape\",\"parent\":\"Q7\",\"q\":\"Are the legs square in cross-section?\"},\n {\"id\":\"Q10\",\"type\":\"relation\",\"parent\":\"Q7\",\"q\":\"Are the legs evenly positioned at the corners?\"}]"
+ },
+ {
+  "object_id": "2936cfb442eeb0a32a673c8b84dfc32",
+  "category": "03001627",
+  "caption": "Simple chair with a tall back and straight legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Are the legs straight (vertical, not angled or curved)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\": \"Q1\", \"type\": \"object\", \"parent\": null, \"q\": \"Is this a chair?\"},\n  {\"id\": \"Q2\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a backrest?\"},\n  {\"id\": \"Q3\", \"type\": \"size\", \"parent\": \"Q2\", \"q\": \"Is the backrest tall relative to the seat?\"},\n  {\"id\": \"Q4\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair stand on separate legs?\"},\n  {\"id\": \"Q5\", \"type\": \"shape\", \"parent\": \"Q4\", \"q\": \"Are the legs straight (vertical, not angled or curved)?\"}\n]"
+ },
+ {
+  "object_id": "35c2de57ee36f652492d9da2668ec34c",
+  "category": "03001627",
+  "caption": "Chair with angular backrest and segmented base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest angular rather than rounded?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a base?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Is the base made of multiple distinct segments?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest angular rather than rounded?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a base?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Is the base made of multiple distinct segments?\"}]"
+ },
+ {
+  "object_id": "c8276ccc8fc631104a7dc8b5b1635d46",
+  "category": "04379243",
+  "caption": "A rectangular table with a flat surface. The table includes four vertical legs positioned at each corner, achieving a balanced and cohesive appearance.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate vertical legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate vertical legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"}]"
+ },
+ {
+  "object_id": "627f4b1f48b6190b9341eeec703c4d4f",
+  "category": "04379243",
+  "caption": "Rectangular table top, supported by four evenly spaced, vertical legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs vertical?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs evenly spaced?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs vertical?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs evenly spaced?\"}]"
+ },
+ {
+  "object_id": "39f0da2d45ad3b6deb82e56bb4ec31e1",
+  "category": "04379243",
+  "caption": "Rectangular table with four legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"}]"
+ },
+ {
+  "object_id": "311c07b96ce39f82c70d3fe6f2ca143f",
+  "category": "03001627",
+  "caption": "This seat has a solid, elevated square base with high armrests and a low-profile back.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a seat?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the seat have a base?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the base square in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the base elevated above the ground?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the seat have armrests?"
+   },
+   {
+    "id": "Q6",
+    "type": "size",
+    "parent": "Q5",
+    "q": "Are the armrests high?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the seat have a backrest?"
+   },
+   {
+    "id": "Q8",
+    "type": "size",
+    "parent": "Q7",
+    "q": "Is the backrest low-profile?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a seat?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the seat have a base?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the base square in outline?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the base elevated above the ground?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the seat have armrests?\"},\n {\"id\":\"Q6\",\"type\":\"size\",\"parent\":\"Q5\",\"q\":\"Are the armrests high?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the seat have a backrest?\"},\n {\"id\":\"Q8\",\"type\":\"size\",\"parent\":\"Q7\",\"q\":\"Is the backrest low-profile?\"}]"
+ },
+ {
+  "object_id": "e488826128fe3854b300c4ca2f51c01b",
+  "category": "03001627",
+  "caption": "Square-seated chair featuring an upright, rectangular backrest and straight legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Is the backrest rectangular?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the backrest upright (vertical) rather than reclined?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q6",
+    "q": "Are the legs straight rather than angled or curved?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Is the backrest rectangular?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the backrest upright (vertical) rather than reclined?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"shape\",\"parent\":\"Q6\",\"q\":\"Are the legs straight rather than angled or curved?\"}]"
+ },
+ {
+  "object_id": "a5071459f9774ff43215fffb0cc2c59b",
+  "category": "04379243",
+  "caption": "Square table featuring a uniform flat top and four cylindrical legs at each corner.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n  {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n  {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n  {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n  {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"},\n  {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"}\n]"
+ },
+ {
+  "object_id": "2692e57df4705d4d10faac7a8c2754de",
+  "category": "04379243",
+  "caption": "Small square table with a flat top and robust legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the table small in overall size?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the table small in overall size?\"}]"
+ },
+ {
+  "object_id": "1f0c62f30be6f19aa6fc75a75fb8d65e",
+  "category": "04379243",
+  "caption": "A table having a rectangular surface with four evenly spaced, stable legs attached to each corner.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs attached at the corners of the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs evenly spaced from one another?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs attached at the corners of the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs evenly spaced from one another?\"}]"
+ },
+ {
+  "object_id": "ff8921eb06e95b9cfebad4f49b26ec52",
+  "category": "03001627",
+  "caption": "This chair features a straight backrest slightly inclined backward, broad armrests with rounded edges extending outwards, a spacious seat positioned high above the ground, and four round, stable legs supporting the structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the backrest slightly inclined backward?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have armrests?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Do the armrests have rounded edges?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the backrest slightly inclined backward?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have armrests?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Do the armrests have rounded edges?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"count\",\"parent\":\"Q6\",\"q\":\"Does the chair have four legs?\"}]"
+ },
+ {
+  "object_id": "8999368504d4374ce4e346ee2650d150",
+  "category": "03001627",
+  "caption": "Chair featuring a tall, straight backrest and angular seat design.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight rather than curved?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Is the seat angular in outline rather than round?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight rather than curved?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Is the seat angular in outline rather than round?\"}]"
+ },
+ {
+  "object_id": "ccb96ea5f047c97f278d386bfa54545",
+  "category": "04379243",
+  "caption": "Rectangular table with a flat top and sturdy legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"}]"
+ },
+ {
+  "object_id": "91be45a6b74f2fa283b00891f680579",
+  "category": "03001627",
+  "caption": "This chair features a pronounced angular backrest that transitions into a compact seat area, elevated by a robust, open rectangular frame. Each component interlocks, creating a unique, geometric form with a strong structural base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest angular rather than smoothly curved?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Is the seat compact relative to the backrest?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the chair supported by an open rectangular frame rather than solid sides?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Do the chair's components visibly interlock into a geometric form?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest angular rather than smoothly curved?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Is the seat compact relative to the backrest?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the chair supported by an open rectangular frame rather than solid sides?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Do the chair's components visibly interlock into a geometric form?\"}]"
+ },
+ {
+  "object_id": "3b9e28ad033825b6d0ae74ce506ca590",
+  "category": "04379243",
+  "caption": "Round table featuring a textured surface and intricate leg structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop round?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the leg structure made of multiple connected pieces rather than plain straight legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop round?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the leg structure made of multiple connected pieces rather than plain straight legs?\"}]"
+ },
+ {
+  "object_id": "bac7bae00f0553bac88c75598a661012",
+  "category": "04379243",
+  "caption": "Long table with a textured surface on top, supported by cylindrical legs at each corner.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop elongated (longer than it is wide)?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Are the legs cylindrical in shape?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop elongated (longer than it is wide)?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Are the legs cylindrical in shape?\"}]"
+ },
+ {
+  "object_id": "cf010623152e31ad2366f6466c2cbc19",
+  "category": "04379243",
+  "caption": "A square table with a supported base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a base structure supporting the top?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a base structure supporting the top?\"}]"
+ },
+ {
+  "object_id": "279351131d06222cbe9bca6d7b2e5b3",
+  "category": "04379243",
+  "caption": "This table has a rectangular flat top with four equidistant legs at each corner, reinforced by under-table beams connecting the legs for additional support and stability.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Are there beams connecting the legs underneath the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Are there beams connecting the legs underneath the tabletop?\"}]"
+ },
+ {
+  "object_id": "10db06b0d15bd4ee72f847ab4bec38ed",
+  "category": "04379243",
+  "caption": "Square table with a thick, flat surface and straight, slender legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat tabletop surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Is the tabletop thick relative to its width?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Are the legs straight and slender?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat tabletop surface?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Is the tabletop thick relative to its width?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Are the legs straight and slender?\"}]"
+ },
+ {
+  "object_id": "1e3fba4500d20bb49b9f2eb77f5e247e",
+  "category": "03001627",
+  "caption": "Compact chair with simple backrest and legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs (not a solid block)?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the chair compact (small overall footprint)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs (not a solid block)?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the chair compact (small overall footprint)?\"}]"
+ },
+ {
+  "object_id": "23e1e8b7ea54079cd5217e3e48d1c0d9",
+  "category": "04379243",
+  "caption": "Simple table featuring a flat rectangular surface and evenly spaced legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs evenly spaced around the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs evenly spaced around the tabletop?\"}]"
+ },
+ {
+  "object_id": "31fc10f348cdd2f77f754cef9da1323a",
+  "category": "03001627",
+  "caption": "A chair featuring a straight backrest, armrests, and a sturdy configuration.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight (not curved)?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have armrests?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight (not curved)?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have armrests?\"}]"
+ },
+ {
+  "object_id": "5bb5b15807158f71504721639e19f609",
+  "category": "03001627",
+  "caption": "Chair with square seat, straight back, and rectangular legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Is the backrest straight (flat and vertical) rather than curved?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Are the legs rectangular in cross-section?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Is the backrest straight (flat and vertical) rather than curved?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Are the legs rectangular in cross-section?\"}]"
+ },
+ {
+  "object_id": "bdf30e94446293c645de94e1bc93a4f6",
+  "category": "04379243",
+  "caption": "The table has an elevated rectangular surface with uniform edges, supported by four thin vertical legs at each corner.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Are the legs thin relative to the tabletop?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the tabletop elevated above the ground with open space underneath?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Are the legs thin relative to the tabletop?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the tabletop elevated above the ground with open space underneath?\"}]"
+ },
+ {
+  "object_id": "6cbed10088dfb841e2a5f8edb044130e",
+  "category": "03001627",
+  "caption": "A cubic chair with open rectangular spaces, the backrest and seat are aligned at ninety degrees. The backrest extends downward, matching the seat's length. Both sides feature rectangular cutouts, contributing to the open and airy aesthetic.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the chair cubic in overall form?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the backrest aligned at ninety degrees to the seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Does the backrest extend downward to match the seat's length?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Are there rectangular cutouts on both sides of the chair?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are there open rectangular spaces visible through the chair?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the chair cubic in overall form?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the backrest aligned at ninety degrees to the seat?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Does the backrest extend downward to match the seat's length?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Are there rectangular cutouts on both sides of the chair?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are there open rectangular spaces visible through the chair?\"}]"
+ },
+ {
+  "object_id": "c0c823f094d972c94b3c42e318f3affc",
+  "category": "03001627",
+  "caption": "A chair featuring a high backrest and four legs, slightly reclined.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest high relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the chair have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the backrest slightly reclined (tilted backward)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest high relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the chair have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the backrest slightly reclined (tilted backward)?\"}]"
+ },
+ {
+  "object_id": "9c7c3478edebfc1031d38697be8abe58",
+  "category": "03001627",
+  "caption": "Chair with a curved backrest taller than its square seat, supported by four solid legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest curved in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest taller than the seat is high above the ground?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat square in outline?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs (not a solid block)?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\": \"Q1\", \"type\": \"object\", \"parent\": null, \"q\": \"Is this a chair?\"},\n  {\"id\": \"Q2\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a backrest?\"},\n  {\"id\": \"Q3\", \"type\": \"shape\", \"parent\": \"Q2\", \"q\": \"Is the backrest curved in outline?\"},\n  {\"id\": \"Q4\", \"type\": \"size\", \"parent\": \"Q2\", \"q\": \"Is the backrest taller than the seat is high above the ground?\"},\n  {\"id\": \"Q5\", \"type\": \"shape\", \"parent\": \"Q1\", \"q\": \"Is the seat square in outline?\"},\n  {\"id\": \"Q6\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair stand on separate legs (not a solid block)?\"},\n  {\"id\": \"Q7\", \"type\": \"count\", \"parent\": \"Q6\", \"q\": \"Does the chair have four legs?\"}\n]"
+ },
+ {
+  "object_id": "2ba1779986eb9546f51f77a6d7299806",
+  "category": "03001627",
+  "caption": "A chair with a high, flat backrest attached to a rectangular seat. The seat rests on four squat, rectangular legs with an open space underneath, emphasizing its geometric design.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest high relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest flat?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat rectangular?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   },
+   {
+    "id": "Q8",
+    "type": "relation",
+    "parent": "Q6",
+    "q": "Is there open space underneath the seat between the legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest high relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest flat?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat rectangular?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"count\",\"parent\":\"Q6\",\"q\":\"Does the chair have four legs?\"},\n {\"id\":\"Q8\",\"type\":\"relation\",\"parent\":\"Q6\",\"q\":\"Is there open space underneath the seat between the legs?\"}]"
+ },
+ {
+  "object_id": "ddbcb5a22a0c3aab35de8f8daf95ff3e",
+  "category": "04379243",
+  "caption": "Circular table with a raised top consisting of numerous small cubes forming a serrated edge.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop circular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a raised top section above the main tabletop?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q3",
+    "q": "Is the raised top made of numerous small cubes?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Does the raised top have a serrated edge?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop circular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a raised top section above the main tabletop?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q3\",\"q\":\"Is the raised top made of numerous small cubes?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Does the raised top have a serrated edge?\"}]"
+ },
+ {
+  "object_id": "70f1b5f74faa9bda664b3b9b23ddfcbc",
+  "category": "04379243",
+  "caption": "A rectangular table with a wide top offset along its length. Each end features two thick legs, narrowly spaced with a slight central gap. The tabletop slightly overhangs on one long side, offering a balanced yet distinct silhouette.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the tabletop wide relative to the table's overall size?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the tabletop offset along the table's length?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "count",
+    "parent": "Q5",
+    "q": "Does the table have four legs in total?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Are the two legs at each end narrowly spaced with a slight central gap?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the tabletop wide relative to the table's overall size?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the tabletop offset along the table's length?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q6\",\"type\":\"count\",\"parent\":\"Q5\",\"q\":\"Does the table have four legs in total?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Are the two legs at each end narrowly spaced with a slight central gap?\"}]"
+ },
+ {
+  "object_id": "b5699ce2511433f3b28ede0f9f5a31e9",
+  "category": "03001627",
+  "caption": "A geometric chair featuring a vertically tiered backrest and angular seat positioned above the base. The base comprises layered elements mirroring the vertical theme. The chair's design accentuates height with its upright back, balanced by the elevated seat structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest vertically tiered (stacked in distinct vertical sections)?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest upright and tall relative to the seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Is the seat positioned above the base with open space between them?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a base made of layered elements?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest vertically tiered (stacked in distinct vertical sections)?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest upright and tall relative to the seat?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Is the seat positioned above the base with open space between them?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a base made of layered elements?\"}]"
+ },
+ {
+  "object_id": "ed6e26db873ded9573e85324169605dc",
+  "category": "04379243",
+  "caption": "Circular table with a grid-like top and an indented, notched circumference.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop circular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the tabletop have a grid-like pattern on its surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the tabletop edge have an indented, notched circumference?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop circular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the tabletop have a grid-like pattern on its surface?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the tabletop edge have an indented, notched circumference?\"}]"
+ },
+ {
+  "object_id": "92b81e84090fdab2f027786820c3fec4",
+  "category": "03001627",
+  "caption": "Chair displaying a rectangular seating area with a tall vertical back extending from the rear edge.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seating area rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Does the backrest extend upward from the rear edge of the seat?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seating area rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Does the backrest extend upward from the rear edge of the seat?\"}]"
+ },
+ {
+  "object_id": "5191d64e9a1b9664bfdcc70dcc16baa1",
+  "category": "04379243",
+  "caption": "Table features a flat rectangular top, supported by four straight legs at each corner.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Are the legs straight?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\": \"Q1\", \"type\": \"object\", \"parent\": null, \"q\": \"Is this a table?\"},\n  {\"id\": \"Q2\", \"type\": \"shape\", \"parent\": \"Q1\", \"q\": \"Is the tabletop rectangular?\"},\n  {\"id\": \"Q3\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the table have a flat top?\"},\n  {\"id\": \"Q4\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the table stand on separate legs?\"},\n  {\"id\": \"Q5\", \"type\": \"count\", \"parent\": \"Q4\", \"q\": \"Does the table have four legs?\"},\n  {\"id\": \"Q6\", \"type\": \"relation\", \"parent\": \"Q4\", \"q\": \"Are the legs positioned at the corners of the tabletop?\"},\n  {\"id\": \"Q7\", \"type\": \"shape\", \"parent\": \"Q4\", \"q\": \"Are the legs straight?\"}\n]"
+ },
+ {
+  "object_id": "241ea467140a03a1e015e8084a32eed1",
+  "category": "04379243",
+  "caption": "U-shaped table with a flat top surface and vertical columns along the outer edges. Beneath, three hollow sections provide additional geometric interest.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the table U-shaped in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Are there vertical columns along the outer edges of the table?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q1",
+    "q": "Are there three hollow sections beneath the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the table U-shaped in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Are there vertical columns along the outer edges of the table?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q1\",\"q\":\"Are there three hollow sections beneath the tabletop?\"}]"
+ },
+ {
+  "object_id": "7f4a5479c612805bb04e388f56884ae1",
+  "category": "04379243",
+  "caption": "The table features a round top composed of evenly distributed, uniform elements. The base consists of a central column flanked by two angular supports, both providing stability and reinforcing the geometric continuity of the piece.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop round?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the top made of multiple separate elements rather than one solid piece?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the top elements evenly distributed across the tabletop?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a central column base?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q5",
+    "q": "Are there two angular supports flanking the central column?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop round?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the top made of multiple separate elements rather than one solid piece?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the top elements evenly distributed across the tabletop?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a central column base?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q5\",\"q\":\"Are there two angular supports flanking the central column?\"}]"
+ },
+ {
+  "object_id": "8885e21ea12d6fc2b41f1e9ce6f64e36",
+  "category": "04379243",
+  "caption": "Squared tabletop supported by parallel, intersecting X-shaped legs with open spaces between them.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on legs rather than a solid base?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Are the legs X-shaped?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are there parallel sets of X-shaped legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are there open spaces visible between the legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on legs rather than a solid base?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Are the legs X-shaped?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are there parallel sets of X-shaped legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are there open spaces visible between the legs?\"}]"
+ },
+ {
+  "object_id": "9c1b0058dfe027cbf519adc9991b5f11",
+  "category": "04379243",
+  "caption": "Table featuring a flat rectangular surface over four evenly spaced legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs evenly spaced around the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs evenly spaced around the tabletop?\"}]"
+ },
+ {
+  "object_id": "5b43111740009e719159f4cd32e8e02d",
+  "category": "03001627",
+  "caption": "Chair with straight backrest and square seat.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight (not curved)?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the seat square in outline?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight (not curved)?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the seat square in outline?\"}]"
+ },
+ {
+  "object_id": "cbd789375190fd62f3d2cb60d3f3bab",
+  "category": "04379243",
+  "caption": "An L-shaped table featuring a raised top and angular legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop L-shaped in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a raised top section above the main surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Are the legs angular rather than round?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop L-shaped in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a raised top section above the main surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Are the legs angular rather than round?\"}]"
+ },
+ {
+  "object_id": "ed59a9478c7cdaa27d892bb924f972b4",
+  "category": "04379243",
+  "caption": "A table with a smooth rectangular top supported by three vertical structures, creating storage-like cavities. These supports are arranged with two at the ends and one centrally placed to maintain balance.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the tabletop supported by vertical structures rather than a single central pedestal?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Are there three vertical supports?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are two of the supports located at the ends of the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is one support placed centrally between the end supports?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Do the supports create open cavities underneath the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the tabletop supported by vertical structures rather than a single central pedestal?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Are there three vertical supports?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are two of the supports located at the ends of the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is one support placed centrally between the end supports?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Do the supports create open cavities underneath the tabletop?\"}]"
+ },
+ {
+  "object_id": "e36e90c1db6bf1d5470412e9b69c8933",
+  "category": "04379243",
+  "caption": "A rectangular table featuring layered shelves as support.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have shelves as part of its support structure?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the shelves arranged in multiple layers?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have shelves as part of its support structure?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the shelves arranged in multiple layers?\"}]"
+ },
+ {
+  "object_id": "32ddda038bd1bc15c3bd24f986301745",
+  "category": "04379243",
+  "caption": "Round table with segmented legs and a perforated top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop round?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs made of distinct stacked segments?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the tabletop have visible holes or openings through it?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n  {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop round?\"},\n  {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n  {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs made of distinct stacked segments?\"},\n  {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the tabletop have visible holes or openings through it?\"}\n]"
+ },
+ {
+  "object_id": "cafca523ae3653502454f22008de5a3e",
+  "category": "04379243",
+  "caption": "Rectangular table with a flat top and sturdy legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"}]"
+ },
+ {
+  "object_id": "56a57ef7c3385c9f2f38c0d2792fb5e",
+  "category": "04379243",
+  "caption": "Table with a rounded top and multiple straight, vertical legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rounded in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Are the legs straight and vertical?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have more than two legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rounded in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Are the legs straight and vertical?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have more than two legs?\"}]"
+ },
+ {
+  "object_id": "4552ab193b8566acea343d0d02e4d3bf",
+  "category": "03001627",
+  "caption": "Chair featuring a tall backrest, flat seat, and angular legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a flat seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Are the legs angular rather than round?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\": \"Q1\", \"type\": \"object\", \"parent\": null, \"q\": \"Is this a chair?\"},\n  {\"id\": \"Q2\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a backrest?\"},\n  {\"id\": \"Q3\", \"type\": \"size\", \"parent\": \"Q2\", \"q\": \"Is the backrest tall relative to the seat?\"},\n  {\"id\": \"Q4\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a flat seat?\"},\n  {\"id\": \"Q5\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair stand on separate legs?\"},\n  {\"id\": \"Q6\", \"type\": \"shape\", \"parent\": \"Q5\", \"q\": \"Are the legs angular rather than round?\"}\n]"
+ },
+ {
+  "object_id": "77c4867b42d73d9bf24f05137699edbe",
+  "category": "03001627",
+  "caption": "Chair features a tall, tiered backrest, rectangular seat, and four sturdy legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest tall relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Does the backrest have a tiered or stepped outline?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat rectangular in outline?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest tall relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Does the backrest have a tiered or stepped outline?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the seat rectangular in outline?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"count\",\"parent\":\"Q6\",\"q\":\"Does the chair have four legs?\"}]"
+ },
+ {
+  "object_id": "11ff78cc42de92ca597976c675750537",
+  "category": "04379243",
+  "caption": "Rectangular table with a flat top surface and two wide legs, providing stability.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have two legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Are the legs wide?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have two legs?\"},\n {\"id\":\"Q6\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Are the legs wide?\"}]"
+ },
+ {
+  "object_id": "453e290f4425e0604671fddd657dec0a",
+  "category": "04379243",
+  "caption": "Square-shaped table featuring four symmetrically positioned legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs positioned symmetrically relative to the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs positioned symmetrically relative to the tabletop?\"}]"
+ },
+ {
+  "object_id": "6ba59a9ea719aefcd323d6bd8db8de5b",
+  "category": "04379243",
+  "caption": "A table with a simple square surface supported by four corner legs. The legs are of equal height, providing uniform support, and the top lies flat, forming a right-angle edge to a minimalist, square construction.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs of equal height?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the tabletop flat?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs of equal height?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the tabletop flat?\"}]"
+ },
+ {
+  "object_id": "a088285efee5f0dbbc6a6acad56465f2",
+  "category": "04379243",
+  "caption": "A compact rectangular table, proportionally twice as long as wide, with four evenly positioned legs extending from each corner, maintaining consistent spacing and height across all sides.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the tabletop proportionally about twice as long as it is wide?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs evenly spaced and of consistent height across all sides?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the tabletop proportionally about twice as long as it is wide?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs evenly spaced and of consistent height across all sides?\"}]"
+ },
+ {
+  "object_id": "f6c5bf92d03a93e247839bae1bc65257",
+  "category": "04379243",
+  "caption": "A rectangular tabletop supported by four even, proportional legs. The legs extend directly from each corner, creating stability.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs even and proportional to one another?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs even and proportional to one another?\"}]"
+ },
+ {
+  "object_id": "94ef9a352eefe9455ac8254dd793f590",
+  "category": "03001627",
+  "caption": "Creative chair design with a square seat, elevated layered backrest, and four straight legs forming a stable base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the seat square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the backrest made of stacked layers?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Is the backrest elevated above the seat?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\": \"Q1\", \"type\": \"object\", \"parent\": null, \"q\": \"Is this a chair?\"},\n  {\"id\": \"Q2\", \"type\": \"shape\", \"parent\": \"Q1\", \"q\": \"Is the seat square in outline?\"},\n  {\"id\": \"Q3\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a backrest?\"},\n  {\"id\": \"Q4\", \"type\": \"relation\", \"parent\": \"Q3\", \"q\": \"Is the backrest made of stacked layers?\"},\n  {\"id\": \"Q5\", \"type\": \"size\", \"parent\": \"Q3\", \"q\": \"Is the backrest elevated above the seat?\"},\n  {\"id\": \"Q6\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair stand on separate legs?\"},\n  {\"id\": \"Q7\", \"type\": \"count\", \"parent\": \"Q6\", \"q\": \"Does the chair have four legs?\"}\n]"
+ },
+ {
+  "object_id": "5f3fd62e285aeaae4e2090b842effe89",
+  "category": "04379243",
+  "caption": "Rectangular table with a flat top, sturdily supported by four legs evenly spaced at the corners.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"}]"
+ },
+ {
+  "object_id": "809cd21e86d7caac3162de0102da9582",
+  "category": "03001627",
+  "caption": "Square chair with a high backrest, squared armrests, and four sturdy legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the backrest high relative to the seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have armrests?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Are the armrests squared in shape?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the backrest high relative to the seat?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have armrests?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Are the armrests squared in shape?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"count\",\"parent\":\"Q6\",\"q\":\"Does the chair have four legs?\"}]"
+ },
+ {
+  "object_id": "80b2eb0e500bca46f3412e3273fc1682",
+  "category": "04379243",
+  "caption": "The table features a flat, rectangular surface supported by four equally spaced, wide legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the legs equally spaced around the tabletop?"
+   },
+   {
+    "id": "Q6",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Are the legs wide?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the legs equally spaced around the tabletop?\"},\n {\"id\":\"Q6\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Are the legs wide?\"}]"
+ },
+ {
+  "object_id": "dbf2123ee206a81b8b00eeaf68a1358",
+  "category": "04379243",
+  "caption": "A rectangular table with four legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the table have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the table have four legs?\"}]"
+ },
+ {
+  "object_id": "e2efc1a73017a3d2e76bc197b3a3ffc0",
+  "category": "04379243",
+  "caption": "Table with layered horizontal surfaces and vertical supports.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have multiple horizontal surfaces stacked in layers?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have vertical supports?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Are the horizontal surfaces arranged one above another?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Do the vertical supports connect the horizontal surfaces?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have multiple horizontal surfaces stacked in layers?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have vertical supports?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Are the horizontal surfaces arranged one above another?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Do the vertical supports connect the horizontal surfaces?\"}]"
+ },
+ {
+  "object_id": "a44a0a014b0c1d60609fb05dbd8681bd",
+  "category": "04379243",
+  "caption": "Table featuring a rectangular top, overhanging one side, supported by divided legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the tabletop overhang one side of the base?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs divided (split into multiple parts) rather than solid single pieces?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the tabletop overhang one side of the base?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs divided (split into multiple parts) rather than solid single pieces?\"}]"
+ },
+ {
+  "object_id": "317c099a20806d10b5c1550bc8448972",
+  "category": "04379243",
+  "caption": "Square table featuring an open design underneath.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is there open space underneath the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is there open space underneath the tabletop?\"}]"
+ },
+ {
+  "object_id": "855e0dd7d801faf61886830ef08153db",
+  "category": "04379243",
+  "caption": "Table featuring a flat rectangular top supported by four blocky legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top surface?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"}]"
+ },
+ {
+  "object_id": "382b49301bbd3d707d6dfba3e792b660",
+  "category": "04379243",
+  "caption": "A rectangular table with a flat, smooth top supported by two vertical side panels. Each panel features two square cutouts arranged in a grid-like fashion, contributing to a balanced aesthetic while maintaining a lightweight form.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the top supported by two vertical side panels rather than separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Are there two side panels?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q3",
+    "q": "Does each side panel have square cutouts?"
+   },
+   {
+    "id": "Q6",
+    "type": "count",
+    "parent": "Q5",
+    "q": "Does each panel have two square cutouts?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Are the cutouts arranged in a grid-like pattern?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the top supported by two vertical side panels rather than separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Are there two side panels?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q3\",\"q\":\"Does each side panel have square cutouts?\"},\n {\"id\":\"Q6\",\"type\":\"count\",\"parent\":\"Q5\",\"q\":\"Does each panel have two square cutouts?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Are the cutouts arranged in a grid-like pattern?\"}]"
+ },
+ {
+  "object_id": "7fc52894c0d1e26dc433ba3e0e025e8c",
+  "category": "03001627",
+  "caption": "Minimalist chair with a vertical backrest and a seat extending forward, supported by two solid, blocky legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest vertical?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Does the seat extend forward from the backrest?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "count",
+    "parent": "Q6",
+    "q": "Does the chair have two legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest vertical?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Does the seat extend forward from the backrest?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q7\",\"type\":\"count\",\"parent\":\"Q6\",\"q\":\"Does the chair have two legs?\"}]"
+ },
+ {
+  "object_id": "2669d4df8adda44571a782a4379556c7",
+  "category": "03001627",
+  "caption": "Chair featuring a sloped backrest meeting a flat base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest sloped rather than vertical?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a flat base instead of separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Does the backrest meet the base directly?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest sloped rather than vertical?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a flat base instead of separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Does the backrest meet the base directly?\"}]"
+ },
+ {
+  "object_id": "6a2c94b2c34c6134490ad276cd2af3a4",
+  "category": "04379243",
+  "caption": "A low-standing table featuring straight lines and a flat rectangular top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the table low-standing (its top close to the ground)?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the table feature straight lines (straight edges and straight supports)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the table low-standing (its top close to the ground)?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the table feature straight lines (straight edges and straight supports)?\"}]"
+ },
+ {
+  "object_id": "19c0e93cdca6433fb8d33c22fd35264c",
+  "category": "04379243",
+  "caption": "Rounded table top supported by vertical and angled column pieces beneath.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rounded in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the tabletop supported by column pieces beneath it rather than separate corner legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q3",
+    "q": "Are there vertical column pieces beneath the tabletop?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q3",
+    "q": "Are there angled column pieces beneath the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rounded in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the tabletop supported by column pieces beneath it rather than separate corner legs?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q3\",\"q\":\"Are there vertical column pieces beneath the tabletop?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q3\",\"q\":\"Are there angled column pieces beneath the tabletop?\"}]"
+ },
+ {
+  "object_id": "81c291ab8abc1d0172b24bdfca058442",
+  "category": "03001627",
+  "caption": "Chair with slatted backrest and simple legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q2",
+    "q": "Is the backrest made of multiple horizontal slats with open gaps between them?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[\n  {\"id\": \"Q1\", \"type\": \"object\", \"parent\": null, \"q\": \"Is this a chair?\"},\n  {\"id\": \"Q2\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair have a backrest?\"},\n  {\"id\": \"Q3\", \"type\": \"part\", \"parent\": \"Q2\", \"q\": \"Is the backrest made of multiple horizontal slats with open gaps between them?\"},\n  {\"id\": \"Q4\", \"type\": \"part\", \"parent\": \"Q1\", \"q\": \"Does the chair stand on separate legs?\"}\n]"
+ },
+ {
+  "object_id": "387b1c9a2f50ec314b3c42e318f3affc",
+  "category": "04379243",
+  "caption": "Rectangular table featuring a flat top and four equally spaced legs at each corner.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table have a flat top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the table stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the table have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs positioned at the corners of the tabletop?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table have a flat top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the table stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the table have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs positioned at the corners of the tabletop?\"}]"
+ },
+ {
+  "object_id": "8c2ec4b15289d88cc5d1c45cadcaa3eb",
+  "category": "04379243",
+  "caption": "A rectangular table showing a sturdy construction with an open compartment beneath the top, the sides enclosing three surfaces while leaving one face open for accessibility.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a table?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the tabletop rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is there an open compartment beneath the tabletop?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q3",
+    "q": "Are the sides of the compartment formed by enclosing surfaces?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Are there three enclosing surfaces around the compartment?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is one face of the compartment left open for accessibility?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a table?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the tabletop rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is there an open compartment beneath the tabletop?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q3\",\"q\":\"Are the sides of the compartment formed by enclosing surfaces?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Are there three enclosing surfaces around the compartment?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is one face of the compartment left open for accessibility?\"}]"
+ },
+ {
+  "object_id": "dcdb75ba399230bf98f5bccb3529a48d",
+  "category": "03001627",
+  "caption": "Simple chair with distinct geometric features.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a chair?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a seat?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the chair stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the chair have distinct geometric features (clear straight edges and flat faces)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a chair?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a seat?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair have a backrest?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the chair stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the chair have distinct geometric features (clear straight edges and flat faces)?\"}]"
+ }
+]

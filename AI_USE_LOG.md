@@ -23,3 +23,4 @@ and tests all AI code. Keep one row per session. Be specific; this gets pasted i
 | 2026-12-01 | Ivan | Claude | FVB pilot gate evaluation (notes/fvb_pilot/: fvb_gate.py, REPORT.md, pairs, probe); 0 GPU, read-only on S3 pilot data | 
 | 2026-12-01 | Ivan | Claude | FVB pilot 2 evaluation (notes/fvb_pilot2/: pilot2.py, REPORT.md, pairs files), 0 GPU | 
 | 2026-12-01 | Ivan | Claude | fvb_full cumulative pair builder + build_train.py (notes/fvb_full/code/), dry-run only; 0 GPU | 
+| 2026-12-09 | Ivan | Claude | Final report measurements: CLIP/DINOv2 for LD-36/LD-72/M2-72 with the existing clip_eval/metrics.py (run on East CPU; GT/SFT/ep2/ep4 reproduce Nov 30 values), DeepSeek DSG for M2-72 and Gemini DSG for GT/SFT/M2-72 ($0.16 API), final table script + README | `results/final_measurements/`, `clip_eval/` | Ivan to review |
