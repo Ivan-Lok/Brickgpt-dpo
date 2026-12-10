@@ -1,11 +1,18 @@
-data/
-runs/
+# Course submission = code only. Data, generations, checkpoints and logs live outside the repo (S3 / local).
+data/*
+!data/make_devcat.py
+!data/README.md
+runs/*
+!runs/*/
+runs/*/*
+!runs/*/scripts/
 logs/
 *.lic
 .env
+.env.*
 __pycache__/
 .venv/
-# public-repo policy: large data / images / checkpoints live on S3
+.pytest_cache/
 *.png
 *.jpg
 *.pt
@@ -14,11 +21,3 @@ __pycache__/
 *.ckpt
 *.zip
 tokenizer.json
-.env
-.env.*
-__pycache__/
-.pytest_cache/
-
-# poster kit figures (TEAM_UPDATE.md)
-!docs/img/*.jpg
-!docs/img/devcat/*.jpg

@@ -1,1 +1,0 @@
-{"train": 58, "heldout": 10, "dpo_ep": 4, "steps": 16, "kinds": {"G": 58}, "levels": {"F>R": 40, "F>X": 12, "R>X": 6}, "G_dropped": 7}
