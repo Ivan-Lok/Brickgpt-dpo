@@ -21,3 +21,6 @@ __pycache__/
 *.ckpt
 *.zip
 tokenizer.json
+
+# team_eval: upstream checkout made by `make setup`
+team_eval/third_party/
