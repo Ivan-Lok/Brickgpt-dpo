@@ -57,6 +57,7 @@ analysis/figures/       Scripts for poster/report figures (as run; input paths a
 experiments/            Code for variants reported as negative results (best-of-N, FVB, guard SFT, RFT)
 scripts/                Box setup, auto-shutdown, CPU dry run, logger acceptance test, LoRA merge helper
 tests/                  Unit tests (CPU only)
+team_eval/              Midway evaluation pipeline (Elwin): per-sample eval, bootstrap CIs, replication tables
 notebooks/              Midway Kaggle notebooks (baseline replication + DPO pipeline check)
 docs/                   EC2 runbook, AWS cost safety, Kaggle notes, experiment log
 AI_USE_LOG.md           Running log of AI use
@@ -86,7 +87,7 @@ Line numbers refer to this commit.
 | Transfer to other categories (devcat), multi-category pairs (M1/M2) | `harvest2/harvest_cat.sh`, `harvest2/mc_build.py`, `harvest2/mc_fix.py`; results `results/devcat_dec2/` |
 | With rollback on (RQ5) | `harvest2/rq5_job.sh`, `rq5_caps.py`, `rq5_cmp.py` |
 | Competing variants (negative results) | `experiments/` (see [experiments/README.md](experiments/README.md)) |
-| Replication of BrickGPT (midway) | `src/brickrl/run_baseline.py`, `notebooks/` |
+| Replication of BrickGPT (midway, App. Replication details) | generation: `src/brickrl/run_baseline.py`, `notebooks/`; evaluation, bootstrap and tables: `team_eval/midway/` (Elwin) |
 
 ## Setup
 
