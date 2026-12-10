@@ -1,0 +1,15 @@
+2026-12-10T02:04:15Z [fresh east] re-merging LD-72 (merge_lora, nvme wiped)
+2026-12-10T02:04:51Z [fresh east] ld72 merge rc=0 sha16 f86333a7c526e6f5
+2026-12-10T02:04:51Z [fresh east] verify ld72 start
+2026-12-10T02:23:23Z [fresh east] verify ld72: n_fast 30 n_up 30 identical 30/30 -> PASS
+2026-12-10T02:29:35Z [fresh east] verdicts east=PASS west=PASS -> sampler fast
+2026-12-10T02:29:35Z [fresh east] harvest stopped; GPU free; sampler=fast module=brickrl.run_baseline_fast
+2026-12-10T02:29:41Z [fresh east] fresh_test_200/ld72 gen start (resume from 0 existing)
+2026-12-10T03:20:22Z [fresh east] fresh_test_200/ld72 gen done 200/200 wall_s=3041
+2026-12-10T03:21:02Z [fresh east] fresh_test_200/ep4 gen start (resume from 0 existing)
+2026-12-10T03:50:40Z [fresh east] fresh_test_200/ld72 classify rc=0
+2026-12-10T03:50:41Z [fresh east] fresh_test_200/ld72 EVAL_DONE
+2026-12-10T04:32:45Z [fresh east] fresh_test_200/ep4 gen done 200/200 wall_s=4303
+2026-12-10T04:52:22Z [fresh east] fresh_test_200/ep4 classify rc=0
+2026-12-10T04:52:23Z [fresh east] fresh_test_200/ep4 EVAL_DONE
+2026-12-10T04:52:23Z [fresh east] ALL DONE (ld72=runs/fvb_eval_models/ld72_merged ep4=runs/fvb_eval_models/prefix_ep4)

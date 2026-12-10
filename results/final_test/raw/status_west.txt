@@ -1,0 +1,13 @@
+2026-12-10T02:04:23Z [fresh west] verify sft start
+2026-12-10T02:29:05Z [fresh west] verify sft: n_fast 30 n_up 30 identical 30/30 -> PASS
+2026-12-10T02:29:07Z [fresh west] verdicts west=PASS east=PASS -> sampler fast
+2026-12-10T02:29:07Z [fresh west] harvest stopped; GPU free; sampler=fast module=brickrl.run_baseline_fast
+2026-12-10T02:29:13Z [fresh west] fresh_test_200/sft gen start (resume from 0 existing)
+2026-12-10T03:26:22Z [fresh west] fresh_test_200/sft gen done 200/200 wall_s=3429
+2026-12-10T03:27:02Z [fresh west] fresh_test_200/ep2 gen start (resume from 0 existing)
+2026-12-10T03:28:46Z [fresh west] fresh_test_200/sft classify rc=0
+2026-12-10T03:28:48Z [fresh west] fresh_test_200/sft EVAL_DONE
+2026-12-10T04:10:45Z [fresh west] fresh_test_200/ep2 gen done 200/200 wall_s=2623
+2026-12-10T04:20:10Z [fresh west] fresh_test_200/ep2 classify rc=0
+2026-12-10T04:20:11Z [fresh west] fresh_test_200/ep2 EVAL_DONE
+2026-12-10T04:20:11Z [fresh west] ALL DONE (sft=runs/fvb_eval_models/sft_merged ep2=runs/final/models/prefix)
