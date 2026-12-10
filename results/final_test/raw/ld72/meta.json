@@ -1,0 +1,12 @@
+{
+ "model": "/home/ubuntu/brickgpt-project/runs/fvb_eval_models/ld72_merged",
+ "weights_sha256": "f86333a7c526e6f5b2a82149291daa5f183fe84261089d796f487c3e8c30e155",
+ "eval": "data/fresh_test_200_eval.json",
+ "eval_sha256": "abae2508c36d38e8947c03af415ca93d9601c3885745f1f94fb37a57525e33a6",
+ "sampler": "fast",
+ "module": "brickrl.run_baseline_fast",
+ "setting": "rs rollback off",
+ "seed": 42,
+ "num_shards": 3,
+ "host": "ip-172-31-76-207"
+}

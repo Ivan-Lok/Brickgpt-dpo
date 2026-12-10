@@ -1,0 +1,12 @@
+{
+ "model": "/home/ubuntu/brickgpt-project/runs/fvb_eval_models/prefix_ep4",
+ "weights_sha256": "4f760211d28884f6fe30928fdd3e4c4079e5691f2f521fe66c0de52213d9c357",
+ "eval": "data/fresh_test_200_eval.json",
+ "eval_sha256": "abae2508c36d38e8947c03af415ca93d9601c3885745f1f94fb37a57525e33a6",
+ "sampler": "fast",
+ "module": "brickrl.run_baseline_fast",
+ "setting": "rs rollback off",
+ "seed": 42,
+ "num_shards": 3,
+ "host": "ip-172-31-76-207"
+}
