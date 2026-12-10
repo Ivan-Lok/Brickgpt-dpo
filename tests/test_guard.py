@@ -4,6 +4,8 @@ import json
 import re
 from pathlib import Path
 
+import pytest
+
 from brickrl.classify_failures import mcnemar_exact, paired
 from brickrl.connectivity_guard import components, dead_components, guard_cut, parse, would_kill
 
@@ -11,6 +13,8 @@ EVAL = Path(__file__).resolve().parents[1] / "data" / "eval_dataset.json"
 
 
 def gt_builds():
+    if not EVAL.exists():  # data/ is not part of the code submission
+        pytest.skip("needs data/eval_dataset.json (BrickGPT eval prompts, not in repo)")
     for ex in json.load(open(EVAL)):
         yield [m for m in ex["messages"] if m["role"] == "assistant"][0]["content"]
 
