@@ -1,0 +1,5021 @@
+[
+ {
+  "object_id": "f388c768c0511cdff72f7a2cfcd9c0f3",
+  "category": "02818832",
+  "caption": "Bunk bed with vertical supports and integrated ladder sections.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have two sleeping levels stacked vertically (a bunk bed)?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have vertical supports at the corners?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed include ladder sections?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the ladder sections integrated into the bed frame rather than separate?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have two sleeping levels stacked vertically (a bunk bed)?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have vertical supports at the corners?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed include ladder sections?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the ladder sections integrated into the bed frame rather than separate?\"}]"
+ },
+ {
+  "object_id": "7c078d8ceed96b2a115a312301bdd286",
+  "category": "02818832",
+  "caption": "Compact bed with vertical division and angular features.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have a vertical division separating it into sections?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the bed have angular features (straight edges and sharp corners) rather than rounded ones?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bed compact in overall size?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have a vertical division separating it into sections?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the bed have angular features (straight edges and sharp corners) rather than rounded ones?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bed compact in overall size?\"}]"
+ },
+ {
+  "object_id": "a3baf2c091f1d89276a8f34f63bf4ef6",
+  "category": "02818832",
+  "caption": "A two-tiered bed featuring geometric frames and open spaces.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have two tiers (an upper and a lower sleeping level)?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have a frame structure around the sleeping areas?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Is the frame made of straight, angular geometric elements?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are there open spaces visible within the bed structure?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have two tiers (an upper and a lower sleeping level)?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have a frame structure around the sleeping areas?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Is the frame made of straight, angular geometric elements?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are there open spaces visible within the bed structure?\"}]"
+ },
+ {
+  "object_id": "b7a13b04910ac53415dd7d7985e749c1",
+  "category": "02818832",
+  "caption": "A raised twin-level bed features a rectangular upper sleeping area with a staircase on one side. The bed is supported by four vertical legs and has an open space beneath the top level, connecting the structure solidly.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have an upper sleeping platform?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the upper sleeping area rectangular?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have a staircase on one side?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the bed supported by vertical legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "count",
+    "parent": "Q5",
+    "q": "Does the bed have four vertical legs?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is there open space beneath the top level?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have an upper sleeping platform?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the upper sleeping area rectangular?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have a staircase on one side?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the bed supported by vertical legs?\"},\n {\"id\":\"Q6\",\"type\":\"count\",\"parent\":\"Q5\",\"q\":\"Does the bed have four vertical legs?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is there open space beneath the top level?\"}]"
+ },
+ {
+  "object_id": "df4d5db0d81fd245c8b7b6fe706a520",
+  "category": "02818832",
+  "caption": "Rectangular bed, elevated platform supported by sturdy sides, steps on one end.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bed rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the sleeping surface an elevated platform?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Are the sides of the bed solid panels rather than open legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Are there steps at one end of the bed?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bed rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the sleeping surface an elevated platform?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Are the sides of the bed solid panels rather than open legs?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Are there steps at one end of the bed?\"}]"
+ },
+ {
+  "object_id": "6ff38c09b9ab4dfd712f5f94eaf97217",
+  "category": "02818832",
+  "caption": "L-shaped couch featuring an angular base and corner seat.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a couch?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the couch L-shaped in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the couch have a base?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Is the base angular rather than rounded?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the couch have a corner seat?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a couch?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the couch L-shaped in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the couch have a base?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Is the base angular rather than rounded?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the couch have a corner seat?\"}]"
+ },
+ {
+  "object_id": "fda18f335dde3c6898ee36f046181d28",
+  "category": "02818832",
+  "caption": "A raised bed featuring a square perimeter with an open bottom section. The top platform is elevated on sides that create a hollow central space, aligning beneath the solid upper surface.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the bed have a square perimeter in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have a raised top platform?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the top platform supported by sides that create an open hollow space underneath?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the open space aligned beneath the solid upper surface?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the bed have a square perimeter in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have a raised top platform?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the top platform supported by sides that create an open hollow space underneath?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the open space aligned beneath the solid upper surface?\"}]"
+ },
+ {
+  "object_id": "37ca2cb730cac30ea42bba87fb4a4a5",
+  "category": "02818832",
+  "caption": "Geometric bed featuring a segmented headboard and a tiered side.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have a headboard?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the headboard segmented into distinct sections?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have a tiered side?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall form geometric (angular, blocky) rather than curved?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have a headboard?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the headboard segmented into distinct sections?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have a tiered side?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall form geometric (angular, blocky) rather than curved?\"}]"
+ },
+ {
+  "object_id": "4290c1a305f46cba4cc1952ae0d6e81a",
+  "category": "02818832",
+  "caption": "Contemporary bed design showcasing a box-like frame with raised perimeters and layered horizontal segments.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have a box-like frame?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Does the frame have raised edges around its perimeter?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have layered horizontal segments?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have a box-like frame?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Does the frame have raised edges around its perimeter?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have layered horizontal segments?\"}]"
+ },
+ {
+  "object_id": "3797bd46f01466f8c3bd24f986301745",
+  "category": "02818832",
+  "caption": "A rectangular bed with a flat surface, topped with two vertical headboard pieces. The headboard is slightly inset from the bed's width. The foot of the bed has a small extension aligned centrally.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bed?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bed rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bed have a headboard?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the headboard consist of two vertical pieces?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the headboard slightly inset from the bed's width?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the foot of the bed have a small extension?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q6",
+    "q": "Is the foot extension aligned centrally?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bed?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bed rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bed have a headboard?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the headboard consist of two vertical pieces?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the headboard slightly inset from the bed's width?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the foot of the bed have a small extension?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q6\",\"q\":\"Is the foot extension aligned centrally?\"}]"
+ },
+ {
+  "object_id": "f200a8b5882be096d104df3d337858a6",
+  "category": "02828884",
+  "caption": "Bench with a ridged top surface, supported by four evenly spaced legs. The surface extends into slightly raised edges for additional structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a top surface?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Does the top surface have ridges running across it?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the bench have four legs?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Are the legs evenly spaced along the bench?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q2",
+    "q": "Does the top surface have slightly raised edges?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a top surface?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Does the top surface have ridges running across it?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the bench have four legs?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Are the legs evenly spaced along the bench?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q2\",\"q\":\"Does the top surface have slightly raised edges?\"}]"
+ },
+ {
+  "object_id": "36ac567cae9ab205d4cf0f8e55d6cb79",
+  "category": "02828884",
+  "caption": "Bench featuring an elevated series of evenly spaced protrusions along its back, supported by a rectangular base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a back?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q2",
+    "q": "Does the back have a series of protrusions along its top?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Are the protrusions evenly spaced along the back?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the bench supported by a base?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Is the base rectangular?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a back?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q2\",\"q\":\"Does the back have a series of protrusions along its top?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Are the protrusions evenly spaced along the back?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the bench supported by a base?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Is the base rectangular?\"}]"
+ },
+ {
+  "object_id": "b9535bf9b002a226d4d8765e3910f617",
+  "category": "02828884",
+  "caption": "Long bench featuring a flat top surface and four sturdy legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a flat top surface?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the top surface long and rectangular in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench stand on separate legs?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Does the bench have four legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a flat top surface?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the top surface long and rectangular in outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench stand on separate legs?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Does the bench have four legs?\"}]"
+ },
+ {
+  "object_id": "9699995246fd521ca909cd1ba5751669",
+  "category": "02828884",
+  "caption": "Simple bench with a flat seat and straight backrest.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a seat?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the seat flat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a backrest?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the backrest straight?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a seat?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the seat flat?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a backrest?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the backrest straight?\"}]"
+ },
+ {
+  "object_id": "72d098aad341ae4c436455e65b78c0e3",
+  "category": "02828884",
+  "caption": "Compact bench with a distinct backrest and legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bench compact (short in overall length)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bench compact (short in overall length)?\"}]"
+ },
+ {
+  "object_id": "1b80cd42474a990ccd8655d05e2f9e02",
+  "category": "02828884",
+  "caption": "Bench with tiered back and angular sides.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest tiered (stepped) rather than a single flat panel?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have angular side pieces?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest tiered (stepped) rather than a single flat panel?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have angular side pieces?\"}]"
+ },
+ {
+  "object_id": "750cec373ccc38a3a3d37e70863d948e",
+  "category": "02828884",
+  "caption": "L-shaped bench featuring a prominent corner design and sturdy build.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bench L-shaped in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a seat?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is there a prominent corner where the two arms of the L meet?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bench L-shaped in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a seat?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is there a prominent corner where the two arms of the L meet?\"}]"
+ },
+ {
+  "object_id": "b83b544f8536375ed00e4d1c6a5a3a74",
+  "category": "02828884",
+  "caption": "Bench with a flat seat, elevated backrest, supported by legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a seat?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the seat flat?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have a backrest?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Is the backrest elevated above the seat?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench stand on legs?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a seat?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the seat flat?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have a backrest?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Is the backrest elevated above the seat?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench stand on legs?\"}]"
+ },
+ {
+  "object_id": "8c942a8e196a9371a782a4379556c7",
+  "category": "02828884",
+  "caption": "A seating unit featuring three distinct vertical back sections.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a seating unit?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the seating unit have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "count",
+    "parent": "Q2",
+    "q": "Does the backrest have three distinct vertical sections?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Are the three back sections oriented vertically?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a seating unit?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the seating unit have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"count\",\"parent\":\"Q2\",\"q\":\"Does the backrest have three distinct vertical sections?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Are the three back sections oriented vertically?\"}]"
+ },
+ {
+  "object_id": "3e0694b77418eb25d2b12aa6a0f050b3",
+  "category": "02828884",
+  "caption": "This bench features a rectangular top surface, cradled by two H-shaped end supports. Each end consists of vertical and horizontal elements, creating an open frame beneath the seating area. The design is symmetrical from any lateral view, presenting a strong geometric form.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bench?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the top seating surface rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bench have two end supports?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Is each end support shaped like an H?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Does each end support consist of vertical and horizontal elements forming an open frame?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is there open space underneath the seating area between the end supports?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the design symmetrical from a side view?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bench?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the top seating surface rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bench have two end supports?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Is each end support shaped like an H?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Does each end support consist of vertical and horizontal elements forming an open frame?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is there open space underneath the seating area between the end supports?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the design symmetrical from a side view?\"}]"
+ },
+ {
+  "object_id": "3d422581d2f439c74cc1952ae0d6e81a",
+  "category": "02871439",
+  "caption": "A vertical bookshelf with five evenly spaced horizontal shelves. The bookshelf is tall and has a flat top surface. The shelves are parallel and consistent in height, forming an organized open-front design.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bookshelf oriented vertically (taller than it is wide)?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have horizontal shelves?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the bookshelf have five shelves?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the shelves evenly spaced apart?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have a flat top surface?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the front of the bookshelf open (no doors or panels covering the shelves)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bookshelf oriented vertically (taller than it is wide)?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have horizontal shelves?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the bookshelf have five shelves?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the shelves evenly spaced apart?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have a flat top surface?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the front of the bookshelf open (no doors or panels covering the shelves)?\"}]"
+ },
+ {
+  "object_id": "699468993d0ab5cb98d5fc0473d00a1c",
+  "category": "02871439",
+  "caption": "A vertical storage unit with three recessed horizontal sections spaced uniformly. The sides are flat with a consistent surface.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vertical storage unit?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the unit have horizontal sections?"
+   },
+   {
+    "id": "Q3",
+    "type": "count",
+    "parent": "Q2",
+    "q": "Are there three horizontal sections?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Are the horizontal sections recessed relative to the sides?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Are the horizontal sections spaced uniformly?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Are the sides flat with a consistent surface?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vertical storage unit?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the unit have horizontal sections?\"},\n {\"id\":\"Q3\",\"type\":\"count\",\"parent\":\"Q2\",\"q\":\"Are there three horizontal sections?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Are the horizontal sections recessed relative to the sides?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Are the horizontal sections spaced uniformly?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Are the sides flat with a consistent surface?\"}]"
+ },
+ {
+  "object_id": "1b35d8bb3a01668f6fa63795f94c4d8c",
+  "category": "02871439",
+  "caption": "Rectangular bookshelf with two shelves, flat back panel, and top surface.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bookshelf rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have shelves?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the bookshelf have two shelves?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have a flat back panel?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have a top surface?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bookshelf rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have shelves?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the bookshelf have two shelves?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have a flat back panel?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have a top surface?\"}]"
+ },
+ {
+  "object_id": "d841664bb8c7b842cbf15a79411ef31b",
+  "category": "02871439",
+  "caption": "A vertically aligned bookshelf with three tiers, each defined by flat horizontal shelves supported by parallel vertical panels, forming a sturdy rectangular structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "count",
+    "parent": "Q1",
+    "q": "Does the bookshelf have three tiers?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have flat horizontal shelves?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Are the shelves supported by parallel vertical panels?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall structure rectangular?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the tiers stacked vertically one above another?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"count\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have three tiers?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have flat horizontal shelves?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Are the shelves supported by parallel vertical panels?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall structure rectangular?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the tiers stacked vertically one above another?\"}]"
+ },
+ {
+  "object_id": "1ab8202a944a6ff1de650492e45fb14f",
+  "category": "02871439",
+  "caption": "Bookshelf with two spacious open shelves.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have open shelves?"
+   },
+   {
+    "id": "Q3",
+    "type": "count",
+    "parent": "Q2",
+    "q": "Does the bookshelf have two shelves?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have open shelves?\"},\n {\"id\":\"Q3\",\"type\":\"count\",\"parent\":\"Q2\",\"q\":\"Does the bookshelf have two shelves?\"}]"
+ },
+ {
+  "object_id": "2f8f1d7cd9f61a07b1edbf57c29e5fb3",
+  "category": "02871439",
+  "caption": "Rectangular bookshelf with four open compartments.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bookshelf rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have open compartments?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the bookshelf have four open compartments?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bookshelf rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have open compartments?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the bookshelf have four open compartments?\"}]"
+ },
+ {
+  "object_id": "b6bed1d1abf2f8cdc2731798aec2f82f",
+  "category": "02871439",
+  "caption": "Bookshelf with rectangular openings and vertical orientation.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Are the shelf openings rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bookshelf taller than it is wide?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Are the shelf openings rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bookshelf taller than it is wide?\"}]"
+ },
+ {
+  "object_id": "538ccfb554d8179bf3bc30c1c812e48",
+  "category": "02871439",
+  "caption": "Three-tiered bookshelf with various rectangular openings and staggered alignment.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "count",
+    "parent": "Q1",
+    "q": "Does the bookshelf have three tiers or levels?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have rectangular openings or compartments?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the tiers or sections staggered rather than vertically aligned?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"count\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have three tiers or levels?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have rectangular openings or compartments?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the tiers or sections staggered rather than vertically aligned?\"}]"
+ },
+ {
+  "object_id": "c40828710c91001546c4f23965b7dd40",
+  "category": "02871439",
+  "caption": "A rectangular bookshelf, featuring a central vertical divider and two horizontal panels, creating four uniformly sized square compartments, open on the front and back.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bookshelf rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have a central vertical divider?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q1",
+    "q": "Does the bookshelf have two horizontal panels?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q1",
+    "q": "Does the bookshelf have four compartments?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Are the four compartments square in outline?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the compartments open on the front and back (no doors or back panel)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bookshelf rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have a central vertical divider?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have two horizontal panels?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have four compartments?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Are the four compartments square in outline?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the compartments open on the front and back (no doors or back panel)?\"}]"
+ },
+ {
+  "object_id": "d4d6afa83861d9c9201432a6a5e88038",
+  "category": "02871439",
+  "caption": "The bookshelf stands upright with a vertical frame. It contains four evenly spaced, flat shelves within its structure. The top is a flat, rectangular surface aligned flush with the sides, adding a cohesive look.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bookshelf?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have a vertical frame?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf contain flat shelves?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the bookshelf have four shelves?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the shelves evenly spaced?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bookshelf have a flat top surface?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q6",
+    "q": "Is the top surface rectangular?"
+   },
+   {
+    "id": "Q8",
+    "type": "relation",
+    "parent": "Q6",
+    "q": "Is the top surface aligned flush with the sides?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bookshelf?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have a vertical frame?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf contain flat shelves?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the bookshelf have four shelves?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the shelves evenly spaced?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bookshelf have a flat top surface?\"},\n {\"id\":\"Q7\",\"type\":\"shape\",\"parent\":\"Q6\",\"q\":\"Is the top surface rectangular?\"},\n {\"id\":\"Q8\",\"type\":\"relation\",\"parent\":\"Q6\",\"q\":\"Is the top surface aligned flush with the sides?\"}]"
+ },
+ {
+  "object_id": "3d758f0c11f01e3e3ddcd369aa279f39",
+  "category": "02876657",
+  "caption": "An upright bottle with a multi-layered neck atop a cubic base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a neck?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the neck made of multiple stacked layers?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a base?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the base cubic in shape?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the neck positioned atop the base?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a neck?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the neck made of multiple stacked layers?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a base?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the base cubic in shape?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the neck positioned atop the base?\"}]"
+ },
+ {
+  "object_id": "47ede0c10e36fe309029fc9335eeb05c",
+  "category": "02876657",
+  "caption": "Tall bottle with geometric layers and angular top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bottle tall relative to its width?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have distinct geometric layers along its body?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the top of the bottle angular rather than rounded?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bottle tall relative to its width?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have distinct geometric layers along its body?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the top of the bottle angular rather than rounded?\"}]"
+ },
+ {
+  "object_id": "c5e425b9b1f4f42b6d7d15cb5e1928e",
+  "category": "02876657",
+  "caption": "A tall, rectangular bottle with a vertical structure. The top features a stepped design, narrowing towards the peak, and the bottle maintains a consistent squared shape from base to top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bottle rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bottle clearly taller than it is wide?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a top section that narrows toward the peak?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Is the narrowing top made of stepped layers?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the bottle keep a squared shape from base to top?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bottle rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bottle clearly taller than it is wide?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a top section that narrows toward the peak?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Is the narrowing top made of stepped layers?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the bottle keep a squared shape from base to top?\"}]"
+ },
+ {
+  "object_id": "c107c8cfe88fa057ce53fd26be6d8b08",
+  "category": "02876657",
+  "caption": "Tall, narrow bottle with vertical ribbing.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bottle tall relative to its width?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bottle narrow in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have vertical ribs on its body?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bottle tall relative to its width?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bottle narrow in outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have vertical ribs on its body?\"}]"
+ },
+ {
+  "object_id": "452c562f86da1ca7bdcda0bf7e7b4744",
+  "category": "02876657",
+  "caption": "Tall bottle with cylindrical neck and rectangular body.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a neck?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the neck cylindrical?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a body?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the body rectangular?"
+   },
+   {
+    "id": "Q6",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bottle tall relative to its width?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a neck?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the neck cylindrical?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a body?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the body rectangular?\"},\n {\"id\":\"Q6\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bottle tall relative to its width?\"}]"
+ },
+ {
+  "object_id": "5c1253ae61a16e306871591246ec74dc",
+  "category": "02876657",
+  "caption": "Tall bottle with a blocky surface.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bottle tall relative to its width?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the bottle have a blocky overall surface?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bottle tall relative to its width?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a blocky overall surface?\"}]"
+ },
+ {
+  "object_id": "e4915635a488cbfc4c3a35cee92bb95b",
+  "category": "02876657",
+  "caption": "Bottle featuring a vertically stacked, blocky structure with distinct levels.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the bottle have a vertically stacked structure?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the bottle show distinct levels or tiers along its height?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a vertically stacked structure?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the bottle show distinct levels or tiers along its height?\"}]"
+ },
+ {
+  "object_id": "2a9817a43c5b3983bb13793251b29587",
+  "category": "02876657",
+  "caption": "A tall, structured bottle with a robust base and neck.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bottle tall relative to its width?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a distinct base at the bottom?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a neck at the top?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bottle's body structured with distinct sections rather than a single smooth form?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bottle tall relative to its width?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a distinct base at the bottom?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a neck at the top?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bottle's body structured with distinct sections rather than a single smooth form?\"}]"
+ },
+ {
+  "object_id": "74221bae887b0e801ab89e10ca4a3aec",
+  "category": "02876657",
+  "caption": "Elongated bottle featuring stacked rectangular segments and a square top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bottle elongated in overall shape?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have stacked rectangular segments?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a top?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the top square in outline?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bottle elongated in overall shape?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have stacked rectangular segments?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a top?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the top square in outline?\"}]"
+ },
+ {
+  "object_id": "b2498accc1c3fe732db3066d0100ee4",
+  "category": "02876657",
+  "caption": "Rectangular bottle with a tall, linear body, topped by an angular cap consisting of multiple tiers.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bottle?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bottle's body rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the body tall relative to its width?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bottle have a cap on top?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the cap angular rather than rounded?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q4",
+    "q": "Is the cap made of multiple stacked tiers?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bottle?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bottle's body rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the body tall relative to its width?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bottle have a cap on top?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the cap angular rather than rounded?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q4\",\"q\":\"Is the cap made of multiple stacked tiers?\"}]"
+ },
+ {
+  "object_id": "f61fe8b152f5888a54f791e4a421252",
+  "category": "02924116",
+  "caption": "Rectangular bus form, extended frontal area, consistent block dimensions.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bus rectangular in overall form?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have an extended frontal area?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the block dimensions consistent across the model?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bus rectangular in overall form?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have an extended frontal area?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the block dimensions consistent across the model?\"}]"
+ },
+ {
+  "object_id": "ffcbf6cb730ea266296fe052063ec1ad",
+  "category": "02924116",
+  "caption": "Rectangular bus with tiered brick segments forming a long body and a flat top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bus body rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have tiered brick segments along its body?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bus body long relative to its height?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have a flat top?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bus body rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have tiered brick segments along its body?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bus body long relative to its height?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have a flat top?\"}]"
+ },
+ {
+  "object_id": "7d0d3c8f823b3debf03a6fe18d6a133c",
+  "category": "02924116",
+  "caption": "Tiered front section with blocks, box-shaped body, flat rear and top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a piece of furniture with a box-shaped body?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does it have a flat top?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does it have a flat rear?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does it have a front section?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the front section tiered?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q4",
+    "q": "Does the front section contain blocks?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a piece of furniture with a box-shaped body?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does it have a flat top?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does it have a flat rear?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does it have a front section?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the front section tiered?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q4\",\"q\":\"Does the front section contain blocks?\"}]"
+ },
+ {
+  "object_id": "6885092b0d1fbb6a8db35146c0a9b3fb",
+  "category": "02924116",
+  "caption": "Bus with rectangular body and blocky front and rear.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the front end blocky rather than rounded?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the rear end blocky rather than rounded?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the front end blocky rather than rounded?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the rear end blocky rather than rounded?\"}]"
+ },
+ {
+  "object_id": "4191757df8aed75952470de2774d6099",
+  "category": "02924116",
+  "caption": "Bus structure with a long, rectangular base and elevated sections on top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have a base?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the base long and rectangular?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have elevated sections on top?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have a base?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the base long and rectangular?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have elevated sections on top?\"}]"
+ },
+ {
+  "object_id": "ab13c9869343bd8cdde6e3a892dcc1a0",
+  "category": "02924116",
+  "caption": "Rectangular bus, extended length, multiple uniform tiers on the upper side.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bus rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the bus clearly longer than it is tall?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have multiple tiers on its upper side?"
+   },
+   {
+    "id": "Q5",
+    "type": "count",
+    "parent": "Q4",
+    "q": "Are the tiers uniform in size?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bus rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the bus clearly longer than it is tall?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have multiple tiers on its upper side?\"},\n {\"id\":\"Q5\",\"type\":\"count\",\"parent\":\"Q4\",\"q\":\"Are the tiers uniform in size?\"}]"
+ },
+ {
+  "object_id": "6cc0a9c53066efae80288501d9901d7b",
+  "category": "02924116",
+  "caption": "The bus has a rectangular shape with a tiered roof. The front consists of protruding layers creating a distinct form. The roof is stepped with parallel divisions, and the sides are consistent in shape, forming a cohesive, structured appearance.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall body rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have a roof?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Is the roof stepped or tiered rather than flat?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the front of the bus have protruding layers?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are there parallel divisions along the stepped roof?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall body rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have a roof?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Is the roof stepped or tiered rather than flat?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the front of the bus have protruding layers?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are there parallel divisions along the stepped roof?\"}]"
+ },
+ {
+  "object_id": "fd2ae226f9c957e8bd69e36f5d4705c8",
+  "category": "02924116",
+  "caption": "An elongated bus structure with stepped and layered sections.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bus elongated in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have stepped sections?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have layered sections?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bus elongated in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have stepped sections?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have layered sections?\"}]"
+ },
+ {
+  "object_id": "4c13b5050aa7fe24ad3f75ce207a0bf",
+  "category": "02924116",
+  "caption": "Inclined-topped bus structure, lower extensions, overall rectangular, mixed-height sections.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus structure?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall outline rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the structure have an inclined top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the structure have lower extensions?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the structure have sections of different heights?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus structure?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall outline rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the structure have an inclined top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the structure have lower extensions?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the structure have sections of different heights?\"}]"
+ },
+ {
+  "object_id": "cd89b45698f631a6a0975a87469abb37",
+  "category": "02924116",
+  "caption": "Rectangular bus with structured layers and precise geometric details, including a front block, defined sides, and integrated top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a bus?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the bus rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have a distinct front block?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have defined side sections?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the bus have an integrated top section?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the front block, sides, and top arranged in structured layers?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a bus?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the bus rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have a distinct front block?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have defined side sections?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the bus have an integrated top section?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the front block, sides, and top arranged in structured layers?\"}]"
+ },
+ {
+  "object_id": "687253f72301b508c9c0a46cc4ca6589",
+  "category": "02958343",
+  "caption": "A robust car with a rectangular base, rising tiers, and a pronounced front grille.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a car?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the car have a rectangular base?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the car have rising tiers?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the car have a front grille?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Is the front grille pronounced (clearly protruding or prominent)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a car?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the car have a rectangular base?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the car have rising tiers?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the car have a front grille?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Is the front grille pronounced (clearly protruding or prominent)?\"}]"
+ },
+ {
+  "object_id": "3ea68e00dff2847f1f0fdc8ac183f8b",
+  "category": "02958343",
+  "caption": "Boxy vehicle structure with tiered levels, consisting of a blocky front end and elevated rear.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vehicle structure?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall form boxy?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does it have a distinct front end?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does it have a distinct rear section?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the rear section elevated relative to the front end?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are there multiple tiered levels visible in the structure?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vehicle structure?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall form boxy?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does it have a distinct front end?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does it have a distinct rear section?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the rear section elevated relative to the front end?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are there multiple tiered levels visible in the structure?\"}]"
+ },
+ {
+  "object_id": "e0bf76446d320aa9aa69dfdc5532bb13",
+  "category": "02958343",
+  "caption": "Compact car with blocky contours and distinct edges.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a car?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the car compact in overall size?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the car have blocky contours?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the car have distinct edges?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a car?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the car compact in overall size?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the car have blocky contours?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the car have distinct edges?\"}]"
+ },
+ {
+  "object_id": "5089b134ef31941edacf4de272c1e30",
+  "category": "02958343",
+  "caption": "Angular vehicle with a flat roof and distinct sections for the hood, cabin, and trunk. The windshield is slightly sloped, merging into the roof.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vehicle?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vehicle have a flat roof?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vehicle have a distinct hood section?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vehicle have a distinct cabin section?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vehicle have a distinct trunk section?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vehicle have a windshield?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q6",
+    "q": "Is the windshield slightly sloped and merging into the roof?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vehicle?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vehicle have a flat roof?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vehicle have a distinct hood section?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vehicle have a distinct cabin section?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vehicle have a distinct trunk section?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vehicle have a windshield?\"},\n {\"id\":\"Q7\",\"type\":\"shape\",\"parent\":\"Q6\",\"q\":\"Is the windshield slightly sloped and merging into the roof?\"}]"
+ },
+ {
+  "object_id": "de1564379b1315a3efadfa67efa023c",
+  "category": "02958343",
+  "caption": "The car displays a rectangular form. Its layered roof is centrally positioned above a recessed front section and an elevated rear. The front includes two small, rounded protrusions. The sides are defined by vertical surfaces, while the bottom edges are set inward, forming the base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a car?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall form rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the car have a roof?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the roof layered?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the roof centrally positioned?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the front section have two small protrusions?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the bottom edges set inward to form a base?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a car?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall form rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the car have a roof?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the roof layered?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the roof centrally positioned?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the front section have two small protrusions?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the bottom edges set inward to form a base?\"}]"
+ },
+ {
+  "object_id": "2cbe6850de4fa5a34a6a7ab072f22d7d",
+  "category": "02958343",
+  "caption": "A compact car with a flat top, square front, and tiered sides. The car has a uniform rectangular shape with defined edges.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a car?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the car have a flat top?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the car have a square front?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the car have tiered sides?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall body shape rectangular?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the edges of the body clearly defined?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a car?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the car have a flat top?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the car have a square front?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the car have tiered sides?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall body shape rectangular?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the edges of the body clearly defined?\"}]"
+ },
+ {
+  "object_id": "28d7a23b2311b1029dce0c74b747947",
+  "category": "02958343",
+  "caption": "Car featuring an angular front, compact rear, and squared-off top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a car?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the front of the car have an angular shape?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the rear of the car compact?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the top of the car squared-off?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a car?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the front of the car have an angular shape?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the rear of the car compact?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the top of the car squared-off?\"}]"
+ },
+ {
+  "object_id": "8478439998e4af846602d94d941a9c9",
+  "category": "02958343",
+  "caption": "Compact toy vehicle with a rectangular and layered body.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a toy vehicle?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the body made of stacked layers?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the vehicle compact in overall size?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a toy vehicle?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the body made of stacked layers?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the vehicle compact in overall size?\"}]"
+ },
+ {
+  "object_id": "8202d2165aaff4c05fb2da48d9c8120d",
+  "category": "02958343",
+  "caption": "Car with sleek contours and blocky proportions.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a car?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the car have a smooth, curved overall outline rather than a purely boxy one?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Are the car's proportions visibly blocky and chunky?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a car?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the car have a smooth, curved overall outline rather than a purely boxy one?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Are the car's proportions visibly blocky and chunky?\"}]"
+ },
+ {
+  "object_id": "1641efa5c92514d86c4f4dbcda5f2fc0",
+  "category": "02958343",
+  "caption": "Vehicle combining a curved roof with a brick-like body, angled front.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vehicle?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vehicle have a roof?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the roof curved?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vehicle have a body?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the body brick-like in overall outline?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vehicle have a front?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q6",
+    "q": "Is the front angled?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vehicle?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vehicle have a roof?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the roof curved?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vehicle have a body?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the body brick-like in overall outline?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vehicle have a front?\"},\n {\"id\":\"Q7\",\"type\":\"shape\",\"parent\":\"Q6\",\"q\":\"Is the front angled?\"}]"
+ },
+ {
+  "object_id": "1a96f73d0929bd4793f0194265a9746c",
+  "category": "03467517",
+  "caption": "Guitar silhouette with a neck, headstock, and body.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a body?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a neck extending from the body?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a headstock at the end of the neck?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall outline a guitar silhouette?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a body?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a neck extending from the body?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a headstock at the end of the neck?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall outline a guitar silhouette?\"}]"
+ },
+ {
+  "object_id": "4e73161a7ec1b50e4616d9b0c69933ac",
+  "category": "03467517",
+  "caption": "A guitar with a rectangular body, broad at the base, leading to a narrow, elongated neck. The neck rises vertically from the upper part, maintaining a straight form throughout, while the body presents a blocky, symmetrical shape.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the body broader at the base than at the upper part?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a neck extending from the upper part of the body?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the neck narrow and elongated?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Does the neck rise vertically from the body?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body symmetrical in shape?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the body broader at the base than at the upper part?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a neck extending from the upper part of the body?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the neck narrow and elongated?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Does the neck rise vertically from the body?\"},\n {\"id\":\"Q7\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body symmetrical in shape?\"}]"
+ },
+ {
+  "object_id": "4d10edebb598202263e148e250c0340d",
+  "category": "03467517",
+  "caption": "A guitar with a rectangular base, extended neck, and distinct headstock.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a body/base?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the base rectangular in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have an extended neck?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a distinct headstock at the end of the neck?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a body/base?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the base rectangular in outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have an extended neck?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a distinct headstock at the end of the neck?\"}]"
+ },
+ {
+  "object_id": "58de2533b7ce80b237058b1eaa7b4b1",
+  "category": "03467517",
+  "caption": "Guitar with linear and compact geometric contours.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the guitar have a linear overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the guitar have a compact overall outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Are the guitar's contours geometric rather than curved?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a linear overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a compact overall outline?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Are the guitar's contours geometric rather than curved?\"}]"
+ },
+ {
+  "object_id": "cc9e9ef3e1326c5363e148e250c0340d",
+  "category": "03467517",
+  "caption": "This guitar showcases a tall, slender neck with a rectangular head. The body is compact and positioned lower and slightly off-center from the neck, giving a geometric, angular appearance. The top section of the neck features a stepped design, adding a distinct outline to the overall form.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a neck?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the neck tall and slender relative to the body?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q2",
+    "q": "Does the neck have a rectangular head at its top?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a body?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Is the body positioned lower than the neck?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Is the body offset to one side of the neck's centre line?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a neck?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the neck tall and slender relative to the body?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q2\",\"q\":\"Does the neck have a rectangular head at its top?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a body?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Is the body positioned lower than the neck?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Is the body offset to one side of the neck's centre line?\"}]"
+ },
+ {
+  "object_id": "2b26ca6b597b39464804bd5c9b82ce7",
+  "category": "03467517",
+  "caption": "A simplistic vertical guitar figure defined by its straight lines.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar figure?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the guitar figure oriented vertically?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the guitar figure defined by straight lines rather than curves?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar figure?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the guitar figure oriented vertically?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the guitar figure defined by straight lines rather than curves?\"}]"
+ },
+ {
+  "object_id": "414302b6fb93064d6b072a28b9bce334",
+  "category": "03467517",
+  "caption": "The guitar's body is a broad rectangle with an elongated neck protruding vertically from the top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a body?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the body a broad rectangle?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a neck?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the neck elongated?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Does the neck protrude vertically from the top of the body?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a body?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the body a broad rectangle?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a neck?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the neck elongated?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Does the neck protrude vertically from the top of the body?\"}]"
+ },
+ {
+  "object_id": "364f85832427992343820c03f9f59458",
+  "category": "03467517",
+  "caption": "Angular-bodied guitar with a rectangular neck reaching from the body\u2019s upper segment, topped with a small protruding head.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a body?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the body angular in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a neck?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the neck rectangular in outline?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Does the neck reach from the upper segment of the body?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a head at the top of the neck?"
+   },
+   {
+    "id": "Q8",
+    "type": "size",
+    "parent": "Q7",
+    "q": "Is the head small and protruding relative to the neck?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a body?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the body angular in outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a neck?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the neck rectangular in outline?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Does the neck reach from the upper segment of the body?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a head at the top of the neck?\"},\n {\"id\":\"Q8\",\"type\":\"size\",\"parent\":\"Q7\",\"q\":\"Is the head small and protruding relative to the neck?\"}]"
+ },
+ {
+  "object_id": "64205848fba5d7f74fdc524a49e62393",
+  "category": "03467517",
+  "caption": "Stringless guitar, long rectangular neck, compact body with angular edges.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a neck?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the neck long and rectangular?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a body?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Is the body compact relative to the neck?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Does the body have angular edges?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a neck?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the neck long and rectangular?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a body?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Is the body compact relative to the neck?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Does the body have angular edges?\"}]"
+ },
+ {
+  "object_id": "c96d3c76605bb8ce552ddced979ec9be",
+  "category": "03467517",
+  "caption": "Guitar has a stepped, rectangular body, transitioning into a slim neck that extends towards an offset, rectangular headstock.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a guitar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the body have a stepped profile rather than a smooth continuous outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the guitar have a neck extending from the body?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Is the neck slim relative to the body?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q4",
+    "q": "Does the neck end in a headstock?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q6",
+    "q": "Is the headstock offset from the centreline of the neck?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a guitar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the body have a stepped profile rather than a smooth continuous outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the guitar have a neck extending from the body?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Is the neck slim relative to the body?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q4\",\"q\":\"Does the neck end in a headstock?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q6\",\"q\":\"Is the headstock offset from the centreline of the neck?\"}]"
+ },
+ {
+  "object_id": "c42115bcac36e3569f8c3d2002c77ddb",
+  "category": "03593526",
+  "caption": "Narrow jar featuring stacked and offset cylindrical segments.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the jar narrow in overall width relative to its height?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have stacked cylindrical segments?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the stacked cylindrical segments offset from one another?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the jar narrow in overall width relative to its height?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have stacked cylindrical segments?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the stacked cylindrical segments offset from one another?\"}]"
+ },
+ {
+  "object_id": "12d643221a3edaa4ab361b6be63163da",
+  "category": "03593526",
+  "caption": "Symmetrical jar with a wavy midsection and a wide, cylindrical top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the jar symmetrical in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a midsection that is wavy in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a top section?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the top section cylindrical?"
+   },
+   {
+    "id": "Q6",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Is the top section wide relative to the midsection?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the jar symmetrical in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a midsection that is wavy in outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a top section?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the top section cylindrical?\"},\n {\"id\":\"Q6\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Is the top section wide relative to the midsection?\"}]"
+ },
+ {
+  "object_id": "e1fb6357c91654b455f46d55537192b6",
+  "category": "03593526",
+  "caption": "A jar with a narrow cylindrical base widening slightly below a detailed lid-like top, composed of various heights and shapes.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a base?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the base cylindrical?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the base narrower than the widest part of the jar?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a lid-like top?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Is the lid-like top composed of stacked layers of different heights and shapes?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a base?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the base cylindrical?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the base narrower than the widest part of the jar?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a lid-like top?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Is the lid-like top composed of stacked layers of different heights and shapes?\"}]"
+ },
+ {
+  "object_id": "2872c4b8e2f86201b7d0f3d89bbac230",
+  "category": "03593526",
+  "caption": "A narrow jar with a cylindrical body extending upward into a rounded, segmented top, tapering slightly towards the base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body cylindrical?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the jar narrow relative to its height?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a top section above the body?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the top rounded?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Is the top segmented into distinct layers?"
+   },
+   {
+    "id": "Q7",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the body taper slightly towards the base?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body cylindrical?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the jar narrow relative to its height?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a top section above the body?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the top rounded?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Is the top segmented into distinct layers?\"},\n {\"id\":\"Q7\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the body taper slightly towards the base?\"}]"
+ },
+ {
+  "object_id": "aaa87a2a3a5b8ab4a156590b19c3013b",
+  "category": "03593526",
+  "caption": "This jar displays a cylindrical neck smoothly transitioning to a rounded, bulbous body. Vertical ridges span the entire height, providing a rhythmic texture to the form.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a neck?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the neck cylindrical?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a body?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the body rounded and bulbous?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Does the neck transition smoothly into the body?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Are there vertical ridges spanning the entire height of the jar?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a neck?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the neck cylindrical?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a body?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the body rounded and bulbous?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Does the neck transition smoothly into the body?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Are there vertical ridges spanning the entire height of the jar?\"}]"
+ },
+ {
+  "object_id": "e57f67c2da68cf1d6bc258c0f0234be0",
+  "category": "03593526",
+  "caption": "A jar with a spherical body consistently layered, transitioning into a narrow, upright neck.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body of the jar spherical in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the spherical body made of stacked layers of decreasing size toward the top?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a neck above the body?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the neck narrow compared to the body?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Is the neck upright and centered above the body?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body of the jar spherical in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the spherical body made of stacked layers of decreasing size toward the top?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a neck above the body?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the neck narrow compared to the body?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Is the neck upright and centered above the body?\"}]"
+ },
+ {
+  "object_id": "889b2e6dc1b409cd5e29ce2c9d37b952",
+  "category": "03593526",
+  "caption": "Tall, tiered jar with a narrow top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the jar tall relative to its width?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the jar have a tiered or stepped profile?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the top of the jar narrow?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the jar tall relative to its width?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the jar have a tiered or stepped profile?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the top of the jar narrow?\"}]"
+ },
+ {
+  "object_id": "3e79d011230224283307b6a54feea334",
+  "category": "03593526",
+  "caption": "A vertically elongated jar featuring a narrow midsection and ridged exterior.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the jar vertically elongated (taller than it is wide)?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the jar have a narrow midsection?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a ridged exterior?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the jar vertically elongated (taller than it is wide)?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the jar have a narrow midsection?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a ridged exterior?\"}]"
+ },
+ {
+  "object_id": "39a8179c80a38ee130612f5c0ef21eb8",
+  "category": "03593526",
+  "caption": "Vertical jar with a rectangular form, detailed top, and straight sides.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the jar's overall form rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the jar taller than it is wide?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a distinct top section?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Are the sides of the jar straight?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the jar's overall form rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the jar taller than it is wide?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a distinct top section?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Are the sides of the jar straight?\"}]"
+ },
+ {
+  "object_id": "447730fef97d1f5a89035c25f0dfeb63",
+  "category": "03593526",
+  "caption": "A cylindrical jar with a distinct neck and angular body.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a jar?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the jar's main body cylindrical?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the jar have a distinct neck narrower than the body?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the body have angular, faceted sides rather than a smooth round surface?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a jar?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the jar's main body cylindrical?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the jar have a distinct neck narrower than the body?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the body have angular, faceted sides rather than a smooth round surface?\"}]"
+ },
+ {
+  "object_id": "633379db14d4d2b287dd60af81c93a3c",
+  "category": "03797390",
+  "caption": "Square-shaped mug featuring angular surfaces and a protruding handle.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a mug?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the mug square in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the mug have a handle?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Does the handle protrude outward from the body of the mug?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the mug body have angular surfaces rather than a smooth round curve?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a mug?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the mug square in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the mug have a handle?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Does the handle protrude outward from the body of the mug?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the mug body have angular surfaces rather than a smooth round curve?\"}]"
+ },
+ {
+  "object_id": "599e604a8265cc0a98765d8aa3638e70",
+  "category": "03797390",
+  "caption": "Mug with angular walls and a sturdy handle.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a mug?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the mug have a handle?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Are the walls of the mug angular rather than smoothly curved?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a mug?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the mug have a handle?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Are the walls of the mug angular rather than smoothly curved?\"}]"
+ },
+ {
+  "object_id": "5c7c4cb503a757147dbda56eabff0c47",
+  "category": "03797390",
+  "caption": "Hexagonal mug featuring stepped sides and protruding handle.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a mug?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the mug's body hexagonal in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the mug have stepped sides?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the mug have a handle?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Does the handle protrude outward from the mug's body?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a mug?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the mug's body hexagonal in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the mug have stepped sides?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the mug have a handle?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Does the handle protrude outward from the mug's body?\"}]"
+ },
+ {
+  "object_id": "8b780e521c906eaf95a4f7ae0be930ac",
+  "category": "03797390",
+  "caption": "Geometric mug featuring a six-sided body and a sturdy handle.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a mug?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body of the mug six-sided in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the mug have a handle?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a mug?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body of the mug six-sided in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the mug have a handle?\"}]"
+ },
+ {
+  "object_id": "eecb13f61a93b4048f58d8b19de93f99",
+  "category": "03797390",
+  "caption": "A tall mug featuring a rounded body with vertical grooves.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a mug?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the mug tall relative to its width?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body of the mug rounded in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the mug have vertical grooves on its body?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a mug?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the mug tall relative to its width?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body of the mug rounded in outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the mug have vertical grooves on its body?\"}]"
+ },
+ {
+  "object_id": "a5aa3c091202411a7af9c4121d4bb913",
+  "category": "03928116",
+  "caption": "A piano featuring a rectangular body with stepped tiers.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a piano?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the body rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the body have stepped tiers?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a piano?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the body rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the body have stepped tiers?\"}]"
+ },
+ {
+  "object_id": "72f4c5af69cbae5df4e0e15368c84346",
+  "category": "03928116",
+  "caption": "Compact piano with angular top and multiple sturdy legs.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a piano?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the piano have an angular top?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the piano stand on separate legs?"
+   },
+   {
+    "id": "Q4",
+    "type": "count",
+    "parent": "Q3",
+    "q": "Does the piano have multiple legs (more than two)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a piano?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the piano have an angular top?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the piano stand on separate legs?\"},\n {\"id\":\"Q4\",\"type\":\"count\",\"parent\":\"Q3\",\"q\":\"Does the piano have multiple legs (more than two)?\"}]"
+ },
+ {
+  "object_id": "f33a6fd8d570b5de4e7284648d65204e",
+  "category": "03991062",
+  "caption": "Rectangular pot featuring a large central opening and robust edges. ",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the pot rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have a central opening?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Is the central opening large relative to the pot's overall width?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have a raised rim or edge around the opening?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the pot rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have a central opening?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Is the central opening large relative to the pot's overall width?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have a raised rim or edge around the opening?\"}]"
+ },
+ {
+  "object_id": "38ea4739b92f125c81a172d69c52a28a",
+  "category": "03991062",
+  "caption": "Pot featuring a narrow base expanding into tiered, intricate layers.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have a base?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the base narrow relative to the widest part of the pot?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the pot widen from the base upward into tiered layers?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the pot have multiple distinct stacked tiers?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have a base?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the base narrow relative to the widest part of the pot?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the pot widen from the base upward into tiered layers?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the pot have multiple distinct stacked tiers?\"}]"
+ },
+ {
+  "object_id": "2d890efbb22ef27d72652f4081ec5a77",
+  "category": "03991062",
+  "caption": "Conical pot with vertically stacked protrusions.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the pot conical in overall shape?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have protrusions on its surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the protrusions stacked vertically?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the pot conical in overall shape?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have protrusions on its surface?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the protrusions stacked vertically?\"}]"
+ },
+ {
+  "object_id": "6ebaa1c6357a05b33cc55b40df64ab9f",
+  "category": "03991062",
+  "caption": "Tiered pot featuring a square, tapering form.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have multiple tiers or levels?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the pot square in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the pot taper (narrow toward the top or bottom)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have multiple tiers or levels?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the pot square in outline?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the pot taper (narrow toward the top or bottom)?\"}]"
+ },
+ {
+  "object_id": "facae3f0d92553bfbc5c4c571faa8806",
+  "category": "03991062",
+  "caption": "A pot characterized by six vertical sides, each composed of horizontal layers. The sides are evenly spaced around a central opening.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "count",
+    "parent": "Q1",
+    "q": "Does the pot have six vertical sides?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is each side composed of horizontal layers?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Are the six sides evenly spaced around a central opening?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have a central opening at the top?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"count\",\"parent\":\"Q1\",\"q\":\"Does the pot have six vertical sides?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is each side composed of horizontal layers?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Are the six sides evenly spaced around a central opening?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have a central opening at the top?\"}]"
+ },
+ {
+  "object_id": "b565a82e10bf41d2131cd41ab5cc1dbf",
+  "category": "03991062",
+  "caption": "A geometric pot with a layered, blocky design.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the pot have a geometric overall shape?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the pot's body made of stacked layers?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the pot have a blocky, angular outline rather than a smooth curved one?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the pot have a geometric overall shape?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the pot's body made of stacked layers?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the pot have a blocky, angular outline rather than a smooth curved one?\"}]"
+ },
+ {
+  "object_id": "62890e8b684d82c936b0f2a1430e993a",
+  "category": "03991062",
+  "caption": "The pot is rectangular with smooth vertical sides. The top is open, forming a hollow interior, with a flat, supporting base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the pot rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have vertical sides?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Is the top open?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the interior hollow?"
+   },
+   {
+    "id": "Q6",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have a flat base?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the pot rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have vertical sides?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Is the top open?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the interior hollow?\"},\n {\"id\":\"Q6\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have a flat base?\"}]"
+ },
+ {
+  "object_id": "6998db7278a59310beedb4c8fd29e2d1",
+  "category": "03991062",
+  "caption": "Rectangular pot with vertical, evenly arranged walls forming a wide opening.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the pot rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have vertical walls?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the walls evenly arranged around the opening?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the opening wide relative to the pot's height?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the pot rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have vertical walls?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the walls evenly arranged around the opening?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the opening wide relative to the pot's height?\"}]"
+ },
+ {
+  "object_id": "7e9f9553fc4fa9d56d93e521f7fd48fb",
+  "category": "03991062",
+  "caption": "The pot is rectangular, with a solid base and an intricately layered, staggered top pattern composed of vertical elements.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the pot rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have a solid base?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have a top pattern made of vertical elements?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Is the top pattern layered in staggered tiers?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the pot rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have a solid base?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have a top pattern made of vertical elements?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Is the top pattern layered in staggered tiers?\"}]"
+ },
+ {
+  "object_id": "7de2c51034e824811f2146f064414afc",
+  "category": "03991062",
+  "caption": "A tall, geometric pot with vertical components.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a pot?"
+   },
+   {
+    "id": "Q2",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the pot tall relative to its width?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the pot have a geometric overall form?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the pot have vertical components on its body?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a pot?\"},\n {\"id\":\"Q2\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the pot tall relative to its width?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the pot have a geometric overall form?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the pot have vertical components on its body?\"}]"
+ },
+ {
+  "object_id": "389751629226a005cbde89e0c48a01bf",
+  "category": "04256520",
+  "caption": "Compact sofa with rectangular seating and backrest.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest rectangular in outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a seating area?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the seating area rectangular in outline?"
+   },
+   {
+    "id": "Q6",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the sofa compact (short in overall width)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest rectangular in outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a seating area?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the seating area rectangular in outline?\"},\n {\"id\":\"Q6\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the sofa compact (short in overall width)?\"}]"
+ },
+ {
+  "object_id": "34117792b1a8c180796c584ff1fcf56d",
+  "category": "04256520",
+  "caption": "Compact sofa with straight backrest and short armrests.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight (not curved)?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have armrests?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Are the armrests short relative to the backrest height?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight (not curved)?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have armrests?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Are the armrests short relative to the backrest height?\"}]"
+ },
+ {
+  "object_id": "8494a1f6985e8173bcdc50d6b73788ae",
+  "category": "04256520",
+  "caption": "The sofa is compact with a rectangular form, featuring straight armrests and a continuous backrest. The backrest aligns flush with the armrests, while the seat is modestly recessed for depth.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the sofa rectangular in overall form?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have armrests?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q3",
+    "q": "Are the armrests straight?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a backrest?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Is the backrest flush with the armrests?"
+   },
+   {
+    "id": "Q7",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the seat recessed relative to the front of the armrests?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the sofa rectangular in overall form?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have armrests?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q3\",\"q\":\"Are the armrests straight?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a backrest?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Is the backrest flush with the armrests?\"},\n {\"id\":\"Q7\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the seat recessed relative to the front of the armrests?\"}]"
+ },
+ {
+  "object_id": "4f863fb727ffab64ffffee5f2b1293da",
+  "category": "04256520",
+  "caption": "Sofa with a straight backrest and wide seat.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight (not curved or angled)?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a seat?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Is the seat wide relative to the sofa's overall depth?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight (not curved or angled)?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a seat?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Is the seat wide relative to the sofa's overall depth?\"}]"
+ },
+ {
+  "object_id": "5149af0adc1f4a6aa45aa09d68b87656",
+  "category": "04256520",
+  "caption": "Modern couch featuring a straight backrest, armrests, and blocky form.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a couch?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the couch have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight rather than curved?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the couch have armrests?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall form blocky with flat, rectangular surfaces?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a couch?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the couch have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight rather than curved?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the couch have armrests?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall form blocky with flat, rectangular surfaces?\"}]"
+ },
+ {
+  "object_id": "aef8e3f17370fc8ecc98452c8fce6b43",
+  "category": "04256520",
+  "caption": "Sofa featuring a tiered seat and a slightly elevated backrest.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a seat?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the seat made of multiple tiers or layers?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a backrest?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Is the backrest slightly elevated above the seat?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a seat?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the seat made of multiple tiers or layers?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a backrest?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Is the backrest slightly elevated above the seat?\"}]"
+ },
+ {
+  "object_id": "c6956d32c9748c746c7c6307622a722f",
+  "category": "04256520",
+  "caption": "Compact sofa with a multi-leveled seating area.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a seating area?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the seating area made of multiple levels at different heights?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the sofa compact in overall size?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a seating area?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the seating area made of multiple levels at different heights?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the sofa compact in overall size?\"}]"
+ },
+ {
+  "object_id": "7e550e32d80421aa19fb4103277a6b93",
+  "category": "04256520",
+  "caption": "Compact sofa with layered backrest and separate seating area.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Is the backrest made of stacked layers?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a seating area?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q4",
+    "q": "Is the seating area visually separate from the backrest?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Is the backrest made of stacked layers?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a seating area?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q4\",\"q\":\"Is the seating area visually separate from the backrest?\"}]"
+ },
+ {
+  "object_id": "d334047dcbb37017f5f004a628d601ce",
+  "category": "04256520",
+  "caption": "The sofa features a compact, rectangular design with a straight backrest extending upward. High armrests frame the sides, while the seating area is recessed. The sofa stands on discreet, sturdy legs balanced at each corner.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the sofa rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a backrest?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Does the backrest extend upward above the seat level?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have armrests on the sides?"
+   },
+   {
+    "id": "Q6",
+    "type": "size",
+    "parent": "Q5",
+    "q": "Are the armrests high relative to the seat?"
+   },
+   {
+    "id": "Q7",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa stand on separate legs?"
+   },
+   {
+    "id": "Q8",
+    "type": "count",
+    "parent": "Q7",
+    "q": "Does the sofa have four legs?"
+   },
+   {
+    "id": "Q9",
+    "type": "relation",
+    "parent": "Q7",
+    "q": "Are the legs positioned at the corners of the sofa?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the sofa rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a backrest?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Does the backrest extend upward above the seat level?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have armrests on the sides?\"},\n {\"id\":\"Q6\",\"type\":\"size\",\"parent\":\"Q5\",\"q\":\"Are the armrests high relative to the seat?\"},\n {\"id\":\"Q7\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa stand on separate legs?\"},\n {\"id\":\"Q8\",\"type\":\"count\",\"parent\":\"Q7\",\"q\":\"Does the sofa have four legs?\"},\n {\"id\":\"Q9\",\"type\":\"relation\",\"parent\":\"Q7\",\"q\":\"Are the legs positioned at the corners of the sofa?\"}]"
+ },
+ {
+  "object_id": "cb7cee345d3e7f75593ebeeedbff73b",
+  "category": "04256520",
+  "caption": "Sofa with straight backrest and thick armrests.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a sofa?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have a backrest?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the backrest straight rather than curved or angled?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the sofa have armrests?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q4",
+    "q": "Are the armrests thick (wide in cross-section)?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a sofa?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have a backrest?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the backrest straight rather than curved or angled?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the sofa have armrests?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q4\",\"q\":\"Are the armrests thick (wide in cross-section)?\"}]"
+ },
+ {
+  "object_id": "62233a4705338938f05cd1b93df67c5e",
+  "category": "04468005",
+  "caption": "Rectangular train featuring a linear arrangement with coupled upper blocks.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a train?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the train's overall arrangement linear (a row of connected sections)?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have upper blocks?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the upper blocks coupled/connected to each other in a row?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a train?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the train's overall arrangement linear (a row of connected sections)?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have upper blocks?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the upper blocks coupled/connected to each other in a row?\"}]"
+ },
+ {
+  "object_id": "5ceb4a6a1e9c2378fef210d199fabae3",
+  "category": "04468005",
+  "caption": "Locomotive with staggered, cuboid forms, vertical protrusions, and interlocked parts.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a locomotive?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the locomotive composed of cuboid forms?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the cuboid forms staggered rather than aligned in a single row?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the locomotive have vertical protrusions?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the parts interlocked with one another?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a locomotive?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the locomotive composed of cuboid forms?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the cuboid forms staggered rather than aligned in a single row?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the locomotive have vertical protrusions?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the parts interlocked with one another?\"}]"
+ },
+ {
+  "object_id": "6c7a374d85da1ac0ec8621169acea877",
+  "category": "04468005",
+  "caption": "Train with a tapered nose, rectangular body, and layered top.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a train?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have a nose section at the front?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q2",
+    "q": "Is the nose tapered (narrower toward the front)?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the main body rectangular?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have a top section above the main body?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Is the top made of stacked layers?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a train?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have a nose section at the front?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q2\",\"q\":\"Is the nose tapered (narrower toward the front)?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the main body rectangular?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have a top section above the main body?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Is the top made of stacked layers?\"}]"
+ },
+ {
+  "object_id": "2197384551252127ecb01d351e78a9e7",
+  "category": "04468005",
+  "caption": "Rectangular locomotive featuring layered steps and a ridged top section.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a locomotive?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the locomotive rectangular in overall outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the locomotive have steps?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Are the steps arranged in layers?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the locomotive have a top section?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Is the top section ridged?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a locomotive?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the locomotive rectangular in overall outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the locomotive have steps?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Are the steps arranged in layers?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the locomotive have a top section?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Is the top section ridged?\"}]"
+ },
+ {
+  "object_id": "e14470a10179d300e810c01b1498aa2b",
+  "category": "04468005",
+  "caption": "Train with long body, rectangular form, side attachments.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a train?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the train's body elongated along its length?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the train's body rectangular in form?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have attachments on its sides?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a train?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the train's body elongated along its length?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the train's body rectangular in form?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have attachments on its sides?\"}]"
+ },
+ {
+  "object_id": "2085c9f2619ccb014b0b2e6e63122009",
+  "category": "04468005",
+  "caption": "Rectangular train featuring a long, textured top and side notches.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a train?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the train's overall form elongated and rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have a distinct top surface?"
+   },
+   {
+    "id": "Q4",
+    "type": "size",
+    "parent": "Q3",
+    "q": "Is the top surface long relative to the train's width?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have notches on its sides?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a train?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the train's overall form elongated and rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have a distinct top surface?\"},\n {\"id\":\"Q4\",\"type\":\"size\",\"parent\":\"Q3\",\"q\":\"Is the top surface long relative to the train's width?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have notches on its sides?\"}]"
+ },
+ {
+  "object_id": "71df29935222b917aba3295c9fb9b32f",
+  "category": "04468005",
+  "caption": "The train's body is elongated and rectangular, displaying a patterned exterior with stepped and angular features.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a train?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the train's body elongated?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the train's body rectangular in overall outline?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train's body have stepped features?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train's body have angular features?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a train?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the train's body elongated?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the train's body rectangular in overall outline?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train's body have stepped features?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train's body have angular features?\"}]"
+ },
+ {
+  "object_id": "65507a0e35c02ed24e971947186deba4",
+  "category": "04468005",
+  "caption": "An assembled train with a long rectangular structure, elevated central roof elements, and a hollow cabin area at the front. The rectangular sections are connected with recessed parts, creating a cohesive geometric design.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a train?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the main body a long rectangular structure?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have elevated roof elements in the central area?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have a hollow cabin area at the front?"
+   },
+   {
+    "id": "Q5",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Are the rectangular sections connected with recessed parts?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a train?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the main body a long rectangular structure?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have elevated roof elements in the central area?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have a hollow cabin area at the front?\"},\n {\"id\":\"Q5\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Are the rectangular sections connected with recessed parts?\"}]"
+ },
+ {
+  "object_id": "2de2972a127607198ed52f6887b0e63d",
+  "category": "04468005",
+  "caption": "The train features a rectangular base with an elevated front section. The back includes a stepped design. The front rises above the base height significantly, creating a tiered appearance.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a train?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the train have a rectangular base?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the train have an elevated front section?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Does the front section rise significantly above the base height?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the back of the train have a stepped design?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the combination of base, front, and back create a tiered appearance?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a train?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the train have a rectangular base?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the train have an elevated front section?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Does the front section rise significantly above the base height?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the back of the train have a stepped design?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the combination of base, front, and back create a tiered appearance?\"}]"
+ },
+ {
+  "object_id": "5e4a6599e030061d9f47439175208c26",
+  "category": "04468005",
+  "caption": "Rectangular train with blocky build and distinct layering.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a train?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the train's overall body rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the train show distinct horizontal layers or tiers in its build?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a train?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the train's overall body rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the train show distinct horizontal layers or tiers in its build?\"}]"
+ },
+ {
+  "object_id": "3cbb8096ac9bef3533ffceb8a4acbfe1",
+  "category": "04530566",
+  "caption": "Vessel design with a sizable base, mid-level protrusions, and three prominent vertical structures varying in height.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have a base?"
+   },
+   {
+    "id": "Q3",
+    "type": "size",
+    "parent": "Q2",
+    "q": "Is the base sizable relative to the rest of the vessel?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have mid-level protrusions?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have three prominent vertical structures?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q5",
+    "q": "Do the three vertical structures vary in height?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have a base?\"},\n {\"id\":\"Q3\",\"type\":\"size\",\"parent\":\"Q2\",\"q\":\"Is the base sizable relative to the rest of the vessel?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have mid-level protrusions?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have three prominent vertical structures?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q5\",\"q\":\"Do the three vertical structures vary in height?\"}]"
+ },
+ {
+  "object_id": "8e431fd55a7aca0b124dae0a32996c4c",
+  "category": "04530566",
+  "caption": "Boat with a rectangular hull, layered deck, and stepped rear platform.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a boat?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the hull rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the boat have a deck?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q3",
+    "q": "Is the deck made of stacked layers?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the boat have a rear platform?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q5",
+    "q": "Is the rear platform stepped?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a boat?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the hull rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the boat have a deck?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q3\",\"q\":\"Is the deck made of stacked layers?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the boat have a rear platform?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q5\",\"q\":\"Is the rear platform stepped?\"}]"
+ },
+ {
+  "object_id": "c993c40ab88b161e3cedf90fdd80720e",
+  "category": "04530566",
+  "caption": "Rectangular vessel with raised central structure.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the vessel rectangular in outline?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have a raised structure in the centre?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the vessel rectangular in outline?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have a raised structure in the centre?\"}]"
+ },
+ {
+  "object_id": "ba1b46458170afa57ae1c9ca63d5fd92",
+  "category": "04530566",
+  "caption": "The vessel consists of symmetrical twin towers erected on a rectangular base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have two tower-like structures?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Are the two towers symmetrical to each other?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel stand on a base?"
+   },
+   {
+    "id": "Q5",
+    "type": "shape",
+    "parent": "Q4",
+    "q": "Is the base rectangular?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have two tower-like structures?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Are the two towers symmetrical to each other?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel stand on a base?\"},\n {\"id\":\"Q5\",\"type\":\"shape\",\"parent\":\"Q4\",\"q\":\"Is the base rectangular?\"}]"
+ },
+ {
+  "object_id": "8eeb2bec8499fc6ba60ce6f0a0028c13",
+  "category": "04530566",
+  "caption": "Long vessel featuring tiered levels and rectangular protrusions.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the vessel elongated in one horizontal direction?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have multiple stacked levels or tiers?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have rectangular protrusions?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the vessel elongated in one horizontal direction?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have multiple stacked levels or tiers?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have rectangular protrusions?\"}]"
+ },
+ {
+  "object_id": "a8dd1e23448a492aad67d63ac9e4b707",
+  "category": "04530566",
+  "caption": "The vessel has a sleek, elongated form with a narrowed front, wide middle, and elevated stern. The multi-leveled body is defined by incremental height layers toward the back, creating a stepped appearance.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel (boat/ship)?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall form elongated (longer than it is wide)?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the front end narrowed compared to the middle?"
+   },
+   {
+    "id": "Q4",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the middle section wider than the front and back?"
+   },
+   {
+    "id": "Q5",
+    "type": "size",
+    "parent": "Q1",
+    "q": "Is the stern (back) elevated higher than the middle?"
+   },
+   {
+    "id": "Q6",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Does the body have multiple stepped height levels increasing toward the back?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel (boat/ship)?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall form elongated (longer than it is wide)?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the front end narrowed compared to the middle?\"},\n {\"id\":\"Q4\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the middle section wider than the front and back?\"},\n {\"id\":\"Q5\",\"type\":\"size\",\"parent\":\"Q1\",\"q\":\"Is the stern (back) elevated higher than the middle?\"},\n {\"id\":\"Q6\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Does the body have multiple stepped height levels increasing toward the back?\"}]"
+ },
+ {
+  "object_id": "e11279543f1e3ea015ebc00dd3588bef",
+  "category": "04530566",
+  "caption": "The vessel features tall vertical elements connected to a broad base.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel?"
+   },
+   {
+    "id": "Q2",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have tall vertical elements?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have a broad base?"
+   },
+   {
+    "id": "Q4",
+    "type": "relation",
+    "parent": "Q2",
+    "q": "Are the tall vertical elements connected to the broad base?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel?\"},\n {\"id\":\"Q2\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have tall vertical elements?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have a broad base?\"},\n {\"id\":\"Q4\",\"type\":\"relation\",\"parent\":\"Q2\",\"q\":\"Are the tall vertical elements connected to the broad base?\"}]"
+ },
+ {
+  "object_id": "667c662b55519e4650cff0d5bea1684",
+  "category": "04530566",
+  "caption": "A rectangular vessel with tiered surfaces, a prominent front structure, and stepped elevations along its length, creating an angular, maritime silhouette.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel (boat/ship)?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the vessel's overall outline rectangular in plan?"
+   },
+   {
+    "id": "Q3",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have tiered surfaces (stacked levels)?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have a prominent structure at the front?"
+   },
+   {
+    "id": "Q5",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have stepped elevations along its length?"
+   },
+   {
+    "id": "Q6",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the overall silhouette angular rather than curved?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel (boat/ship)?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the vessel's overall outline rectangular in plan?\"},\n {\"id\":\"Q3\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have tiered surfaces (stacked levels)?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have a prominent structure at the front?\"},\n {\"id\":\"Q5\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have stepped elevations along its length?\"},\n {\"id\":\"Q6\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the overall silhouette angular rather than curved?\"}]"
+ },
+ {
+  "object_id": "8c0199fb20e7d4d391347c63d1dae43c",
+  "category": "04530566",
+  "caption": "Vessel with layered rectangular form and vertical central feature.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Is the vessel's overall form rectangular?"
+   },
+   {
+    "id": "Q3",
+    "type": "relation",
+    "parent": "Q1",
+    "q": "Is the vessel's form made of stacked layers?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have a central vertical feature?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Is the vessel's overall form rectangular?\"},\n {\"id\":\"Q3\",\"type\":\"relation\",\"parent\":\"Q1\",\"q\":\"Is the vessel's form made of stacked layers?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have a central vertical feature?\"}]"
+ },
+ {
+  "object_id": "3c8dc4a3621674aabb29ab7e4f889a04",
+  "category": "04530566",
+  "caption": "This vessel features a multi-layered, geometric form with protruding elements.",
+  "questions": [
+   {
+    "id": "Q1",
+    "type": "object",
+    "parent": null,
+    "q": "Is this a vessel?"
+   },
+   {
+    "id": "Q2",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the vessel have a multi-layered form?"
+   },
+   {
+    "id": "Q3",
+    "type": "shape",
+    "parent": "Q1",
+    "q": "Does the vessel have a geometric form?"
+   },
+   {
+    "id": "Q4",
+    "type": "part",
+    "parent": "Q1",
+    "q": "Does the vessel have protruding elements?"
+   }
+  ],
+  "ok": true,
+  "raw": "[{\"id\":\"Q1\",\"type\":\"object\",\"parent\":null,\"q\":\"Is this a vessel?\"},\n {\"id\":\"Q2\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the vessel have a multi-layered form?\"},\n {\"id\":\"Q3\",\"type\":\"shape\",\"parent\":\"Q1\",\"q\":\"Does the vessel have a geometric form?\"},\n {\"id\":\"Q4\",\"type\":\"part\",\"parent\":\"Q1\",\"q\":\"Does the vessel have protruding elements?\"}]"
+ }
+]

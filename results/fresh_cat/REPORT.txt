@@ -1,0 +1,21 @@
+sft   n=127 Stable@1 tol0 0.236 (0.171, 0.317) / 1e-6 0.307 (0.234, 0.392) | S&ND 0.165/0.205 | dense 0.205 | floating 0.693 | bricks 116.4 | fill 0.46(GT 0.484) | height med 12 (GT 11) ceil 0.0
+ld72  n=127 Stable@1 tol0 0.417 (0.335, 0.504) / 1e-6 0.646 (0.559, 0.723) | S&ND 0.213/0.323 | dense 0.409 | floating 0.339 | bricks 97.1 | fill 0.553(GT 0.484) | height med 15 (GT 11) ceil 0.047
+McNemar LD-72 vs SFT tol 0: LD-only 36 / SFT-only 13, exact p=0.0014
+McNemar LD-72 vs SFT tol 1e-06: LD-only 49 / SFT-only 6, exact p=1.82e-09
+per-category stable count tol0 / 1e-6 (SFT -> LD-72), n; dense SFT->LD
+  bed        n=10  1/1 -> 5/5   dense 2->3
+  bench      n=10  2/2 -> 7/8   dense 3->7
+  bookshelf  n=10  3/6 -> 4/9   dense 2->6
+  bottle     n=10  1/1 -> 4/4   dense 0->0
+  bus        n=10  4/6 -> 3/10   dense 3->4
+  car        n=10  0/0 -> 2/5   dense 0->3
+  guitar     n=10  8/8 -> 9/9   dense 7->7
+  jar        n=10  0/1 -> 1/2   dense 1->4
+  mug        n= 5  0/0 -> 2/2   dense 1->4
+  piano      n= 2  0/0 -> 1/1   dense 0->1
+  pot        n=10  1/1 -> 5/7   dense 2->4
+  sofa       n=10  5/5 -> 3/5   dense 0->1
+  train      n=10  4/7 -> 2/9   dense 2->2
+  vessel     n=10  1/1 -> 5/6   dense 3->6
+McNemar S&ND LD-72 vs SFT tol 0: LD-only 19 / SFT-only 13, exact p=0.377
+McNemar S&ND LD-72 vs SFT tol 1e-06: LD-only 23 / SFT-only 8, exact p=0.0107

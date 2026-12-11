@@ -52,6 +52,10 @@ clip_eval/              CLIPScore on Cycles renders (BrickGPT's official metric 
 results/
   final_measurements/     Report's main table: Stable@1, CLIP, DSG per model (make_final_table.py, dsg_by_stability.py)
   dev131_dec2/, devcat_dec2/, per_prompt/   per-model summaries for dev131 and devcat
+  final_test/             sealed final test (fresh_test_200): Stable@1 table, labels, generations
+  final_test_dsg/         final test fidelity: DSG (DeepSeek + Gemini) and CLIPScore, stats.py
+  fresh_cat/              held-out other-category test (127 captions, 14 categories): Stable@1
+  fresh_cat_dsg/          fresh_cat fidelity: DSG (v1, and v2_neutral = category-neutral questions) and CLIPScore
 poster/                 Poster tables (T1, T2) and their code; poster/code/fillctl.py = fill-controlled Stable@1
 analysis/figures/       Scripts for poster/report figures (as run; input paths are hard-coded)
 experiments/            Code for variants reported as negative results (best-of-N, FVB, guard SFT, RFT)
@@ -82,7 +86,9 @@ Line numbers refer to this commit.
 | Density / drift metrics (dense, fill, height) | `harvest2/dev131_drift.py`, `harvest2/rftnd_densguard.py` |
 | Fill-controlled Stable@1 | `poster/code/fillctl.py` l. 50-79; table `poster/T2_fill_controlled.md` |
 | Fidelity (RQ4): CLIPScore | `clip_eval/` |
-| Fidelity (RQ4): DSG checklist | `dsg/` (`gen_questions.py`, `views_txt.py`, `answer.py` DeepSeek, `gemini.py`) |
+| Fidelity (RQ4): DSG checklist | `dsg/` (`gen_questions.py`, `views_txt.py`, `answer.py` DeepSeek, `gemini.py`); category-neutral variant `dsg/neutral/` |
+| Final test (sealed fresh_test_200) | `results/final_test/` (Stable@1), `results/final_test_dsg/` (DSG + CLIP, `stats.py`) |
+| Held-out categories (fresh_cat) | `harvest2/ft_run2.sh` (generation, `SETS=fresh_cat`), `results/fresh_cat/` (Stable@1, `code/report.py`), `results/fresh_cat_dsg/` (DSG v1 / v2_neutral + CLIP) |
 | Main table (Stable@1 + CLIP + DSG) | `results/final_measurements/make_final_table.py` -> `final_table.md`; DSG split by stability: `dsg_by_stability.py` |
 | Transfer to other categories (devcat), multi-category pairs (M1/M2) | `harvest2/harvest_cat.sh`, `harvest2/mc_build.py`, `harvest2/mc_fix.py`; results `results/devcat_dec2/` |
 | With rollback on (RQ5) | `harvest2/rq5_job.sh`, `rq5_caps.py`, `rq5_cmp.py` |
